@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T15:32:40.209Z",
+ "generated": "2026-11-29T15:34:40.320Z",
  "bls": {
   "CUUR0000SA0": [
    {
@@ -1613,16 +1613,22 @@
     "cp": 0.68
    }
   },
+  "MSFT": {
+   "data": {
+    "p": 492.85,
+    "cp": 0.6
+   }
+  },
   "AAPL": {
    "data": {
     "p": 358.54,
     "cp": 0.83
    }
   },
-  "MSFT": {
+  "AVGO": {
    "data": {
-    "p": 492.85,
-    "cp": 0.6
+    "p": 312.34,
+    "cp": 3.82
    }
   },
   "MU": {
@@ -1637,28 +1643,10 @@
     "cp": 3.13
    }
   },
-  "AVGO": {
-   "data": {
-    "p": 312.34,
-    "cp": 3.82
-   }
-  },
   "VRT": {
    "data": {
     "p": 178.71,
     "cp": 3.08
-   }
-  },
-  "ISRG": {
-   "data": {
-    "p": 430.18,
-    "cp": 0.7
-   }
-  },
-  "LLY": {
-   "data": {
-    "p": 1392.38,
-    "cp": 0.01
    }
   },
   "TSLA": {
@@ -1673,10 +1661,22 @@
     "cp": 0.24
    }
   },
-  "RKLB": {
+  "LLY": {
    "data": {
-    "p": 50.88,
-    "cp": 8.21
+    "p": 1392.38,
+    "cp": 0.01
+   }
+  },
+  "ISRG": {
+   "data": {
+    "p": 430.18,
+    "cp": 0.7
+   }
+  },
+  "CEG": {
+   "data": {
+    "p": 238.1,
+    "cp": 1.2
    }
   },
   "IONQ": {
@@ -1691,10 +1691,10 @@
     "cp": 2.84
    }
   },
-  "CEG": {
+  "RKLB": {
    "data": {
-    "p": 238.1,
-    "cp": 1.2
+    "p": 50.88,
+    "cp": 8.21
    }
   }
  },
@@ -6640,60 +6640,60 @@
  ],
  "coingecko": {
   "bitcoin": {
-   "usd": 59233,
-   "usd_24h_change": -1.0319943637358397
+   "usd": 59879,
+   "usd_24h_change": 1.1043080436896056
   },
   "ethereum": {
-   "usd": 1645.13,
-   "usd_24h_change": -1.106518429874072
+   "usd": 1657.52,
+   "usd_24h_change": 0.7855924739337192
   },
   "solana": {
-   "usd": 70.46,
-   "usd_24h_change": -1.665859239656764
+   "usd": 72,
+   "usd_24h_change": 2.2589264795978803
   }
  },
  "polymarket": [
   {
-   "question": "Will Chiang Wan-an win the next Taipei Mayor election?",
-   "slug": "will-chiang-wan-an-win-the-next-taipei-mayor-election-20260813125857101",
-   "volume24hr": 3071362.4868360003,
-   "outcomePrices": "[\"0.9995\", \"0.0005\"]",
+   "question": "Dota 2: Team Liquid vs Team Yandex (BO5) - BLAST Slam Playoffs",
+   "slug": "dota2-liquid-ty-2026-11-29",
+   "volume24hr": 1192095.8123259996,
+   "outcomePrices": "[\"0.475\", \"0.525\"]",
+   "outcomes": "[\"Team Liquid\", \"Team Yandex\"]"
+  },
+  {
+   "question": "Will Tottenham Hotspur FC win on 2026-11-29?",
+   "slug": "epl-sun-tot-2026-11-29-tot",
+   "volume24hr": 849295.5381699995,
+   "outcomePrices": "[\"0.905\", \"0.095\"]",
    "outcomes": "[\"Yes\", \"No\"]"
   },
   {
-   "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
-   "slug": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808634",
-   "volume24hr": 1891434.32201,
+   "question": "Crystal Palace FC vs. Hull City AFC: O/U 2.5",
+   "slug": "epl-cry-hul-2026-11-29-total-2pt5",
+   "volume24hr": 629735.654974,
+   "outcomePrices": "[\"0.61\", \"0.39\"]",
+   "outcomes": "[\"Over\", \"Under\"]"
+  },
+  {
+   "question": "Will Sturm Graz win the 2026-27 UEFA Europa League Championship?",
+   "slug": "will-sturm-graz-win-the-2026-27-uefa-europa-league-championship",
+   "volume24hr": 599259.82,
    "outcomePrices": "[\"0.0015\", \"0.9985\"]",
    "outcomes": "[\"Yes\", \"No\"]"
   },
   {
-   "question": "Will Puma Shen win the next Taipei Mayor election?",
-   "slug": "will-puma-shen-win-the-next-taipei-mayor-election-20260813125857102",
-   "volume24hr": 1877016.9785690003,
-   "outcomePrices": "[\"0.0005\", \"0.9995\"]",
+   "question": "Predict.fun FDV above $1B one day after launch?",
+   "slug": "predictfun-fdv-above-1b-one-day-after-launch",
+   "volume24hr": 562329.480059,
+   "outcomePrices": "[\"0.4805\", \"0.5195\"]",
    "outcomes": "[\"Yes\", \"No\"]"
   },
   {
-   "question": "Dota 2: 1win vs PARIVISION - Game 1 Winner",
-   "slug": "dota2-1win-pari-2026-11-28-game1",
-   "volume24hr": 1192333.628579,
-   "outcomePrices": "[\"0.9995\", \"0.0005\"]",
-   "outcomes": "[\"1win\", \"PARIVISION\"]"
-  },
-  {
-   "question": "Will Manchester United FC win on 2026-11-28?",
-   "slug": "epl-mun-bre-2026-11-28-mun",
-   "volume24hr": 888537.8859090004,
-   "outcomePrices": "[\"0.265\", \"0.735\"]",
+   "question": "Will Pedro Sánchez be the next Prime Minister of Spain?",
+   "slug": "will-pedro-sanchez-be-the-next-prime-minister-of-spain-20260625005710096",
+   "volume24hr": 549591.4608130001,
+   "outcomePrices": "[\"0.1125\", \"0.8875\"]",
    "outcomes": "[\"Yes\", \"No\"]"
-  },
-  {
-   "question": "Dota 2: 1win vs PARIVISION (BO3) - BLAST Slam Playoffs",
-   "slug": "dota2-1win-pari-2026-11-28",
-   "volume24hr": 835826.0519319999,
-   "outcomePrices": "[\"0.565\", \"0.435\"]",
-   "outcomes": "[\"1win\", \"PARIVISION\"]"
   }
  ]
 }
