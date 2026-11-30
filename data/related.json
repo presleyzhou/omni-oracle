@@ -1,59 +1,59 @@
 {
- "generated": "2026-11-29T15:35:24.264Z",
+ "generated": "2026-11-30T19:17:17.958Z",
  "method": "tf-idf cosine over question text",
  "related": {
   "demo:0": [
    {
     "id": "pm:next-white-house-press-secretary-announced-by-december-31-2026",
-    "s": 0.323
+    "s": 0.314
    },
    {
     "id": "pm:next-white-house-press-secretary-announced-by-november-30-2026",
-    "s": 0.32
+    "s": 0.311
    },
    {
     "id": "demo:2",
-    "s": 0.198
+    "s": 0.17
    },
    {
     "id": "demo:1",
-    "s": 0.163
+    "s": 0.15
    }
   ],
   "demo:1": [
    {
     "id": "pm:next-white-house-press-secretary-announced-by-december-31-2026",
-    "s": 0.196
+    "s": 0.193
    },
    {
     "id": "pm:next-white-house-press-secretary-announced-by-november-30-2026",
-    "s": 0.194
+    "s": 0.19
    },
    {
     "id": "demo:0",
-    "s": 0.163
+    "s": 0.15
    },
    {
-    "id": "pm:will-person-z-win-the-2026-ljubljana-mayoral-election",
-    "s": 0.122
+    "id": "pm:will-puma-shen-win-the-2026-taipei-mayoral-election-8-or-more-20261103233704877",
+    "s": 0.145
    }
   ],
   "demo:2": [
    {
-    "id": "pm:will-party-ad-win-the-most-seats-in-the-2026-spanish-general-election",
-    "s": 0.294
-   },
-   {
-    "id": "pm:will-party-ac-win-the-most-seats-in-the-2026-spanish-general-election",
-    "s": 0.294
-   },
-   {
-    "id": "pm:will-another-party-win-the-most-seats-in-the-2026-spanish-general-election",
-    "s": 0.273
-   },
-   {
     "id": "demo:20",
-    "s": 0.203
+    "s": 0.181
+   },
+   {
+    "id": "demo:0",
+    "s": 0.17
+   },
+   {
+    "id": "pm:will-puma-shen-win-the-2026-taipei-mayoral-election-8-or-more-20261103233704877",
+    "s": 0.152
+   },
+   {
+    "id": "pm:will-puma-shen-win-the-2026-taipei-mayoral-election-4-8-20261103233704876",
+    "s": 0.149
    }
   ],
   "demo:3": [],
@@ -61,13 +61,13 @@
   "demo:5": [
    {
     "id": "demo:19",
-    "s": 0.136
+    "s": 0.131
    }
   ],
   "demo:6": [
    {
     "id": "pm:another-fed-rate-hike-in-2026",
-    "s": 0.228
+    "s": 0.235
    }
   ],
   "demo:7": [],
@@ -75,72 +75,63 @@
   "demo:9": [
    {
     "id": "pm:saudi-houthi-ceasefire-agreement-announced-by-december-31",
-    "s": 0.269
+    "s": 0.275
    },
    {
     "id": "pm:russia-x-ukraine-energy-ceasefire-agreement-by-december-31-2026",
-    "s": 0.227
+    "s": 0.228
    },
    {
     "id": "pm:russia-x-ukraine-energy-ceasefire-agreement-by-november-30-2026",
-    "s": 0.224
+    "s": 0.225
    },
    {
     "id": "demo:18",
-    "s": 0.182
+    "s": 0.183
    }
   ],
   "demo:10": [
    {
     "id": "pm:us-announces-end-of-iranian-blockade-by-march-31-2027",
-    "s": 0.255
+    "s": 0.243
    },
    {
     "id": "pm:us-announces-end-of-iranian-blockade-by-november-30-2026",
-    "s": 0.18
+    "s": 0.182
    },
    {
     "id": "demo:15",
-    "s": 0.117
+    "s": 0.118
    },
    {
     "id": "pm:jensen-huang-divorce-by-march-31-2027",
-    "s": 0.116
+    "s": 0.097
    }
   ],
   "demo:11": [
    {
-    "id": "pm:will-person-z-win-the-2026-ljubljana-mayoral-election",
-    "s": 0.084
+    "id": "demo:1",
+    "s": 0.126
    },
    {
-    "id": "pm:will-person-y-win-the-2026-ljubljana-mayoral-election",
-    "s": 0.084
+    "id": "pm:will-puma-shen-win-the-2026-taipei-mayoral-election-8-or-more-20261103233704877",
+    "s": 0.103
+   },
+   {
+    "id": "pm:will-puma-shen-win-the-2026-taipei-mayoral-election-4-8-20261103233704876",
+    "s": 0.101
+   },
+   {
+    "id": "pm:will-puma-shen-win-the-2026-taipei-mayoral-election-less-than-4-20261103233704875",
+    "s": 0.101
    }
   ],
-  "demo:12": [
-   {
-    "id": "pm:will-party-ad-win-the-most-seats-in-the-2026-spanish-general-election",
-    "s": 0.119
-   },
-   {
-    "id": "pm:will-party-ac-win-the-most-seats-in-the-2026-spanish-general-election",
-    "s": 0.119
-   },
-   {
-    "id": "pm:will-another-party-win-the-most-seats-in-the-2026-spanish-general-election",
-    "s": 0.11
-   }
-  ],
+  "demo:12": [],
   "demo:13": [],
   "demo:14": [
    {
     "id": "pm:jensen-huang-divorce-by-march-31-2027",
-    "s": 0.1
-   },
-   {
-    "id": "pm:marco-rubio-out-as-secretary-of-state-by-march-31-2027",
-    "s": 0.081
+    "s": 0.083
    }
   ],
   "demo:15": [
@@ -150,65 +141,53 @@
    },
    {
     "id": "pm:us-announces-end-of-iranian-blockade-by-march-31-2027",
-    "s": 0.126
+    "s": 0.129
    },
    {
     "id": "demo:10",
-    "s": 0.117
+    "s": 0.118
    }
   ],
   "demo:16": [
    {
     "id": "pm:us-announces-end-of-iranian-blockade-by-november-30-2026",
-    "s": 0.155
+    "s": 0.156
    },
    {
     "id": "pm:us-announces-end-of-iranian-blockade-by-march-31-2027",
-    "s": 0.135
+    "s": 0.137
    },
    {
     "id": "pm:jensen-huang-resigned-or-removed-and-nvidia-4t-end-of-2026-resigned-under",
-    "s": 0.11
+    "s": 0.118
    },
    {
     "id": "pm:jensen-huang-resigned-or-removed-and-nvidia-4t-end-of-2026-resigned-over",
-    "s": 0.11
+    "s": 0.118
    }
   ],
   "demo:17": [
    {
     "id": "pm:jensen-huang-divorce-by-march-31-2027",
-    "s": 0.1
-   },
-   {
-    "id": "pm:marco-rubio-out-as-secretary-of-state-by-march-31-2027",
-    "s": 0.081
+    "s": 0.083
    }
   ],
   "demo:18": [
    {
     "id": "demo:9",
-    "s": 0.182
+    "s": 0.183
    }
   ],
   "demo:19": [
    {
-    "id": "pm:will-person-z-win-the-2026-ljubljana-mayoral-election",
-    "s": 0.211
-   },
-   {
-    "id": "pm:will-person-y-win-the-2026-ljubljana-mayoral-election",
-    "s": 0.211
-   },
-   {
     "id": "demo:5",
-    "s": 0.136
+    "s": 0.131
    }
   ],
   "demo:20": [
    {
     "id": "demo:2",
-    "s": 0.203
+    "s": 0.181
    },
    {
     "id": "pm:democratic-trifecta-odds-dip-to-45-by-december-31",
@@ -220,13 +199,13 @@
    },
    {
     "id": "demo:0",
-    "s": 0.153
+    "s": 0.147
    }
   ],
   "pm:kharg-island-no-longer-under-iranian-control-by-december-31-20260730004337418": [
    {
     "id": "pm:perim-island-no-longer-under-houthi-control-by-december-31-20260916",
-    "s": 0.562
+    "s": 0.561
    },
    {
     "id": "pm:perim-island-no-longer-under-houthi-control-by-november-30-20260916",
@@ -238,83 +217,87 @@
    },
    {
     "id": "pm:us-announces-end-of-iranian-blockade-by-march-31-2027",
-    "s": 0.191
+    "s": 0.195
    }
   ],
   "pm:another-fed-rate-hike-in-2026": [
    {
     "id": "demo:6",
-    "s": 0.228
+    "s": 0.235
    },
    {
-    "id": "pm:will-another-party-win-the-most-seats-in-the-2026-spanish-general-election",
-    "s": 0.159
+    "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-december-15-2026",
+    "s": 0.144
    },
    {
-    "id": "pm:will-openai-announce-another-millennium-prize-solution-by-december-31-2026",
-    "s": 0.141
+    "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-december-31-2026",
+    "s": 0.144
    },
    {
-    "id": "pm:will-another-outcome-occur-in-the-brazilian-israeli-and-american-elections",
-    "s": 0.131
+    "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-march-31-2027",
+    "s": 0.124
    }
   ],
   "pm:any-of-the-cornell-7-charged-with-a-felony-sex-crime": [],
   "pm:plague-pandemic-in-2026": [],
   "pm:will-openai-announce-another-millennium-prize-solution-by-december-31-2026": [
    {
+    "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-december-15-2026",
+    "s": 0.125
+   },
+   {
+    "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-december-31-2026",
+    "s": 0.125
+   },
+   {
     "id": "pm:another-fed-rate-hike-in-2026",
-    "s": 0.141
+    "s": 0.108
    },
    {
-    "id": "pm:will-another-party-win-the-most-seats-in-the-2026-spanish-general-election",
-    "s": 0.124
-   },
-   {
-    "id": "pm:will-another-outcome-occur-in-the-brazilian-israeli-and-american-elections",
-    "s": 0.101
+    "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-march-31-2027",
+    "s": 0.096
    }
   ],
   "pm:israel-x-iran-ceasefire-continues-through-november-30": [
    {
     "id": "pm:us-x-yemen-ceasefire-continues-through-november-30",
-    "s": 0.527
+    "s": 0.526
    },
    {
     "id": "pm:us-x-iran-effective-ceasefire-by-november-30-20261108",
-    "s": 0.423
+    "s": 0.422
    },
    {
     "id": "pm:us-x-iran-effective-ceasefire-by-november-22-20261108",
-    "s": 0.423
+    "s": 0.422
    },
    {
     "id": "pm:us-x-iran-effective-ceasefire-by-december-31-20261108",
-    "s": 0.363
+    "s": 0.364
    }
   ],
   "pm:us-announces-end-of-iranian-blockade-by-march-31-2027": [
    {
     "id": "pm:us-announces-end-of-iranian-blockade-by-november-30-2026",
-    "s": 0.854
+    "s": 0.871
    },
    {
     "id": "pm:jensen-huang-divorce-by-march-31-2027",
-    "s": 0.288
+    "s": 0.249
    },
    {
     "id": "demo:10",
-    "s": 0.255
+    "s": 0.243
    },
    {
-    "id": "pm:marco-rubio-out-as-secretary-of-state-by-march-31-2027",
-    "s": 0.234
+    "id": "pm:will-rsa-2048-be-factored-by-march-31-2027",
+    "s": 0.214
    }
   ],
   "pm:us-announces-end-of-iranian-blockade-by-november-30-2026": [
    {
     "id": "pm:us-announces-end-of-iranian-blockade-by-march-31-2027",
-    "s": 0.854
+    "s": 0.871
    },
    {
     "id": "pm:kharg-island-no-longer-under-iranian-control-by-december-31-20260730004337418",
@@ -322,41 +305,41 @@
    },
    {
     "id": "demo:10",
-    "s": 0.18
+    "s": 0.182
    },
    {
     "id": "demo:16",
-    "s": 0.155
+    "s": 0.156
    }
   ],
   "pm:will-texas-enact-a-data-center-moratorium-by-december-31-2026": [
    {
     "id": "pm:will-ohio-enact-a-data-center-moratorium-by-december-31-2026",
-    "s": 0.769
+    "s": 0.768
    }
   ],
   "pm:will-ohio-enact-a-data-center-moratorium-by-december-31-2026": [
    {
     "id": "pm:will-texas-enact-a-data-center-moratorium-by-december-31-2026",
-    "s": 0.769
+    "s": 0.768
    }
   ],
   "pm:will-mohammed-bin-abdulrahman-al-thani-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2": [
    {
     "id": "pm:will-mohammed-bin-salman-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026",
-    "s": 0.701
+    "s": 0.7
    },
    {
     "id": "pm:will-jared-kushner-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
-    "s": 0.401
+    "s": 0.4
    },
    {
     "id": "pm:will-abbas-araghchi-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
-    "s": 0.401
+    "s": 0.4
    },
    {
     "id": "pm:will-steve-witkoff-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
-    "s": 0.401
+    "s": 0.4
    }
   ],
   "pm:will-jared-kushner-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2": [
@@ -370,11 +353,11 @@
    },
    {
     "id": "pm:will-mohammed-bin-salman-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026",
-    "s": 0.444
+    "s": 0.443
    },
    {
     "id": "pm:will-mohammed-bin-abdulrahman-al-thani-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
-    "s": 0.401
+    "s": 0.4
    }
   ],
   "pm:will-abbas-araghchi-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2": [
@@ -388,25 +371,25 @@
    },
    {
     "id": "pm:will-mohammed-bin-salman-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026",
-    "s": 0.444
+    "s": 0.443
    },
    {
     "id": "pm:will-mohammed-bin-abdulrahman-al-thani-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
-    "s": 0.401
+    "s": 0.4
    }
   ],
   "pm:us-x-yemen-ceasefire-continues-through-november-30": [
    {
     "id": "pm:israel-x-iran-ceasefire-continues-through-november-30",
-    "s": 0.527
+    "s": 0.526
    },
    {
     "id": "pm:us-x-iran-effective-ceasefire-by-november-30-20261108",
-    "s": 0.264
+    "s": 0.263
    },
    {
     "id": "pm:us-x-iran-effective-ceasefire-by-november-22-20261108",
-    "s": 0.264
+    "s": 0.263
    },
    {
     "id": "pm:us-x-iran-effective-ceasefire-by-december-31-20261108",
@@ -416,19 +399,19 @@
   "pm:will-mohammed-bin-salman-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026": [
    {
     "id": "pm:will-mohammed-bin-abdulrahman-al-thani-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
-    "s": 0.701
+    "s": 0.7
    },
    {
     "id": "pm:will-jared-kushner-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
-    "s": 0.444
+    "s": 0.443
    },
    {
     "id": "pm:will-abbas-araghchi-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
-    "s": 0.444
+    "s": 0.443
    },
    {
     "id": "pm:will-steve-witkoff-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
-    "s": 0.444
+    "s": 0.443
    }
   ],
   "pm:will-steve-witkoff-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2": [
@@ -442,43 +425,43 @@
    },
    {
     "id": "pm:will-mohammed-bin-salman-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026",
-    "s": 0.444
+    "s": 0.443
    },
    {
     "id": "pm:will-mohammed-bin-abdulrahman-al-thani-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
-    "s": 0.401
+    "s": 0.4
    }
   ],
   "pm:us-iran-hormuz-agreement-by-december-31": [
    {
     "id": "pm:us-iran-hormuz-agreement-by-november-30",
-    "s": 0.94
+    "s": 0.942
    },
    {
     "id": "pm:iran-oman-hormuz-agreement-by-december-31",
-    "s": 0.601
+    "s": 0.599
    },
    {
     "id": "pm:iran-oman-hormuz-agreement-by-november-30",
-    "s": 0.553
+    "s": 0.554
    },
    {
     "id": "pm:us-x-iran-diplomatic-meeting-by-december-31-2026-20260922",
-    "s": 0.309
+    "s": 0.306
    }
   ],
   "pm:us-iran-hormuz-agreement-by-november-30": [
    {
     "id": "pm:us-iran-hormuz-agreement-by-december-31",
-    "s": 0.94
+    "s": 0.942
    },
    {
     "id": "pm:iran-oman-hormuz-agreement-by-november-30",
-    "s": 0.617
+    "s": 0.616
    },
    {
     "id": "pm:iran-oman-hormuz-agreement-by-december-31",
-    "s": 0.552
+    "s": 0.553
    },
    {
     "id": "pm:next-us-iran-senior-diplomatic-meeting-by-november-30-2026",
@@ -488,7 +471,7 @@
   "pm:perim-island-no-longer-under-houthi-control-by-november-30-20260916": [
    {
     "id": "pm:perim-island-no-longer-under-houthi-control-by-december-31-20260916",
-    "s": 0.973
+    "s": 0.974
    },
    {
     "id": "pm:kharg-island-no-longer-under-iranian-control-by-december-31-20260730004337418",
@@ -498,11 +481,11 @@
   "pm:perim-island-no-longer-under-houthi-control-by-december-31-20260916": [
    {
     "id": "pm:perim-island-no-longer-under-houthi-control-by-november-30-20260916",
-    "s": 0.973
+    "s": 0.974
    },
    {
     "id": "pm:kharg-island-no-longer-under-iranian-control-by-december-31-20260730004337418",
-    "s": 0.562
+    "s": 0.561
    }
   ],
   "pm:next-white-house-press-secretary-announced-by-november-30-2026": [
@@ -512,15 +495,15 @@
    },
    {
     "id": "demo:0",
-    "s": 0.32
+    "s": 0.311
    },
    {
     "id": "pm:marco-rubio-out-as-secretary-of-state-by-november-30-2026",
-    "s": 0.213
+    "s": 0.217
    },
    {
     "id": "demo:1",
-    "s": 0.194
+    "s": 0.19
    }
   ],
   "pm:next-white-house-press-secretary-announced-by-december-31-2026": [
@@ -530,14 +513,14 @@
    },
    {
     "id": "demo:0",
-    "s": 0.323
-   },
-   {
-    "id": "demo:1",
-    "s": 0.196
+    "s": 0.314
    },
    {
     "id": "pm:marco-rubio-out-as-secretary-of-state-by-december-31-2026",
+    "s": 0.196
+   },
+   {
+    "id": "demo:1",
     "s": 0.193
    }
   ],
@@ -548,33 +531,33 @@
    },
    {
     "id": "pm:marco-rubio-out-as-secretary-of-state-by-december-31-2026",
-    "s": 0.172
+    "s": 0.171
    },
    {
     "id": "pm:marco-rubio-out-as-secretary-of-state-by-november-30-2026",
-    "s": 0.152
+    "s": 0.153
    },
    {
     "id": "pm:marco-rubio-out-as-secretary-of-state-by-march-31-2027",
-    "s": 0.13
+    "s": 0.133
    }
   ],
   "pm:saudi-houthi-ceasefire-agreement-announced-by-december-31": [
    {
     "id": "pm:russia-x-ukraine-energy-ceasefire-agreement-by-december-31-2026",
-    "s": 0.306
+    "s": 0.31
    },
    {
     "id": "pm:russia-x-ukraine-energy-ceasefire-agreement-by-november-30-2026",
-    "s": 0.279
+    "s": 0.285
    },
    {
     "id": "demo:9",
-    "s": 0.269
+    "s": 0.275
    },
    {
     "id": "pm:us-iran-hormuz-agreement-by-december-31",
-    "s": 0.241
+    "s": 0.243
    }
   ],
   "pm:france-declares-state-of-emergency-by-december-31-2026": [
@@ -584,75 +567,75 @@
    },
    {
     "id": "pm:marco-rubio-out-as-secretary-of-state-by-december-31-2026",
-    "s": 0.219
+    "s": 0.218
    },
    {
     "id": "pm:marco-rubio-out-as-secretary-of-state-by-november-30-2026",
-    "s": 0.193
+    "s": 0.195
    },
    {
     "id": "pm:marco-rubio-out-as-secretary-of-state-by-march-31-2027",
-    "s": 0.166
+    "s": 0.17
    }
   ],
   "pm:us-imports-russian-diesel-by-december-31": [
    {
     "id": "pm:us-imports-russian-diesel-by-november-30",
-    "s": 0.947
+    "s": 0.949
    },
    {
     "id": "pm:us-imports-russian-diesel-by-march-31",
-    "s": 0.882
+    "s": 0.898
    },
    {
     "id": "pm:us-imports-russian-diesel-by-january-31",
-    "s": 0.787
+    "s": 0.817
    }
   ],
   "pm:us-imports-russian-diesel-by-november-30": [
    {
     "id": "pm:us-imports-russian-diesel-by-december-31",
-    "s": 0.947
+    "s": 0.949
    },
    {
     "id": "pm:us-imports-russian-diesel-by-march-31",
-    "s": 0.865
+    "s": 0.88
    },
    {
     "id": "pm:us-imports-russian-diesel-by-january-31",
-    "s": 0.772
+    "s": 0.8
    }
   ],
   "pm:iran-oman-hormuz-agreement-by-december-31": [
    {
     "id": "pm:iran-oman-hormuz-agreement-by-november-30",
-    "s": 0.947
+    "s": 0.949
    },
    {
     "id": "pm:us-iran-hormuz-agreement-by-december-31",
-    "s": 0.601
+    "s": 0.599
    },
    {
     "id": "pm:us-iran-hormuz-agreement-by-november-30",
-    "s": 0.552
+    "s": 0.553
    },
    {
     "id": "pm:saudi-houthi-ceasefire-agreement-announced-by-december-31",
-    "s": 0.227
+    "s": 0.229
    }
   ],
   "pm:iran-oman-hormuz-agreement-by-november-30": [
    {
     "id": "pm:iran-oman-hormuz-agreement-by-december-31",
-    "s": 0.947
+    "s": 0.949
    },
    {
     "id": "pm:us-iran-hormuz-agreement-by-november-30",
-    "s": 0.617
+    "s": 0.616
    },
    {
     "id": "pm:us-iran-hormuz-agreement-by-december-31",
-    "s": 0.553
+    "s": 0.554
    },
    {
     "id": "pm:russia-x-ukraine-energy-ceasefire-agreement-by-november-30-2026",
@@ -661,20 +644,20 @@
   ],
   "pm:will-another-outcome-occur-in-the-brazilian-israeli-and-american-elections": [
    {
-    "id": "pm:another-fed-rate-hike-in-2026",
-    "s": 0.131
-   },
-   {
     "id": "pm:israeli-airspace-closed-by-december-31-2026",
-    "s": 0.13
+    "s": 0.132
    },
    {
     "id": "pm:israeli-airspace-closed-by-november-30-2026",
-    "s": 0.128
+    "s": 0.13
    },
    {
     "id": "pm:next-israeli-government-formed-by-december-6-2026",
-    "s": 0.125
+    "s": 0.127
+   },
+   {
+    "id": "pm:next-israeli-government-formed-by-december-15-2026",
+    "s": 0.127
    }
   ],
   "pm:candidate-ac": [
@@ -692,7 +675,7 @@
   "pm:will-trump-speak-to-andy-burnham-by-november-30-2026": [
    {
     "id": "pm:will-trump-meet-with-andy-burnham-by-november-30-2026",
-    "s": 0.762
+    "s": 0.761
    },
    {
     "id": "pm:will-trump-speak-to-miguel-diaz-canel-by-november-30-2026",
@@ -704,7 +687,7 @@
    },
    {
     "id": "pm:will-trump-meet-with-dario-amodei-by-november-30-2026",
-    "s": 0.197
+    "s": 0.196
    }
   ],
   "pm:will-trump-speak-to-miguel-diaz-canel-by-november-30-2026": [
@@ -722,7 +705,7 @@
    },
    {
     "id": "pm:will-trump-meet-with-dario-amodei-by-november-30-2026",
-    "s": 0.185
+    "s": 0.184
    }
   ],
   "pm:will-trump-speak-to-mojtaba-khamenei-by-november-30-2026": [
@@ -740,13 +723,13 @@
    },
    {
     "id": "pm:will-trump-meet-with-dario-amodei-by-november-30-2026",
-    "s": 0.185
+    "s": 0.184
    }
   ],
   "pm:next-us-iran-senior-diplomatic-meeting-by-november-30-2026": [
    {
     "id": "pm:us-x-iran-diplomatic-meeting-by-december-31-2026-20260922",
-    "s": 0.964
+    "s": 0.966
    },
    {
     "id": "pm:us-iran-hormuz-agreement-by-november-30",
@@ -758,35 +741,35 @@
    },
    {
     "id": "pm:will-jared-kushner-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
-    "s": 0.267
+    "s": 0.268
    }
   ],
   "pm:us-x-iran-diplomatic-meeting-by-december-31-2026-20260922": [
    {
     "id": "pm:next-us-iran-senior-diplomatic-meeting-by-november-30-2026",
-    "s": 0.964
+    "s": 0.966
    },
    {
     "id": "pm:us-iran-hormuz-agreement-by-december-31",
-    "s": 0.309
+    "s": 0.306
    },
    {
     "id": "pm:will-jared-kushner-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
-    "s": 0.29
+    "s": 0.289
    },
    {
     "id": "pm:will-abbas-araghchi-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
-    "s": 0.29
+    "s": 0.289
    }
   ],
   "pm:pete-hegseth-out-as-secretary-of-defense-by-october-31-20261001003401433": [
    {
     "id": "pm:marco-rubio-out-as-secretary-of-state-by-november-30-2026",
-    "s": 0.202
+    "s": 0.201
    },
    {
     "id": "pm:next-white-house-press-secretary-announced-by-november-30-2026",
-    "s": 0.172
+    "s": 0.173
    },
    {
     "id": "pm:marco-rubio-out-as-secretary-of-state-by-december-31-2026",
@@ -794,184 +777,188 @@
    },
    {
     "id": "pm:marco-rubio-out-as-secretary-of-state-by-march-31-2027",
-    "s": 0.141
+    "s": 0.144
    }
   ],
   "pm:us-imports-russian-diesel-by-january-31": [
    {
     "id": "pm:us-imports-russian-diesel-by-december-31",
-    "s": 0.787
+    "s": 0.817
    },
    {
     "id": "pm:us-imports-russian-diesel-by-november-30",
-    "s": 0.772
+    "s": 0.8
    },
    {
     "id": "pm:us-imports-russian-diesel-by-march-31",
-    "s": 0.719
+    "s": 0.757
+   },
+   {
+    "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-january-31-2027",
+    "s": 0.248
    }
   ],
   "pm:us-imports-russian-diesel-by-march-31": [
    {
     "id": "pm:us-imports-russian-diesel-by-december-31",
-    "s": 0.882
+    "s": 0.898
    },
    {
     "id": "pm:us-imports-russian-diesel-by-november-30",
-    "s": 0.865
+    "s": 0.88
    },
    {
     "id": "pm:us-imports-russian-diesel-by-january-31",
-    "s": 0.719
+    "s": 0.757
    },
    {
     "id": "pm:jensen-huang-divorce-by-march-31-2027",
-    "s": 0.2
+    "s": 0.176
    }
   ],
   "pm:marco-rubio-out-as-secretary-of-state-by-march-31-2027": [
    {
     "id": "pm:marco-rubio-out-as-secretary-of-state-by-december-31-2026",
-    "s": 0.854
+    "s": 0.874
    },
    {
     "id": "pm:marco-rubio-out-as-secretary-of-state-by-november-30-2026",
-    "s": 0.842
+    "s": 0.86
    },
    {
     "id": "pm:jensen-huang-divorce-by-march-31-2027",
-    "s": 0.299
+    "s": 0.26
    },
    {
-    "id": "pm:will-jensen-huang-publicly-testify-before-congress-by-march-31-2027",
-    "s": 0.236
+    "id": "pm:will-rsa-2048-be-factored-by-march-31-2027",
+    "s": 0.222
    }
   ],
   "pm:marco-rubio-out-as-secretary-of-state-by-december-31-2026": [
    {
     "id": "pm:marco-rubio-out-as-secretary-of-state-by-november-30-2026",
-    "s": 0.96
+    "s": 0.961
    },
    {
     "id": "pm:marco-rubio-out-as-secretary-of-state-by-march-31-2027",
-    "s": 0.854
+    "s": 0.874
    },
    {
     "id": "pm:france-declares-state-of-emergency-by-december-31-2026",
-    "s": 0.219
+    "s": 0.218
    },
    {
     "id": "pm:next-white-house-press-secretary-announced-by-december-31-2026",
-    "s": 0.193
+    "s": 0.196
    }
   ],
   "pm:marco-rubio-out-as-secretary-of-state-by-november-30-2026": [
    {
     "id": "pm:marco-rubio-out-as-secretary-of-state-by-december-31-2026",
-    "s": 0.96
+    "s": 0.961
    },
    {
     "id": "pm:marco-rubio-out-as-secretary-of-state-by-march-31-2027",
-    "s": 0.842
+    "s": 0.86
    },
    {
     "id": "pm:next-white-house-press-secretary-announced-by-november-30-2026",
-    "s": 0.213
+    "s": 0.217
    },
    {
     "id": "pm:pete-hegseth-out-as-secretary-of-defense-by-october-31-20261001003401433",
-    "s": 0.202
+    "s": 0.201
    }
   ],
   "pm:will-the-houthis-enter-saudi-arabia-by-december-31": [],
   "pm:israeli-airspace-closed-by-november-30-2026": [
    {
     "id": "pm:israeli-airspace-closed-by-december-31-2026",
-    "s": 0.954
+    "s": 0.956
    },
    {
     "id": "pm:next-israeli-government-formed-by-december-6-2026",
-    "s": 0.216
+    "s": 0.218
    },
    {
     "id": "pm:next-israeli-government-formed-by-december-15-2026",
-    "s": 0.216
+    "s": 0.218
    },
    {
     "id": "pm:next-israeli-government-formed-by-february-28-2027",
-    "s": 0.166
+    "s": 0.167
    }
   ],
   "pm:israeli-airspace-closed-by-december-31-2026": [
    {
     "id": "pm:israeli-airspace-closed-by-november-30-2026",
-    "s": 0.954
+    "s": 0.956
    },
    {
     "id": "pm:next-israeli-government-formed-by-december-6-2026",
-    "s": 0.248
+    "s": 0.247
    },
    {
     "id": "pm:next-israeli-government-formed-by-december-15-2026",
-    "s": 0.248
+    "s": 0.247
    },
    {
     "id": "pm:next-israeli-government-formed-by-february-28-2027",
-    "s": 0.169
+    "s": 0.17
    }
   ],
   "pm:jensen-huang-divorce-by-march-31-2027": [
    {
     "id": "pm:jensen-huang-divorce-in-2026",
-    "s": 0.769
-   },
-   {
-    "id": "pm:will-jensen-huang-publicly-testify-before-congress-by-march-31-2027",
-    "s": 0.481
+    "s": 0.796
    },
    {
     "id": "pm:jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
-    "s": 0.476
+    "s": 0.477
    },
    {
-    "id": "pm:marco-rubio-out-as-secretary-of-state-by-march-31-2027",
-    "s": 0.299
+    "id": "pm:will-jensen-huang-publicly-testify-before-congress-by-march-31-2027",
+    "s": 0.452
+   },
+   {
+    "id": "pm:will-jensen-huang-be-arrested-by-december-31-2026",
+    "s": 0.283
    }
   ],
   "pm:jensen-huang-divorce-in-2026": [
    {
     "id": "pm:jensen-huang-divorce-by-march-31-2027",
-    "s": 0.769
+    "s": 0.796
    },
    {
     "id": "pm:will-jensen-huang-be-arrested-by-december-31-2026",
-    "s": 0.394
+    "s": 0.393
    },
    {
     "id": "pm:will-6-jensen-huang-affairs-be-reported-by-december-31",
-    "s": 0.342
+    "s": 0.338
    },
    {
     "id": "pm:will-5-jensen-huang-affairs-be-reported-by-december-31",
-    "s": 0.342
+    "s": 0.338
    }
   ],
   "pm:us-x-iran-effective-ceasefire-by-december-31-20261108": [
    {
     "id": "pm:us-x-iran-effective-ceasefire-by-november-30-20261108",
-    "s": 0.933
+    "s": 0.935
    },
    {
     "id": "pm:us-x-iran-effective-ceasefire-by-november-22-20261108",
-    "s": 0.933
+    "s": 0.935
    },
    {
     "id": "pm:israel-x-iran-ceasefire-continues-through-november-30",
-    "s": 0.363
+    "s": 0.364
    },
    {
     "id": "pm:saudi-houthi-ceasefire-agreement-announced-by-december-31",
-    "s": 0.237
+    "s": 0.239
    }
   ],
   "pm:us-x-iran-effective-ceasefire-by-november-30-20261108": [
@@ -981,15 +968,15 @@
    },
    {
     "id": "pm:us-x-iran-effective-ceasefire-by-december-31-20261108",
-    "s": 0.933
+    "s": 0.935
    },
    {
     "id": "pm:israel-x-iran-ceasefire-continues-through-november-30",
-    "s": 0.423
+    "s": 0.422
    },
    {
     "id": "pm:us-x-yemen-ceasefire-continues-through-november-30",
-    "s": 0.264
+    "s": 0.263
    }
   ],
   "pm:us-x-iran-effective-ceasefire-by-november-22-20261108": [
@@ -999,51 +986,51 @@
    },
    {
     "id": "pm:us-x-iran-effective-ceasefire-by-december-31-20261108",
-    "s": 0.933
+    "s": 0.935
    },
    {
     "id": "pm:israel-x-iran-ceasefire-continues-through-november-30",
-    "s": 0.423
+    "s": 0.422
    },
    {
     "id": "pm:us-x-yemen-ceasefire-continues-through-november-30",
-    "s": 0.264
+    "s": 0.263
    }
   ],
   "pm:russia-x-ukraine-energy-ceasefire-agreement-by-december-31-2026": [
    {
     "id": "pm:russia-x-ukraine-energy-ceasefire-agreement-by-november-30-2026",
-    "s": 0.969
+    "s": 0.971
    },
    {
     "id": "pm:saudi-houthi-ceasefire-agreement-announced-by-december-31",
-    "s": 0.306
+    "s": 0.31
    },
    {
     "id": "demo:9",
-    "s": 0.227
+    "s": 0.228
    },
    {
     "id": "pm:us-iran-hormuz-agreement-by-december-31",
-    "s": 0.197
+    "s": 0.194
    }
   ],
   "pm:russia-x-ukraine-energy-ceasefire-agreement-by-november-30-2026": [
    {
     "id": "pm:russia-x-ukraine-energy-ceasefire-agreement-by-december-31-2026",
-    "s": 0.969
+    "s": 0.971
    },
    {
     "id": "pm:saudi-houthi-ceasefire-agreement-announced-by-december-31",
-    "s": 0.279
+    "s": 0.285
    },
    {
     "id": "demo:9",
-    "s": 0.224
+    "s": 0.225
    },
    {
     "id": "pm:us-iran-hormuz-agreement-by-november-30",
-    "s": 0.221
+    "s": 0.22
    }
   ],
   "pm:jensen-huang-resigned-or-removed-and-nvidia-4t-end-of-2026-resigned-under": [
@@ -1053,15 +1040,15 @@
    },
    {
     "id": "pm:jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
-    "s": 0.47
+    "s": 0.432
    },
    {
     "id": "pm:jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
-    "s": 0.415
+    "s": 0.381
    },
    {
-    "id": "pm:kimberly-powell-announced-resignation-or-removal-by-december-31-2026",
-    "s": 0.324
+    "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-december-15-2026",
+    "s": 0.367
    }
   ],
   "pm:jensen-huang-resigned-or-removed-and-nvidia-4t-end-of-2026-resigned-over": [
@@ -1071,87 +1058,33 @@
    },
    {
     "id": "pm:jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
-    "s": 0.47
+    "s": 0.432
    },
    {
     "id": "pm:jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
-    "s": 0.415
+    "s": 0.381
    },
    {
-    "id": "pm:kimberly-powell-announced-resignation-or-removal-by-december-31-2026",
-    "s": 0.324
-   }
-  ],
-  "pm:will-someone-else-win-the-2026-ljubljana-mayoral-election": [
-   {
-    "id": "pm:will-person-z-win-the-2026-ljubljana-mayoral-election",
-    "s": 0.589
-   },
-   {
-    "id": "pm:will-person-y-win-the-2026-ljubljana-mayoral-election",
-    "s": 0.589
-   },
-   {
-    "id": "pm:will-puma-shen-win-the-2026-taipei-mayoral-election-8-or-more-20261103233704877",
-    "s": 0.291
-   },
-   {
-    "id": "pm:will-puma-shen-win-the-2026-taipei-mayoral-election-4-8-20261103233704876",
-    "s": 0.284
-   }
-  ],
-  "pm:will-person-z-win-the-2026-ljubljana-mayoral-election": [
-   {
-    "id": "pm:will-person-y-win-the-2026-ljubljana-mayoral-election",
-    "s": 1
-   },
-   {
-    "id": "pm:will-someone-else-win-the-2026-ljubljana-mayoral-election",
-    "s": 0.589
-   },
-   {
-    "id": "pm:will-puma-shen-win-the-2026-taipei-mayoral-election-8-or-more-20261103233704877",
-    "s": 0.359
-   },
-   {
-    "id": "pm:will-puma-shen-win-the-2026-taipei-mayoral-election-4-8-20261103233704876",
-    "s": 0.351
-   }
-  ],
-  "pm:will-person-y-win-the-2026-ljubljana-mayoral-election": [
-   {
-    "id": "pm:will-person-z-win-the-2026-ljubljana-mayoral-election",
-    "s": 1
-   },
-   {
-    "id": "pm:will-someone-else-win-the-2026-ljubljana-mayoral-election",
-    "s": 0.589
-   },
-   {
-    "id": "pm:will-puma-shen-win-the-2026-taipei-mayoral-election-8-or-more-20261103233704877",
-    "s": 0.359
-   },
-   {
-    "id": "pm:will-puma-shen-win-the-2026-taipei-mayoral-election-4-8-20261103233704876",
-    "s": 0.351
+    "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-december-15-2026",
+    "s": 0.367
    }
   ],
   "pm:will-7-or-more-jensen-huang-affairs-be-reported-by-december-31": [
    {
     "id": "pm:will-6-jensen-huang-affairs-be-reported-by-december-31",
-    "s": 0.84
+    "s": 0.839
    },
    {
     "id": "pm:will-5-jensen-huang-affairs-be-reported-by-december-31",
-    "s": 0.84
+    "s": 0.839
    },
    {
     "id": "pm:jensen-huang-divorce-in-2026",
-    "s": 0.287
+    "s": 0.284
    },
    {
     "id": "pm:will-jensen-huang-be-arrested-by-december-31-2026",
-    "s": 0.269
+    "s": 0.266
    }
   ],
   "pm:will-6-jensen-huang-affairs-be-reported-by-december-31": [
@@ -1161,15 +1094,15 @@
    },
    {
     "id": "pm:will-7-or-more-jensen-huang-affairs-be-reported-by-december-31",
-    "s": 0.84
+    "s": 0.839
    },
    {
     "id": "pm:jensen-huang-divorce-in-2026",
-    "s": 0.342
+    "s": 0.338
    },
    {
     "id": "pm:will-jensen-huang-be-arrested-by-december-31-2026",
-    "s": 0.321
+    "s": 0.317
    }
   ],
   "pm:will-5-jensen-huang-affairs-be-reported-by-december-31": [
@@ -1179,51 +1112,51 @@
    },
    {
     "id": "pm:will-7-or-more-jensen-huang-affairs-be-reported-by-december-31",
-    "s": 0.84
+    "s": 0.839
    },
    {
     "id": "pm:jensen-huang-divorce-in-2026",
-    "s": 0.342
+    "s": 0.338
    },
    {
     "id": "pm:will-jensen-huang-be-arrested-by-december-31-2026",
-    "s": 0.321
+    "s": 0.317
    }
   ],
   "pm:will-jensen-huang-join-spacex-by-december-31-2026": [
    {
     "id": "pm:jensen-huang-divorce-in-2026",
-    "s": 0.309
+    "s": 0.307
    },
    {
     "id": "pm:will-jensen-huang-be-arrested-by-december-31-2026",
-    "s": 0.289
+    "s": 0.288
    },
    {
     "id": "pm:will-6-jensen-huang-affairs-be-reported-by-december-31",
-    "s": 0.251
+    "s": 0.248
    },
    {
     "id": "pm:will-5-jensen-huang-affairs-be-reported-by-december-31",
-    "s": 0.251
+    "s": 0.248
    }
   ],
   "pm:will-jensen-huang-be-arrested-by-december-31-2026": [
    {
     "id": "pm:jensen-huang-divorce-in-2026",
-    "s": 0.394
+    "s": 0.393
    },
    {
     "id": "pm:will-6-jensen-huang-affairs-be-reported-by-december-31",
-    "s": 0.321
+    "s": 0.317
    },
    {
     "id": "pm:will-5-jensen-huang-affairs-be-reported-by-december-31",
-    "s": 0.321
+    "s": 0.317
    },
    {
-    "id": "pm:will-jensen-huang-join-spacex-by-december-31-2026",
-    "s": 0.289
+    "id": "pm:jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
+    "s": 0.304
    }
   ],
   "pm:faa-outage-attributed-to-hack": [
@@ -1274,76 +1207,22 @@
     "s": 0.16
    }
   ],
-  "pm:will-another-party-win-the-most-seats-in-the-2026-spanish-general-election": [
-   {
-    "id": "pm:will-party-ad-win-the-most-seats-in-the-2026-spanish-general-election",
-    "s": 0.93
-   },
-   {
-    "id": "pm:will-party-ac-win-the-most-seats-in-the-2026-spanish-general-election",
-    "s": 0.93
-   },
-   {
-    "id": "demo:2",
-    "s": 0.273
-   },
-   {
-    "id": "pm:will-person-z-win-the-2026-ljubljana-mayoral-election",
-    "s": 0.199
-   }
-  ],
-  "pm:will-party-ad-win-the-most-seats-in-the-2026-spanish-general-election": [
-   {
-    "id": "pm:will-party-ac-win-the-most-seats-in-the-2026-spanish-general-election",
-    "s": 1
-   },
-   {
-    "id": "pm:will-another-party-win-the-most-seats-in-the-2026-spanish-general-election",
-    "s": 0.93
-   },
-   {
-    "id": "demo:2",
-    "s": 0.294
-   },
-   {
-    "id": "pm:will-person-z-win-the-2026-ljubljana-mayoral-election",
-    "s": 0.214
-   }
-  ],
-  "pm:will-party-ac-win-the-most-seats-in-the-2026-spanish-general-election": [
-   {
-    "id": "pm:will-party-ad-win-the-most-seats-in-the-2026-spanish-general-election",
-    "s": 1
-   },
-   {
-    "id": "pm:will-another-party-win-the-most-seats-in-the-2026-spanish-general-election",
-    "s": 0.93
-   },
-   {
-    "id": "demo:2",
-    "s": 0.294
-   },
-   {
-    "id": "pm:will-person-z-win-the-2026-ljubljana-mayoral-election",
-    "s": 0.214
-   }
-  ],
   "pm:will-jensen-huang-publicly-testify-before-congress-by-march-31-2027": [
    {
     "id": "pm:will-jensen-huang-publicly-testify-before-congress-by-december-31-2026",
-    "s": 0.863
+    "s": 0.881
    },
    {
     "id": "pm:will-jensen-huang-publicly-testify-before-congress-by-december-3-2026",
-    "s": 0.863
+    "s": 0.881
    },
    {
     "id": "pm:jensen-huang-divorce-by-march-31-2027",
-    "s": 0.481
+    "s": 0.452
    },
    {
     "id": "pm:jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
-    "s": 0.376
+    "s": 0.372
    }
   ],
   "pm:will-jensen-huang-publicly-testify-before-congress-by-december-31-2026": [
@@ -1353,15 +1232,15 @@
    },
    {
     "id": "pm:will-jensen-huang-publicly-testify-before-congress-by-march-31-2027",
-    "s": 0.863
+    "s": 0.881
    },
    {
     "id": "pm:jensen-huang-divorce-in-2026",
-    "s": 0.305
+    "s": 0.304
    },
    {
     "id": "pm:will-jensen-huang-be-arrested-by-december-31-2026",
-    "s": 0.286
+    "s": 0.285
    }
   ],
   "pm:will-trump-meet-with-dario-amodei-by-november-30-2026": [
@@ -1375,11 +1254,11 @@
    },
    {
     "id": "pm:will-trump-speak-to-andy-burnham-by-november-30-2026",
-    "s": 0.197
+    "s": 0.196
    },
    {
     "id": "pm:will-trump-speak-to-miguel-diaz-canel-by-november-30-2026",
-    "s": 0.185
+    "s": 0.184
    }
   ],
   "pm:will-trump-meet-with-sam-altman-by-november-30-2026": [
@@ -1393,17 +1272,17 @@
    },
    {
     "id": "pm:will-trump-speak-to-andy-burnham-by-november-30-2026",
-    "s": 0.197
+    "s": 0.196
    },
    {
     "id": "pm:will-trump-speak-to-miguel-diaz-canel-by-november-30-2026",
-    "s": 0.185
+    "s": 0.184
    }
   ],
   "pm:will-trump-meet-with-andy-burnham-by-november-30-2026": [
    {
     "id": "pm:will-trump-speak-to-andy-burnham-by-november-30-2026",
-    "s": 0.762
+    "s": 0.761
    },
    {
     "id": "pm:will-trump-meet-with-dario-amodei-by-november-30-2026",
@@ -1421,145 +1300,145 @@
   "pm:jensen-huang-announced-resignation-or-removal-again-by-march-31-2027": [
    {
     "id": "pm:jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
-    "s": 0.865
+    "s": 0.867
+   },
+   {
+    "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-march-31-2027",
+    "s": 0.481
    },
    {
     "id": "pm:jensen-huang-divorce-by-march-31-2027",
-    "s": 0.476
+    "s": 0.477
    },
    {
     "id": "pm:jensen-huang-resigned-or-removed-and-nvidia-4t-end-of-2026-resigned-under",
-    "s": 0.415
-   },
-   {
-    "id": "pm:jensen-huang-resigned-or-removed-and-nvidia-4t-end-of-2026-resigned-over",
-    "s": 0.415
+    "s": 0.381
    }
   ],
   "pm:jensen-huang-announced-resignation-or-removal-again-by-december-31-2026": [
    {
     "id": "pm:jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
-    "s": 0.865
-   },
-   {
-    "id": "pm:kimberly-powell-announced-resignation-or-removal-by-december-31-2026",
-    "s": 0.489
+    "s": 0.867
    },
    {
     "id": "pm:jensen-huang-resigned-or-removed-and-nvidia-4t-end-of-2026-resigned-under",
-    "s": 0.47
+    "s": 0.432
    },
    {
     "id": "pm:jensen-huang-resigned-or-removed-and-nvidia-4t-end-of-2026-resigned-over",
-    "s": 0.47
+    "s": 0.432
+   },
+   {
+    "id": "pm:kimberly-powell-announced-resignation-or-removal-by-december-31-2026",
+    "s": 0.411
    }
   ],
   "pm:kimberly-powell-announced-resignation-or-removal-by-december-31-2026": [
    {
     "id": "pm:kimberly-powell-announced-resignation-or-removal-by-november-30-2026",
-    "s": 0.967
+    "s": 0.964
    },
    {
     "id": "pm:jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
-    "s": 0.489
+    "s": 0.411
    },
    {
-    "id": "pm:jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
-    "s": 0.41
+    "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-december-15-2026",
+    "s": 0.355
    },
    {
-    "id": "pm:jensen-huang-resigned-or-removed-and-nvidia-4t-end-of-2026-resigned-under",
-    "s": 0.324
+    "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-december-31-2026",
+    "s": 0.355
    }
   ],
   "pm:kimberly-powell-announced-resignation-or-removal-by-november-30-2026": [
    {
     "id": "pm:kimberly-powell-announced-resignation-or-removal-by-december-31-2026",
-    "s": 0.967
+    "s": 0.964
    },
    {
     "id": "pm:jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
-    "s": 0.461
+    "s": 0.381
    },
    {
     "id": "pm:jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
-    "s": 0.405
+    "s": 0.333
    },
    {
-    "id": "pm:jensen-huang-resigned-or-removed-and-nvidia-4t-end-of-2026-resigned-under",
-    "s": 0.321
+    "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-december-15-2026",
+    "s": 0.329
    }
   ],
   "pm:will-puma-shen-win-the-2026-taipei-mayoral-election-8-or-more-20261103233704877": [
    {
     "id": "pm:will-puma-shen-win-the-2026-taipei-mayoral-election-4-8-20261103233704876",
-    "s": 0.779
+    "s": 0.812
    },
    {
     "id": "pm:will-puma-shen-win-the-2026-taipei-mayoral-election-less-than-4-20261103233704875",
-    "s": 0.779
+    "s": 0.812
    },
    {
-    "id": "pm:will-person-z-win-the-2026-ljubljana-mayoral-election",
-    "s": 0.359
+    "id": "pm:will-7-or-more-jensen-huang-affairs-be-reported-by-december-31",
+    "s": 0.226
    },
    {
-    "id": "pm:will-person-y-win-the-2026-ljubljana-mayoral-election",
-    "s": 0.359
+    "id": "demo:2",
+    "s": 0.152
    }
   ],
   "pm:will-puma-shen-win-the-2026-taipei-mayoral-election-4-8-20261103233704876": [
    {
     "id": "pm:will-puma-shen-win-the-2026-taipei-mayoral-election-8-or-more-20261103233704877",
-    "s": 0.779
+    "s": 0.812
    },
    {
     "id": "pm:will-puma-shen-win-the-2026-taipei-mayoral-election-less-than-4-20261103233704875",
-    "s": 0.761
+    "s": 0.795
    },
    {
-    "id": "pm:will-person-z-win-the-2026-ljubljana-mayoral-election",
-    "s": 0.351
+    "id": "demo:2",
+    "s": 0.149
    },
    {
-    "id": "pm:will-person-y-win-the-2026-ljubljana-mayoral-election",
-    "s": 0.351
+    "id": "demo:1",
+    "s": 0.142
    }
   ],
   "pm:will-puma-shen-win-the-2026-taipei-mayoral-election-less-than-4-20261103233704875": [
    {
     "id": "pm:will-puma-shen-win-the-2026-taipei-mayoral-election-8-or-more-20261103233704877",
-    "s": 0.779
+    "s": 0.812
    },
    {
     "id": "pm:will-puma-shen-win-the-2026-taipei-mayoral-election-4-8-20261103233704876",
-    "s": 0.761
+    "s": 0.795
    },
    {
-    "id": "pm:will-person-z-win-the-2026-ljubljana-mayoral-election",
-    "s": 0.351
+    "id": "demo:2",
+    "s": 0.149
    },
    {
-    "id": "pm:will-person-y-win-the-2026-ljubljana-mayoral-election",
-    "s": 0.351
+    "id": "demo:1",
+    "s": 0.142
    }
   ],
   "pm:open-source-model-ranked-1-on-arena-by-march-31-2027": [
    {
     "id": "pm:jensen-huang-divorce-by-march-31-2027",
-    "s": 0.242
+    "s": 0.209
    },
    {
-    "id": "pm:marco-rubio-out-as-secretary-of-state-by-march-31-2027",
-    "s": 0.197
-   },
-   {
-    "id": "pm:will-jensen-huang-publicly-testify-before-congress-by-march-31-2027",
-    "s": 0.191
+    "id": "pm:will-rsa-2048-be-factored-by-march-31-2027",
+    "s": 0.179
    },
    {
     "id": "pm:jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
-    "s": 0.19
+    "s": 0.172
+   },
+   {
+    "id": "pm:marco-rubio-out-as-secretary-of-state-by-march-31-2027",
+    "s": 0.167
    }
   ],
   "pm:will-jensen-huang-publicly-testify-before-congress-by-december-3-2026": [
@@ -1569,15 +1448,15 @@
    },
    {
     "id": "pm:will-jensen-huang-publicly-testify-before-congress-by-march-31-2027",
-    "s": 0.863
+    "s": 0.881
    },
    {
     "id": "pm:jensen-huang-divorce-in-2026",
-    "s": 0.305
+    "s": 0.304
    },
    {
     "id": "pm:will-jensen-huang-be-arrested-by-december-31-2026",
-    "s": 0.286
+    "s": 0.285
    }
   ],
   "pm:faa-ground-stop-cause-emp": [
@@ -1615,15 +1494,15 @@
    },
    {
     "id": "pm:next-israeli-government-formed-by-february-28-2027",
-    "s": 0.779
+    "s": 0.786
    },
    {
     "id": "pm:israeli-airspace-closed-by-december-31-2026",
-    "s": 0.248
+    "s": 0.247
    },
    {
     "id": "pm:israeli-airspace-closed-by-november-30-2026",
-    "s": 0.216
+    "s": 0.218
    }
   ],
   "pm:next-israeli-government-formed-by-december-15-2026": [
@@ -1633,33 +1512,123 @@
    },
    {
     "id": "pm:next-israeli-government-formed-by-february-28-2027",
-    "s": 0.779
+    "s": 0.786
    },
    {
     "id": "pm:israeli-airspace-closed-by-december-31-2026",
-    "s": 0.248
+    "s": 0.247
    },
    {
     "id": "pm:israeli-airspace-closed-by-november-30-2026",
-    "s": 0.216
+    "s": 0.218
    }
   ],
   "pm:next-israeli-government-formed-by-february-28-2027": [
    {
     "id": "pm:next-israeli-government-formed-by-december-6-2026",
-    "s": 0.779
+    "s": 0.786
    },
    {
     "id": "pm:next-israeli-government-formed-by-december-15-2026",
-    "s": 0.779
+    "s": 0.786
    },
    {
     "id": "pm:israeli-airspace-closed-by-december-31-2026",
-    "s": 0.169
+    "s": 0.17
    },
    {
     "id": "pm:israeli-airspace-closed-by-november-30-2026",
-    "s": 0.166
+    "s": 0.167
+   }
+  ],
+  "pm:will-rsa-2048-be-factored-by-march-31-2027": [
+   {
+    "id": "pm:jensen-huang-divorce-by-march-31-2027",
+    "s": 0.277
+   },
+   {
+    "id": "pm:jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
+    "s": 0.228
+   },
+   {
+    "id": "pm:marco-rubio-out-as-secretary-of-state-by-march-31-2027",
+    "s": 0.222
+   },
+   {
+    "id": "pm:will-jensen-huang-publicly-testify-before-congress-by-march-31-2027",
+    "s": 0.216
+   }
+  ],
+  "pm:another-nvidia-board-member-announced-resignation-or-removal-by-december-15-2026": [
+   {
+    "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-december-31-2026",
+    "s": 1
+   },
+   {
+    "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-march-31-2027",
+    "s": 0.897
+   },
+   {
+    "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-january-31-2027",
+    "s": 0.847
+   },
+   {
+    "id": "pm:jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
+    "s": 0.378
+   }
+  ],
+  "pm:another-nvidia-board-member-announced-resignation-or-removal-by-march-31-2027": [
+   {
+    "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-december-15-2026",
+    "s": 0.897
+   },
+   {
+    "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-december-31-2026",
+    "s": 0.897
+   },
+   {
+    "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-january-31-2027",
+    "s": 0.851
+   },
+   {
+    "id": "pm:jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
+    "s": 0.481
+   }
+  ],
+  "pm:another-nvidia-board-member-announced-resignation-or-removal-by-january-31-2027": [
+   {
+    "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-march-31-2027",
+    "s": 0.851
+   },
+   {
+    "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-december-15-2026",
+    "s": 0.847
+   },
+   {
+    "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-december-31-2026",
+    "s": 0.847
+   },
+   {
+    "id": "pm:jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
+    "s": 0.349
+   }
+  ],
+  "pm:another-nvidia-board-member-announced-resignation-or-removal-by-december-31-2026": [
+   {
+    "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-december-15-2026",
+    "s": 1
+   },
+   {
+    "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-march-31-2027",
+    "s": 0.897
+   },
+   {
+    "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-january-31-2027",
+    "s": 0.847
+   },
+   {
+    "id": "pm:jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
+    "s": 0.378
    }
   ]
  }
