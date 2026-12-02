@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T19:15:03.183Z",
+ "generated": "2026-12-02T02:32:41.009Z",
  "bls": {
   "CUUR0000SA0": [
    {
@@ -634,38 +634,6 @@
  },
  "worldbank": {
   "USA": {
-   "gdp": [
-    {
-     "page": 1,
-     "pages": 1,
-     "per_page": 8,
-     "total": 5,
-     "sourceid": "2",
-     "lastupdated": "2026-11-11"
-    },
-    [
-     {
-      "date": "2025",
-      "value": 2.16138195623856
-     },
-     {
-      "date": "2024",
-      "value": 2.79318715363841
-     },
-     {
-      "date": "2023",
-      "value": 2.93436322440155
-     },
-     {
-      "date": "2022",
-      "value": 2.52421385073222
-     },
-     {
-      "date": "2021",
-      "value": 6.15202247867526
-     }
-    ]
-   ],
    "cpi": [
     {
      "page": 1,
@@ -697,10 +665,8 @@
       "value": 4.69785886363742
      }
     ]
-   ]
-  },
-  "CHN": {
-   "cpi": [
+   ],
+   "gdp": [
     {
      "page": 1,
      "pages": 1,
@@ -712,26 +678,28 @@
     [
      {
       "date": "2025",
-      "value": 0.0595646916565402
+      "value": 2.16138195623856
      },
      {
       "date": "2024",
-      "value": 0.218128938439177
+      "value": 2.79318715363841
      },
      {
       "date": "2023",
-      "value": 0.23483682889305
+      "value": 2.93436322440155
      },
      {
       "date": "2022",
-      "value": 1.9735755573905
+      "value": 2.52421385073222
      },
      {
       "date": "2021",
-      "value": 0.981015135544881
+      "value": 6.15202247867526
      }
     ]
-   ],
+   ]
+  },
+  "CHN": {
    "gdp": [
     {
      "page": 1,
@@ -761,6 +729,38 @@
      {
       "date": "2021",
       "value": 8.57038414981781
+     }
+    ]
+   ],
+   "cpi": [
+    {
+     "page": 1,
+     "pages": 1,
+     "per_page": 8,
+     "total": 5,
+     "sourceid": "2",
+     "lastupdated": "2026-11-11"
+    },
+    [
+     {
+      "date": "2025",
+      "value": 0.0595646916565402
+     },
+     {
+      "date": "2024",
+      "value": 0.218128938439177
+     },
+     {
+      "date": "2023",
+      "value": 0.23483682889305
+     },
+     {
+      "date": "2022",
+      "value": 1.9735755573905
+     },
+     {
+      "date": "2021",
+      "value": 0.981015135544881
      }
     ]
    ]
@@ -832,38 +832,6 @@
    ]
   },
   "JPN": {
-   "cpi": [
-    {
-     "page": 1,
-     "pages": 1,
-     "per_page": 8,
-     "total": 5,
-     "sourceid": "2",
-     "lastupdated": "2026-11-11"
-    },
-    [
-     {
-      "date": "2025",
-      "value": 3.17253034260247
-     },
-     {
-      "date": "2024",
-      "value": 2.7385368163524
-     },
-     {
-      "date": "2023",
-      "value": 3.26813365933163
-     },
-     {
-      "date": "2022",
-      "value": 2.49770278172254
-     },
-     {
-      "date": "2021",
-      "value": -0.233352779398263
-     }
-    ]
-   ],
    "gdp": [
     {
      "page": 1,
@@ -893,6 +861,38 @@
      {
       "date": "2021",
       "value": 3.56419531474475
+     }
+    ]
+   ],
+   "cpi": [
+    {
+     "page": 1,
+     "pages": 1,
+     "per_page": 8,
+     "total": 5,
+     "sourceid": "2",
+     "lastupdated": "2026-11-11"
+    },
+    [
+     {
+      "date": "2025",
+      "value": 3.17253034260247
+     },
+     {
+      "date": "2024",
+      "value": 2.7385368163524
+     },
+     {
+      "date": "2023",
+      "value": 3.26813365933163
+     },
+     {
+      "date": "2022",
+      "value": 2.49770278172254
+     },
+     {
+      "date": "2021",
+      "value": -0.233352779398263
      }
     ]
    ]
@@ -1592,121 +1592,113 @@
  "fx": {
   "amount": 1,
   "base": "USD",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "rates": {
-   "CNY": 6.6525,
-   "EUR": 0.91794,
-   "GBP": 0.76639,
-   "JPY": 159.64
+   "CNY": 6.6646,
+   "EUR": 0.91684,
+   "GBP": 0.76596,
+   "JPY": 159.87
   }
  },
  "quotes": {
-  "GOOGL": {
+  "MSFT": {
    "data": {
-    "p": 292.91,
-    "cp": 6.53
+    "p": 475.46,
+    "cp": -2.41
    }
   },
   "AAPL": {
    "data": {
-    "p": 355.13,
-    "cp": -0.95
-   }
-  },
-  "MSFT": {
-   "data": {
-    "p": 487.73,
-    "cp": -1.04
+    "p": 351.19,
+    "cp": -0.79
    }
   },
   "NVDA": {
    "data": {
-    "p": 150.8,
-    "cp": 0.21
+    "p": 156.67,
+    "cp": 2.7
    }
   },
-  "AVGO": {
+  "GOOGL": {
    "data": {
-    "p": 328.97,
-    "cp": 5.32
-   }
-  },
-  "MU": {
-   "data": {
-    "p": 700.45,
-    "cp": 8.27
+    "p": 299.975,
+    "cp": 1.63
    }
   },
   "META": {
    "data": {
-    "p": 633.11,
-    "cp": 0.66
+    "p": 647.97,
+    "cp": 2.29
+   }
+  },
+  "MU": {
+   "data": {
+    "p": 731.58,
+    "cp": 5.96
+   }
+  },
+  "AVGO": {
+   "data": {
+    "p": 341.86,
+    "cp": 5.41
    }
   },
   "VRT": {
    "data": {
-    "p": 186.15,
-    "cp": 4.16
+    "p": 202.65,
+    "cp": 7.94
    }
   },
   "TSLA": {
    "data": {
-    "p": 412.07,
-    "cp": 3.02
-   }
-  },
-  "LLY": {
-   "data": {
-    "p": 1393.83,
-    "cp": 0.1
-   }
-  },
-  "ISRG": {
-   "data": {
-    "p": 428.61,
-    "cp": -0.36
+    "p": 424.46,
+    "cp": 2.59
    }
   },
   "NVO": {
    "data": {
-    "p": 40.9,
-    "cp": -0.41
+    "p": 40.78,
+    "cp": -0.88
    }
   },
-  "RKLB": {
+  "ISRG": {
    "data": {
-    "p": 54.69,
-    "cp": 7.49
+    "p": 416.49,
+    "cp": -2.88
+   }
+  },
+  "LLY": {
+   "data": {
+    "p": 1376.94,
+    "cp": -1.25
    }
   },
   "CEG": {
    "data": {
-    "p": 238.97,
-    "cp": 0.37
-   }
-  },
-  "IONQ": {
-   "data": {
-    "p": 26.5,
-    "cp": 6.13
+    "p": 253.43,
+    "cp": 5.73
    }
   },
   "GEV": {
    "data": {
-    "p": 771.29,
-    "cp": 4.89
+    "p": 802.72,
+    "cp": 3.41
+   }
+  },
+  "IONQ": {
+   "data": {
+    "p": 27.89,
+    "cp": 6.21
+   }
+  },
+  "RKLB": {
+   "data": {
+    "p": 58.19,
+    "cp": 7.22
    }
   }
  },
  "vix": [
-  {
-   "d": "2024-11-22",
-   "c": 15.24
-  },
-  {
-   "d": "2024-11-25",
-   "c": 14.6
-  },
   {
    "d": "2024-11-26",
    "c": 14.1
@@ -3778,6 +3770,14 @@
   {
    "d": "2026-11-27",
    "c": 23.81
+  },
+  {
+   "d": "2026-11-30",
+   "c": 21.96
+  },
+  {
+   "d": "2026-12-01",
+   "c": 19.26
   }
  ],
  "treasury_curve": [
@@ -6640,60 +6640,60 @@
  ],
  "coingecko": {
   "bitcoin": {
-   "usd": 58275,
-   "usd_24h_change": -3.7919401661685432
+   "usd": 59693,
+   "usd_24h_change": -0.8599746240050946
   },
   "ethereum": {
-   "usd": 1627.98,
-   "usd_24h_change": -2.5641576710827865
+   "usd": 1659.06,
+   "usd_24h_change": -1.5828093723471086
   },
   "solana": {
-   "usd": 70.37,
-   "usd_24h_change": -2.9671315367306317
+   "usd": 72.3,
+   "usd_24h_change": -1.6526167347389233
   }
  },
  "polymarket": [
   {
+   "question": "Pacers vs. Cavaliers",
+   "slug": "nba-ind-cle-2026-12-01",
+   "volume24hr": 2548403.690928,
+   "outcomePrices": "[\"0.9995\", \"0.0005\"]",
+   "outcomes": "[\"Pacers\", \"Cavaliers\"]"
+  },
+  {
+   "question": "Grizzlies vs. 76ers",
+   "slug": "nba-mem-phi-2026-12-01",
+   "volume24hr": 2068846.161698,
+   "outcomePrices": "[\"0.0005\", \"0.9995\"]",
+   "outcomes": "[\"Grizzlies\", \"76ers\"]"
+  },
+  {
    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
    "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
-   "volume24hr": 1833310.3879670005,
-   "outcomePrices": "[\"0.9555\", \"0.0445\"]",
+   "volume24hr": 1931166.6348509998,
+   "outcomePrices": "[\"0.9305\", \"0.0695\"]",
    "outcomes": "[\"Yes\", \"No\"]"
   },
   {
    "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
    "slug": "will-the-fed-increase-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808637",
-   "volume24hr": 1760957.310245,
-   "outcomePrices": "[\"0.0225\", \"0.9775\"]",
-   "outcomes": "[\"Yes\", \"No\"]"
-  },
-  {
-   "question": "Will Bitcoin dip to $50,000 by December 31, 2026?",
-   "slug": "will-bitcoin-dip-to-50000-by-december-31-2026-454-325-222-878-949-487-451-853-523-111",
-   "volume24hr": 1554065.703223,
-   "outcomePrices": "[\"0.35\", \"0.65\"]",
-   "outcomes": "[\"Yes\", \"No\"]"
-  },
-  {
-   "question": "Will Pedro Sánchez be the next Prime Minister of Spain?",
-   "slug": "will-pedro-sanchez-be-the-next-prime-minister-of-spain-20260625005710096",
-   "volume24hr": 1403769.7411429998,
-   "outcomePrices": "[\"0.0035\", \"0.9965\"]",
+   "volume24hr": 1751800.823365,
+   "outcomePrices": "[\"0.0525\", \"0.9475\"]",
    "outcomes": "[\"Yes\", \"No\"]"
   },
   {
    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
    "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635",
-   "volume24hr": 951222.635475,
-   "outcomePrices": "[\"0.0215\", \"0.9785\"]",
+   "volume24hr": 1638559.9622570002,
+   "outcomePrices": "[\"0.0155\", \"0.9845\"]",
    "outcomes": "[\"Yes\", \"No\"]"
   },
   {
-   "question": "Nuggets vs. Pistons",
-   "slug": "nba-den-det-2026-11-30",
-   "volume24hr": 874340.463595,
-   "outcomePrices": "[\"0.445\", \"0.555\"]",
-   "outcomes": "[\"Nuggets\", \"Pistons\"]"
+   "question": "Knicks vs. Bulls",
+   "slug": "nba-nyk-chi-2026-12-01",
+   "volume24hr": 1092073.8179149996,
+   "outcomePrices": "[\"0.825\", \"0.175\"]",
+   "outcomes": "[\"Knicks\", \"Bulls\"]"
   }
  ]
 }

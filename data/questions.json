@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:17:15.362Z",
+ "updated": "2026-12-02T02:35:02.646Z",
  "questions": [
   {
    "slug": "us-x-iran-ceasefire-continues-through-october-31-20260917",
@@ -51,7 +51,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-09-26T15:49:29.375Z",
    "priceAtCapture": 0.065,
-   "price": 0.0215,
+   "price": 0.0175,
    "closed": false,
    "resolved": null,
    "topic": "other"
@@ -260,7 +260,7 @@
    "endDate": "2026-12-09T00:00:00Z",
    "capturedAt": "2026-09-30T12:37:09.469Z",
    "priceAtCapture": 0.825,
-   "price": 0.976,
+   "price": 0.975,
    "closed": false,
    "resolved": null,
    "topic": "economy"
@@ -649,7 +649,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-10-07T13:26:35.094Z",
    "priceAtCapture": 0.205,
-   "price": 0.1465,
+   "price": 0.1115,
    "closed": false,
    "resolved": null,
    "topic": "tech"
@@ -1034,7 +1034,7 @@
    "endDate": "2026-11-30T20:29:00Z",
    "capturedAt": "2026-10-09T17:17:53.945Z",
    "priceAtCapture": 0.635,
-   "price": 0.9955,
+   "price": 0.9975,
    "closed": false,
    "resolved": null
   },
@@ -1058,7 +1058,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-10-09T17:17:53.945Z",
    "priceAtCapture": 0.68,
-   "price": 0.455,
+   "price": 0.415,
    "closed": false,
    "resolved": null
   },
@@ -1082,9 +1082,10 @@
    "endDate": "2026-12-01T04:59:00Z",
    "capturedAt": "2026-10-09T17:17:53.945Z",
    "priceAtCapture": 0.34,
-   "price": 0.0015,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2026-12-01 07:16:52.319608+00"
   },
   {
    "slug": "us-iran-ceasefire-continues-through-the-midterms",
@@ -1433,7 +1434,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-10-12T15:28:23.121Z",
    "priceAtCapture": 0.031,
-   "price": 0.0215,
+   "price": 0.019,
    "closed": false,
    "resolved": null
   },
@@ -1908,7 +1909,7 @@
    "endDate": "2026-12-31T23:59:00Z",
    "capturedAt": "2026-10-14T11:54:50.659Z",
    "priceAtCapture": 0.295,
-   "price": 0.12,
+   "price": 0.115,
    "closed": false,
    "resolved": null
   },
@@ -1933,7 +1934,7 @@
    "endDate": "2026-12-31T23:59:00Z",
    "capturedAt": "2026-10-14T11:54:50.659Z",
    "priceAtCapture": 0.405,
-   "price": 0.125,
+   "price": 0.095,
    "closed": false,
    "resolved": null
   },
@@ -1958,7 +1959,7 @@
    "endDate": "2026-12-31T23:59:00Z",
    "capturedAt": "2026-10-14T11:54:50.659Z",
    "priceAtCapture": 0.415,
-   "price": 0.1,
+   "price": 0.08,
    "closed": false,
    "resolved": null
   },
@@ -1983,9 +1984,10 @@
    "endDate": "2026-11-30T23:59:00Z",
    "capturedAt": "2026-10-14T11:54:50.659Z",
    "priceAtCapture": 0.675,
-   "price": 0.9785,
-   "closed": false,
-   "resolved": null
+   "price": 1,
+   "closed": true,
+   "resolved": 1,
+   "resolvedAt": "2026-12-02 01:26:35.34503+00"
   },
   {
    "slug": "will-mohammed-bin-salman-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026",
@@ -2008,7 +2010,7 @@
    "endDate": "2026-12-31T23:59:00Z",
    "capturedAt": "2026-10-14T11:54:50.659Z",
    "priceAtCapture": 0.0455,
-   "price": 0.0195,
+   "price": 0.0165,
    "closed": false,
    "resolved": null
   },
@@ -2033,7 +2035,7 @@
    "endDate": "2026-12-31T23:59:00Z",
    "capturedAt": "2026-10-14T11:54:50.659Z",
    "priceAtCapture": 0.4,
-   "price": 0.105,
+   "price": 0.085,
    "closed": false,
    "resolved": null
   },
@@ -2078,7 +2080,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-10-15T11:32:19.686Z",
    "priceAtCapture": 0.3,
-   "price": 0.105,
+   "price": 0.065,
    "closed": false,
    "resolved": null
   },
@@ -2100,7 +2102,7 @@
    "endDate": "2026-12-01T04:59:00Z",
    "capturedAt": "2026-10-15T11:32:19.686Z",
    "priceAtCapture": 0.22,
-   "price": 0.004,
+   "price": 0.0015,
    "closed": false,
    "resolved": null
   },
@@ -2151,9 +2153,10 @@
    "endDate": "2026-12-01T04:59:00Z",
    "capturedAt": "2026-10-16T11:27:31.959Z",
    "priceAtCapture": 0.255,
-   "price": 0.011,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2026-12-01 08:39:08.614879+00"
   },
   {
    "slug": "perim-island-no-longer-under-houthi-control-by-december-31-20260916",
@@ -2176,7 +2179,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-10-16T11:27:31.959Z",
    "priceAtCapture": 0.295,
-   "price": 0.027,
+   "price": 0.0245,
    "closed": false,
    "resolved": null
   },
@@ -2224,9 +2227,10 @@
    "endDate": "2026-12-01T04:59:00Z",
    "capturedAt": "2026-10-18T11:07:43.076Z",
    "priceAtCapture": 0.595,
-   "price": 0.0135,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2026-12-01 07:02:22.345464+00"
   },
   {
    "slug": "next-white-house-press-secretary-announced-by-december-31-2026",
@@ -2246,7 +2250,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-10-18T11:07:43.076Z",
    "priceAtCapture": 0.805,
-   "price": 0.375,
+   "price": 0.275,
    "closed": false,
    "resolved": null
   },
@@ -2384,7 +2388,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-10-19T13:18:37.159Z",
    "priceAtCapture": 0.038,
-   "price": 0.012,
+   "price": 0.0105,
    "closed": false,
    "resolved": null
   },
@@ -2529,7 +2533,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-10-19T13:18:37.159Z",
    "priceAtCapture": 0.225,
-   "price": 0.155,
+   "price": 0.1,
    "closed": false,
    "resolved": null
   },
@@ -2577,7 +2581,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-10-20T11:39:23.807Z",
    "priceAtCapture": 0.165,
-   "price": 0.012,
+   "price": 0.0115,
    "closed": false,
    "resolved": null
   },
@@ -2626,7 +2630,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-10-21T11:51:26.911Z",
    "priceAtCapture": 0.68,
-   "price": 0.065,
+   "price": 0.0465,
    "closed": false,
    "resolved": null
   },
@@ -2651,9 +2655,10 @@
    "endDate": "2026-12-01T04:59:00Z",
    "capturedAt": "2026-10-21T11:51:26.911Z",
    "priceAtCapture": 0.6,
-   "price": 0.007,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2026-12-01 08:01:14.770039+00"
   },
   {
    "slug": "us-imports-russian-diesel-by-october-31",
@@ -2843,7 +2848,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-10-21T11:51:26.911Z",
    "priceAtCapture": 0.315,
-   "price": 0.105,
+   "price": 0.055,
    "closed": false,
    "resolved": null
   },
@@ -2865,9 +2870,10 @@
    "endDate": "2026-12-01T04:59:00Z",
    "capturedAt": "2026-10-21T11:51:26.911Z",
    "priceAtCapture": 0.27,
-   "price": 0.0455,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2026-12-01 07:02:22.496971+00"
   },
   {
    "slug": "iran-oman-hormuz-agreement-by-october-31",
@@ -3455,7 +3461,7 @@
    "endDate": "2026-12-01T04:59:00Z",
    "capturedAt": "2026-11-02T15:55:57.372Z",
    "priceAtCapture": 0.625,
-   "price": 0.0205,
+   "price": 0.0215,
    "closed": false,
    "resolved": null
   },
@@ -3475,7 +3481,7 @@
    "endDate": "2026-12-01T04:59:00Z",
    "capturedAt": "2026-11-02T15:55:57.372Z",
    "priceAtCapture": 0.031,
-   "price": 0.01,
+   "price": 0.0085,
    "closed": false,
    "resolved": null
   },
@@ -3495,7 +3501,7 @@
    "endDate": "2026-12-01T04:59:00Z",
    "capturedAt": "2026-11-02T15:55:57.372Z",
    "priceAtCapture": 0.034,
-   "price": 0.016,
+   "price": 0.005,
    "closed": false,
    "resolved": null
   },
@@ -3520,9 +3526,10 @@
    "endDate": "2026-12-01T04:59:00Z",
    "capturedAt": "2026-11-02T15:55:57.372Z",
    "priceAtCapture": 0.265,
-   "price": 0.0045,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2026-12-01 07:55:07.039142+00"
   },
   {
    "slug": "us-x-iran-diplomatic-meeting-by-december-31-2026-20260922",
@@ -3545,7 +3552,7 @@
    "endDate": "2026-12-31T23:59:00Z",
    "capturedAt": "2026-11-02T15:55:57.372Z",
    "priceAtCapture": 0.415,
-   "price": 0.115,
+   "price": 0.095,
    "closed": false,
    "resolved": null
   },
@@ -3644,9 +3651,10 @@
    "endDate": "2026-12-01T04:59:00Z",
    "capturedAt": "2026-11-05T14:42:01.819Z",
    "priceAtCapture": 0.33,
-   "price": 0.003,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2026-12-01 07:02:22.315119+00"
   },
   {
    "slug": "us-imports-russian-diesel-by-january-31",
@@ -3669,7 +3677,7 @@
    "endDate": "2027-02-01T04:59:00Z",
    "capturedAt": "2026-11-05T14:42:01.819Z",
    "priceAtCapture": 0.17,
-   "price": 0.105,
+   "price": 0.085,
    "closed": false,
    "resolved": null
   },
@@ -3694,7 +3702,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-11-05T14:42:01.819Z",
    "priceAtCapture": 0.22,
-   "price": 0.145,
+   "price": 0.125,
    "closed": false,
    "resolved": null
   },
@@ -3717,7 +3725,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-11-06T14:18:10.131Z",
    "priceAtCapture": 0.27,
-   "price": 0.185,
+   "price": 0.195,
    "closed": false,
    "resolved": null
   },
@@ -3740,7 +3748,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-06T14:18:10.131Z",
    "priceAtCapture": 0.145,
-   "price": 0.07,
+   "price": 0.0575,
    "closed": false,
    "resolved": null
   },
@@ -3763,9 +3771,10 @@
    "endDate": "2026-12-01T04:59:00Z",
    "capturedAt": "2026-11-06T14:18:10.131Z",
    "priceAtCapture": 0.045,
-   "price": 0.0025,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2026-12-01 07:02:22.468818+00"
   },
   {
    "slug": "will-kai-cenat-finish-his-gta-marathon-by-november-16",
@@ -3859,7 +3868,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-07T13:03:38.443Z",
    "priceAtCapture": 0.735,
-   "price": 0.105,
+   "price": 0.165,
    "closed": false,
    "resolved": null
   },
@@ -3882,9 +3891,10 @@
    "endDate": "2026-12-01T04:59:00Z",
    "capturedAt": "2026-11-08T13:26:32.856Z",
    "priceAtCapture": 0.175,
-   "price": 0.0015,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2026-12-01 07:24:21.019561+00"
   },
   {
    "slug": "israeli-airspace-closed-by-december-31-2026",
@@ -3905,7 +3915,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-08T13:26:32.856Z",
    "priceAtCapture": 0.315,
-   "price": 0.14,
+   "price": 0.145,
    "closed": false,
    "resolved": null
   },
@@ -3955,7 +3965,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-09T16:26:43.824Z",
    "priceAtCapture": 0.09,
-   "price": 0.0505,
+   "price": 0.0455,
    "closed": false,
    "resolved": null
   },
@@ -4029,7 +4039,7 @@
    "endDate": "2026-12-31T20:29:00Z",
    "capturedAt": "2026-11-09T16:26:43.824Z",
    "priceAtCapture": 0.805,
-   "price": 0.865,
+   "price": 0.975,
    "closed": false,
    "resolved": null
   },
@@ -4053,7 +4063,7 @@
    "endDate": "2026-11-30T20:29:00Z",
    "capturedAt": "2026-11-09T16:26:43.824Z",
    "priceAtCapture": 0.595,
-   "price": 0.75,
+   "price": 0.955,
    "closed": false,
    "resolved": null
   },
@@ -4077,7 +4087,7 @@
    "endDate": "2026-11-22T20:29:00Z",
    "capturedAt": "2026-11-09T16:26:43.824Z",
    "priceAtCapture": 0.525,
-   "price": 0.705,
+   "price": 0.955,
    "closed": false,
    "resolved": null
   },
@@ -4148,7 +4158,7 @@
    "endDate": "2026-12-31T21:59:00Z",
    "capturedAt": "2026-11-11T14:25:12.278Z",
    "priceAtCapture": 0.305,
-   "price": 0.105,
+   "price": 0.095,
    "closed": false,
    "resolved": null
   },
@@ -4173,9 +4183,10 @@
    "endDate": "2026-11-30T21:59:00Z",
    "capturedAt": "2026-11-11T14:25:12.278Z",
    "priceAtCapture": 0.155,
-   "price": 0.0015,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2026-12-01 00:05:07.122922+00"
   },
   {
    "slug": "jensen-huang-resigned-or-removed-and-nvidia-4t-end-of-2026-resigned-under",
@@ -4198,7 +4209,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-12T15:20:42.364Z",
    "priceAtCapture": 0.48,
-   "price": 0.675,
+   "price": 0.595,
    "closed": false,
    "resolved": null
   },
@@ -4223,7 +4234,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-12T15:20:42.364Z",
    "priceAtCapture": 0.53,
-   "price": 0.305,
+   "price": 0.405,
    "closed": false,
    "resolved": null
   },
@@ -4322,7 +4333,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-13T14:37:22.623Z",
    "priceAtCapture": 0.065,
-   "price": 0.0775,
+   "price": 0.079,
    "closed": false,
    "resolved": null
   },
@@ -4346,7 +4357,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-13T14:37:22.623Z",
    "priceAtCapture": 0.06,
-   "price": 0.07,
+   "price": 0.092,
    "closed": false,
    "resolved": null
   },
@@ -4370,7 +4381,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-13T14:37:22.623Z",
    "priceAtCapture": 0.075,
-   "price": 0.115,
+   "price": 0.185,
    "closed": false,
    "resolved": null
   },
@@ -4513,7 +4524,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-13T14:37:22.623Z",
    "priceAtCapture": 0.0455,
-   "price": 0.0255,
+   "price": 0.019,
    "closed": false,
    "resolved": null
   },
@@ -4538,9 +4549,10 @@
    "endDate": "2026-12-01T04:59:00Z",
    "capturedAt": "2026-11-14T13:35:50.234Z",
    "priceAtCapture": 0.051,
-   "price": 0.0035,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2026-12-01 07:02:22.405265+00"
   },
   {
    "slug": "faa-outage-attributed-to-a-foreign-actor",
@@ -4563,9 +4575,10 @@
    "endDate": "2026-12-01T04:59:00Z",
    "capturedAt": "2026-11-14T13:35:50.234Z",
    "priceAtCapture": 0.031,
-   "price": 0.006,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2026-12-01 07:02:22.526688+00"
   },
   {
    "slug": "fourth-jensen-huang-affair-reported-by-november-20",
@@ -4634,7 +4647,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-17T16:06:10.627Z",
    "priceAtCapture": 0.135,
-   "price": 0.0225,
+   "price": 0.023,
    "closed": false,
    "resolved": null
   },
@@ -5079,7 +5092,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-11-18T15:43:51.584Z",
    "priceAtCapture": 0.855,
-   "price": 0.9625,
+   "price": 0.974,
    "closed": false,
    "resolved": null
   },
@@ -5101,7 +5114,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-18T15:43:51.584Z",
    "priceAtCapture": 0.705,
-   "price": 0.963,
+   "price": 0.96,
    "closed": false,
    "resolved": null
   },
@@ -5171,9 +5184,10 @@
    "endDate": "2026-12-01T04:59:00Z",
    "capturedAt": "2026-11-18T15:43:51.584Z",
    "priceAtCapture": 0.05,
-   "price": 0.0045,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2026-12-01 07:03:08.705798+00"
   },
   {
    "slug": "will-trump-meet-with-sam-altman-by-november-30-2026",
@@ -5191,9 +5205,10 @@
    "endDate": "2026-12-01T04:59:00Z",
    "capturedAt": "2026-11-18T15:43:51.584Z",
    "priceAtCapture": 0.275,
-   "price": 0.0145,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2026-12-01 07:03:08.885949+00"
   },
   {
    "slug": "will-trump-meet-with-andy-burnham-by-november-30-2026",
@@ -5211,9 +5226,10 @@
    "endDate": "2026-12-01T04:59:00Z",
    "capturedAt": "2026-11-18T15:43:51.584Z",
    "priceAtCapture": 0.0905,
-   "price": 0.0025,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2026-12-01 07:02:54.791642+00"
   },
   {
    "slug": "fourth-jensen-huang-affair-reported-by-november-30",
@@ -5466,7 +5482,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-11-23T18:12:01.092Z",
    "priceAtCapture": 0.105,
-   "price": 0.185,
+   "price": 0.165,
    "closed": false,
    "resolved": null
   },
@@ -5491,7 +5507,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-23T18:12:01.092Z",
    "priceAtCapture": 0.05,
-   "price": 0.059,
+   "price": 0.0415,
    "closed": false,
    "resolved": null
   },
@@ -5515,7 +5531,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-24T17:48:16.254Z",
    "priceAtCapture": 0.245,
-   "price": 0.115,
+   "price": 0.19,
    "closed": false,
    "resolved": null
   },
@@ -5539,9 +5555,10 @@
    "endDate": "2026-12-01T04:59:00Z",
    "capturedAt": "2026-11-24T17:48:16.254Z",
    "priceAtCapture": 0.115,
-   "price": 0.003,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2026-12-01 07:21:51.130839+00"
   },
   {
    "slug": "will-puma-shen-win-the-2026-taipei-mayoral-election-8-or-more-20261103233704877",
@@ -5625,7 +5642,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-11-26T16:55:52.378Z",
    "priceAtCapture": 0.115,
-   "price": 0.095,
+   "price": 0.065,
    "closed": false,
    "resolved": null
   },
@@ -5647,7 +5664,7 @@
    "endDate": "2026-12-04T04:59:00Z",
    "capturedAt": "2026-11-26T16:55:52.378Z",
    "priceAtCapture": 0.805,
-   "price": 0.9305,
+   "price": 0.951,
    "closed": false,
    "resolved": null
   },
@@ -5672,9 +5689,10 @@
    "endDate": "2026-12-01T04:59:00Z",
    "capturedAt": "2026-11-27T16:41:24.732Z",
    "priceAtCapture": 0.0305,
-   "price": 0.005,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2026-12-01 07:02:57.035478+00"
   },
   {
    "slug": "faa-ground-stop-cause-software-or-configuration-error",
@@ -5697,9 +5715,10 @@
    "endDate": "2026-12-01T04:59:00Z",
    "capturedAt": "2026-11-27T16:41:24.732Z",
    "priceAtCapture": 0.218,
-   "price": 0.0615,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2026-12-01 07:02:01.422508+00"
   },
   {
    "slug": "next-israeli-government-formed-by-december-6-2026",
@@ -5721,7 +5740,7 @@
    "endDate": "2026-12-07T04:59:00Z",
    "capturedAt": "2026-11-29T15:35:20.740Z",
    "priceAtCapture": 0.51,
-   "price": 0.15,
+   "price": 0.19,
    "closed": false,
    "resolved": null
   },
@@ -5745,7 +5764,7 @@
    "endDate": "2026-12-16T04:59:00Z",
    "capturedAt": "2026-11-29T15:35:20.740Z",
    "priceAtCapture": 0.66,
-   "price": 0.62,
+   "price": 0.79,
    "closed": false,
    "resolved": null
   },
@@ -5769,7 +5788,7 @@
    "endDate": "2027-03-01T04:59:00Z",
    "capturedAt": "2026-11-29T15:35:20.740Z",
    "priceAtCapture": 0.89,
-   "price": 0.88,
+   "price": 0.885,
    "closed": false,
    "resolved": null
   },
@@ -5791,7 +5810,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-11-30T19:17:15.362Z",
    "priceAtCapture": 0.07,
-   "price": 0.07,
+   "price": 0.0535,
    "closed": false,
    "resolved": null
   },
@@ -5815,7 +5834,7 @@
    "endDate": "2026-12-16T04:59:00Z",
    "capturedAt": "2026-11-30T19:17:15.362Z",
    "priceAtCapture": 0.12,
-   "price": 0.12,
+   "price": 0.135,
    "closed": false,
    "resolved": null
   },
@@ -5839,7 +5858,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-11-30T19:17:15.362Z",
    "priceAtCapture": 0.575,
-   "price": 0.575,
+   "price": 0.635,
    "closed": false,
    "resolved": null
   },
@@ -5863,7 +5882,7 @@
    "endDate": "2027-02-01T04:59:00Z",
    "capturedAt": "2026-11-30T19:17:15.362Z",
    "priceAtCapture": 0.44,
-   "price": 0.44,
+   "price": 0.49,
    "closed": false,
    "resolved": null
   },
@@ -5887,7 +5906,281 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-30T19:17:15.362Z",
    "priceAtCapture": 0.215,
-   "price": 0.215,
+   "price": 0.235,
+   "closed": false,
+   "resolved": null
+  },
+  {
+   "slug": "kim-jong-un-visits-china-by-december-15-2026",
+   "id": "7499127",
+   "question": "Kim Jong Un visits China by December 15, 2026?",
+   "topic": "geo",
+   "tags": [
+    "China",
+    "Politics",
+    "Geopolitics",
+    "Kim Jong Un",
+    "North Korea"
+   ],
+   "event": "kim-jong-un-visits-china-by",
+   "horizon": "short",
+   "createdAt": "2026-12-01T09:02:27.80845Z",
+   "endDate": "2026-12-16T04:59:00Z",
+   "capturedAt": "2026-12-02T02:35:02.646Z",
+   "priceAtCapture": 0.455,
+   "price": 0.455,
+   "closed": false,
+   "resolved": null
+  },
+  {
+   "slug": "kim-jong-un-visits-china-by-january-31-2027",
+   "id": "7492179",
+   "question": "Kim Jong Un visits China by January 31, 2027?",
+   "topic": "geo",
+   "tags": [
+    "China",
+    "Politics",
+    "Geopolitics",
+    "Kim Jong Un",
+    "North Korea"
+   ],
+   "event": "kim-jong-un-visits-china-by",
+   "horizon": "long",
+   "createdAt": "2026-12-01T00:59:36.997971Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "capturedAt": "2026-12-02T02:35:02.646Z",
+   "priceAtCapture": 0.1195,
+   "price": 0.1195,
+   "closed": false,
+   "resolved": null
+  },
+  {
+   "slug": "kim-jong-un-visits-china-by-december-31-2026",
+   "id": "7492178",
+   "question": "Kim Jong Un visits China by December 31, 2026?",
+   "topic": "geo",
+   "tags": [
+    "China",
+    "Politics",
+    "Geopolitics",
+    "Kim Jong Un",
+    "North Korea"
+   ],
+   "event": "kim-jong-un-visits-china-by",
+   "horizon": "long",
+   "createdAt": "2026-12-01T00:59:36.401356Z",
+   "endDate": "2027-01-01T04:59:00Z",
+   "capturedAt": "2026-12-02T02:35:02.646Z",
+   "priceAtCapture": 0.037,
+   "price": 0.037,
+   "closed": false,
+   "resolved": null
+  },
+  {
+   "slug": "us-x-iran-effective-ceasefire-continues-through-december-22-20261130",
+   "id": "7503886",
+   "question": "US x Iran effective ceasefire continues through December 22, 2026?",
+   "topic": "geo",
+   "tags": [
+    "Iran",
+    "Trump",
+    "Israel",
+    "Military",
+    "Politics",
+    "Geopolitics",
+    "Middle East",
+    "U.S. x Iran"
+   ],
+   "event": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+   "horizon": "short",
+   "createdAt": "2026-12-01T15:28:52.259325Z",
+   "endDate": "2026-12-23T04:59:00Z",
+   "capturedAt": "2026-12-02T02:35:02.646Z",
+   "priceAtCapture": 0.34,
+   "price": 0.34,
+   "closed": false,
+   "resolved": null
+  },
+  {
+   "slug": "us-x-iran-effective-ceasefire-continues-through-january-15-2027-20261130",
+   "id": "7503885",
+   "question": "US x Iran effective ceasefire continues through January 15, 2027?",
+   "topic": "geo",
+   "tags": [
+    "Iran",
+    "Trump",
+    "Israel",
+    "Military",
+    "Politics",
+    "Geopolitics",
+    "Middle East",
+    "U.S. x Iran"
+   ],
+   "event": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+   "horizon": "long",
+   "createdAt": "2026-12-01T15:28:52.150415Z",
+   "endDate": "2027-01-16T04:59:00Z",
+   "capturedAt": "2026-12-02T02:35:02.646Z",
+   "priceAtCapture": 0.22,
+   "price": 0.22,
+   "closed": false,
+   "resolved": null
+  },
+  {
+   "slug": "us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
+   "id": "7488576",
+   "question": "US x Iran effective ceasefire continues through January 31, 2027?",
+   "topic": "geo",
+   "tags": [
+    "Iran",
+    "Trump",
+    "Israel",
+    "Military",
+    "Politics",
+    "Geopolitics",
+    "Middle East",
+    "U.S. x Iran"
+   ],
+   "event": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+   "horizon": "long",
+   "createdAt": "2026-11-30T21:22:40.92873Z",
+   "endDate": "2027-01-31T20:29:00Z",
+   "capturedAt": "2026-12-02T02:35:02.646Z",
+   "priceAtCapture": 0.165,
+   "price": 0.165,
+   "closed": false,
+   "resolved": null
+  },
+  {
+   "slug": "will-times-2026-person-of-the-year-fall-under-other-world-leaders",
+   "id": "7483142",
+   "question": "Will TIME’s 2026 Person of the Year fall under Other World Leaders?",
+   "topic": "other",
+   "tags": [
+    "poty",
+    "Culture",
+    "magazine",
+    "Time POTY",
+    "Best of 2026"
+   ],
+   "event": "time-person-of-the-year-2026-which-theme",
+   "horizon": "long",
+   "createdAt": "2026-11-30T19:07:07.329637Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "capturedAt": "2026-12-02T02:35:02.646Z",
+   "priceAtCapture": 0.065,
+   "price": 0.065,
+   "closed": false,
+   "resolved": null
+  },
+  {
+   "slug": "will-times-2026-person-of-the-year-fall-under-protest-activism",
+   "id": "7483141",
+   "question": "Will TIME’s 2026 Person of the Year fall under Protest / Activism?",
+   "topic": "other",
+   "tags": [
+    "poty",
+    "Culture",
+    "magazine",
+    "Time POTY",
+    "Best of 2026"
+   ],
+   "event": "time-person-of-the-year-2026-which-theme",
+   "horizon": "long",
+   "createdAt": "2026-11-30T19:07:06.490701Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "capturedAt": "2026-12-02T02:35:02.646Z",
+   "priceAtCapture": 0.095,
+   "price": 0.095,
+   "closed": false,
+   "resolved": null
+  },
+  {
+   "slug": "will-times-2026-person-of-the-year-fall-under-iran-middle-east",
+   "id": "7483138",
+   "question": "Will TIME’s 2026 Person of the Year fall under Iran / Middle East?",
+   "topic": "geo",
+   "tags": [
+    "poty",
+    "Culture",
+    "magazine",
+    "Time POTY",
+    "Best of 2026"
+   ],
+   "event": "time-person-of-the-year-2026-which-theme",
+   "horizon": "long",
+   "createdAt": "2026-11-30T19:06:58.055215Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "capturedAt": "2026-12-02T02:35:02.646Z",
+   "priceAtCapture": 0.1575,
+   "price": 0.1575,
+   "closed": false,
+   "resolved": null
+  },
+  {
+   "slug": "gpu-compute-futures-traded-in-the-us-by-march-31-2027",
+   "id": "7299415",
+   "question": "Will a GPU compute futures contract trade on a US exchange by March 31, 2027?",
+   "topic": "economy",
+   "tags": [
+    "AI",
+    "Tech",
+    "NVIDIA",
+    "Compute",
+    "Finance",
+    "Business"
+   ],
+   "event": "gpu-compute-futures-traded-in-the-us-by",
+   "horizon": "long",
+   "createdAt": "2026-11-24T01:51:00.966807Z",
+   "endDate": "2027-04-01T03:59:00Z",
+   "capturedAt": "2026-12-02T02:35:02.646Z",
+   "priceAtCapture": 0.515,
+   "price": 0.515,
+   "closed": false,
+   "resolved": null
+  },
+  {
+   "slug": "will-times-2026-person-of-the-year-fall-under-democrats-midterms",
+   "id": "7483135",
+   "question": "Will TIME’s 2026 Person of the Year fall under Democrats / Midterms?",
+   "topic": "other",
+   "tags": [
+    "poty",
+    "Culture",
+    "magazine",
+    "Time POTY",
+    "Best of 2026"
+   ],
+   "event": "time-person-of-the-year-2026-which-theme",
+   "horizon": "long",
+   "createdAt": "2026-11-30T19:06:51.572025Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "capturedAt": "2026-12-02T02:35:02.646Z",
+   "priceAtCapture": 0.375,
+   "price": 0.375,
+   "closed": false,
+   "resolved": null
+  },
+  {
+   "slug": "will-times-2026-person-of-the-year-fall-under-trump-republicans",
+   "id": "7483136",
+   "question": "Will TIME’s 2026 Person of the Year fall under Trump / Republicans?",
+   "topic": "politics",
+   "tags": [
+    "poty",
+    "Culture",
+    "magazine",
+    "Time POTY",
+    "Best of 2026"
+   ],
+   "event": "time-person-of-the-year-2026-which-theme",
+   "horizon": "long",
+   "createdAt": "2026-11-30T19:06:54.277239Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "capturedAt": "2026-12-02T02:35:02.646Z",
+   "priceAtCapture": 0.055,
+   "price": 0.055,
    "closed": false,
    "resolved": null
   }
