@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T15:40:32.695Z",
+ "generated": "2026-12-07T19:36:25.868Z",
  "bls": {
   "CUUR0000SA0": [
    {
@@ -1420,38 +1420,6 @@
    ]
   },
   "EUU": {
-   "gdp": [
-    {
-     "page": 1,
-     "pages": 1,
-     "per_page": 8,
-     "total": 5,
-     "sourceid": "2",
-     "lastupdated": "2026-11-11"
-    },
-    [
-     {
-      "date": "2025",
-      "value": 1.53795434836212
-     },
-     {
-      "date": "2024",
-      "value": 1.08657885620458
-     },
-     {
-      "date": "2023",
-      "value": 0.4380089249495
-     },
-     {
-      "date": "2022",
-      "value": 3.56455510630462
-     },
-     {
-      "date": "2021",
-      "value": 6.37773717070797
-     }
-    ]
-   ],
    "cpi": [
     {
      "page": 1,
@@ -1481,6 +1449,38 @@
      {
       "date": "2021",
       "value": 2.5545069964204
+     }
+    ]
+   ],
+   "gdp": [
+    {
+     "page": 1,
+     "pages": 1,
+     "per_page": 8,
+     "total": 5,
+     "sourceid": "2",
+     "lastupdated": "2026-11-11"
+    },
+    [
+     {
+      "date": "2025",
+      "value": 1.53795434836212
+     },
+     {
+      "date": "2024",
+      "value": 1.08657885620458
+     },
+     {
+      "date": "2023",
+      "value": 0.4380089249495
+     },
+     {
+      "date": "2022",
+      "value": 3.56455510630462
+     },
+     {
+      "date": "2021",
+      "value": 6.37773717070797
      }
     ]
    ]
@@ -1555,12 +1555,12 @@
  "fx": {
   "amount": 1,
   "base": "USD",
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "rates": {
-   "CNY": 6.6706,
-   "EUR": 0.92584,
-   "GBP": 0.77227,
-   "JPY": 161.05
+   "CNY": 6.6657,
+   "EUR": 0.92039,
+   "GBP": 0.77009,
+   "JPY": 160.43
   }
  },
  "treasury": {
@@ -1607,100 +1607,100 @@
   ]
  },
  "quotes": {
-  "GOOGL": {
+  "NVDA": {
    "data": {
-    "p": 285.39,
-    "cp": -2.17
+    "p": 129.33,
+    "cp": -6.83
    }
   },
   "MSFT": {
    "data": {
-    "p": 450,
-    "cp": -3.66
+    "p": 451.56,
+    "cp": 0.35
    }
   },
-  "NVDA": {
+  "GOOGL": {
    "data": {
-    "p": 138.81,
-    "cp": -7.81
+    "p": 288.47,
+    "cp": 1.16
    }
   },
   "AAPL": {
    "data": {
-    "p": 345.87,
-    "cp": -0.28
-   }
-  },
-  "META": {
-   "data": {
-    "p": 625.7,
-    "cp": -0.29
-   }
-  },
-  "MU": {
-   "data": {
-    "p": 727.08,
-    "cp": -4.47
+    "p": 348.19,
+    "cp": 0.67
    }
   },
   "AVGO": {
    "data": {
-    "p": 317.18,
-    "cp": -7.82
+    "p": 309,
+    "cp": -2.58
+   }
+  },
+  "META": {
+   "data": {
+    "p": 650.99,
+    "cp": 4.04
+   }
+  },
+  "MU": {
+   "data": {
+    "p": 670,
+    "cp": -7.85
    }
   },
   "VRT": {
    "data": {
-    "p": 191.54,
-    "cp": -6.81
-   }
-  },
-  "TSLA": {
-   "data": {
-    "p": 410.65,
-    "cp": -3.32
+    "p": 175.57,
+    "cp": -8.34
    }
   },
   "NVO": {
    "data": {
-    "p": 41.23,
-    "cp": -0.84
-   }
-  },
-  "ISRG": {
-   "data": {
-    "p": 421.63,
-    "cp": 0.63
+    "p": 40.81,
+    "cp": -1.02
    }
   },
   "LLY": {
    "data": {
-    "p": 1424.07,
-    "cp": 2.38
+    "p": 1422,
+    "cp": -0.15
    }
   },
-  "CEG": {
+  "TSLA": {
    "data": {
-    "p": 248.05,
-    "cp": -5.86
+    "p": 366.505,
+    "cp": -10.75
    }
   },
-  "IONQ": {
+  "ISRG": {
    "data": {
-    "p": 30.99,
-    "cp": -10.54
-   }
-  },
-  "RKLB": {
-   "data": {
-    "p": 55.93,
-    "cp": -6.98
+    "p": 417.17,
+    "cp": -1.06
    }
   },
   "GEV": {
    "data": {
-    "p": 785.17,
-    "cp": -6.68
+    "p": 727.38,
+    "cp": -7.36
+   }
+  },
+  "RKLB": {
+   "data": {
+    "p": 54.67,
+    "cp": -2.25
+   }
+  },
+  "CEG": {
+   "data": {
+    "p": 240.86,
+    "cp": -2.9
+   }
+  },
+  "IONQ": {
+   "data": {
+    "p": 31.255,
+    "cp": 0.86
    }
   }
  },
@@ -6670,60 +6670,60 @@
  ],
  "coingecko": {
   "bitcoin": {
-   "usd": 46742,
-   "usd_24h_change": 10.227094757862105
+   "usd": 47559,
+   "usd_24h_change": 3.2863788836907237
   },
   "ethereum": {
-   "usd": 1439.78,
-   "usd_24h_change": 10.660081447448343
+   "usd": 1454.65,
+   "usd_24h_change": 1.2949527392420943
   },
   "solana": {
-   "usd": 61.79,
-   "usd_24h_change": 13.144741630246207
+   "usd": 59.45,
+   "usd_24h_change": -3.6551059865144104
   }
  },
  "polymarket": [
   {
-   "question": "Will Satoshi move any Bitcoin in 2026?",
-   "slug": "will-satoshi-move-any-bitcoin-in-2026",
-   "volume24hr": 7977200.109959001,
-   "outcomePrices": "[\"0.0365\", \"0.9635\"]",
+   "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
+   "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635",
+   "volume24hr": 1907826.6578449998,
+   "outcomePrices": "[\"0.0145\", \"0.9855\"]",
    "outcomes": "[\"Yes\", \"No\"]"
   },
   {
-   "question": "Counter-Strike: MOUZ vs Spirit (BO3) - PGL Major Singapore Stage 3",
-   "slug": "cs2-mouz-ts7-2026-12-06",
-   "volume24hr": 7114432.7850720035,
-   "outcomePrices": "[\"0.0005\", \"0.9995\"]",
-   "outcomes": "[\"MOUZ\", \"Spirit\"]"
-  },
-  {
-   "question": "Will Real Madrid CF win on 2026-12-06?",
-   "slug": "lal-bil-rea-2026-12-06-rea",
-   "volume24hr": 2960662.907725,
-   "outcomePrices": "[\"0.585\", \"0.415\"]",
+   "question": "Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?",
+   "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
+   "volume24hr": 1737409.5781709997,
+   "outcomePrices": "[\"0.0015\", \"0.9985\"]",
    "outcomes": "[\"Yes\", \"No\"]"
   },
   {
-   "question": "Counter-Strike: MOUZ vs Spirit - Map 2 Winner",
-   "slug": "cs2-mouz-ts7-2026-12-06-game2",
-   "volume24hr": 1899340.5314099994,
+   "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
+   "slug": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808634",
+   "volume24hr": 1617815.526252,
+   "outcomePrices": "[\"0.0025\", \"0.9975\"]",
+   "outcomes": "[\"Yes\", \"No\"]"
+  },
+  {
+   "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+   "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
+   "volume24hr": 1315056.420095,
+   "outcomePrices": "[\"0.9725\", \"0.0275\"]",
+   "outcomes": "[\"Yes\", \"No\"]"
+  },
+  {
+   "question": "Russia military action against an EU country by December 31, 2026?",
+   "slug": "russia-military-action-against-eu-country-by-december-31-2026",
+   "volume24hr": 1213244.618862,
+   "outcomePrices": "[\"0.0975\", \"0.9025\"]",
+   "outcomes": "[\"Yes\", \"No\"]"
+  },
+  {
+   "question": "Dota 2: OG vs Team Spirit - Game 1 Winner",
+   "slug": "dota2-og-ts8-2026-12-07-game1",
+   "volume24hr": 1044693.9033830008,
    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
-   "outcomes": "[\"MOUZ\", \"Spirit\"]"
-  },
-  {
-   "question": "Dota 2: Natus Vincere vs Xtreme Gaming - Game 2 Winner",
-   "slug": "dota2-navi-xtreme-2026-12-06-game2",
-   "volume24hr": 966495.0698309996,
-   "outcomePrices": "[\"0.9995\", \"0.0005\"]",
-   "outcomes": "[\"Natus Vincere\", \"Xtreme Gaming\"]"
-  },
-  {
-   "question": "Dota 2: RISE vs Team Tidebound (BO3) - DreamLeague Group Stage",
-   "slug": "dota2-rise1-tt2-2026-12-06",
-   "volume24hr": 900305.9956920004,
-   "outcomePrices": "[\"0.9995\", \"0.0005\"]",
-   "outcomes": "[\"RISE\", \"Team Tidebound\"]"
+   "outcomes": "[\"OG\", \"Team Spirit\"]"
   }
  ]
 }
