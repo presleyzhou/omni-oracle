@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T21:39:06.550Z",
+ "generated": "2026-12-15T01:46:16.261Z",
  "bls": {
   "CUUR0000SA0": [
    {
@@ -650,272 +650,6 @@
    }
   ]
  },
- "worldbank": {
-  "USA": {
-   "cpi": [
-    {
-     "page": 1,
-     "pages": 1,
-     "per_page": 8,
-     "total": 5,
-     "sourceid": "2",
-     "lastupdated": "2026-11-11"
-    },
-    [
-     {
-      "date": "2025",
-      "value": null
-     },
-     {
-      "date": "2024",
-      "value": 2.94952520485207
-     },
-     {
-      "date": "2023",
-      "value": 4.11633838374487
-     },
-     {
-      "date": "2022",
-      "value": 8.00279982052121
-     },
-     {
-      "date": "2021",
-      "value": 4.69785886363742
-     }
-    ]
-   ],
-   "gdp": [
-    {
-     "page": 1,
-     "pages": 1,
-     "per_page": 8,
-     "total": 5,
-     "sourceid": "2",
-     "lastupdated": "2026-11-11"
-    },
-    [
-     {
-      "date": "2025",
-      "value": 2.16138195623856
-     },
-     {
-      "date": "2024",
-      "value": 2.79318715363841
-     },
-     {
-      "date": "2023",
-      "value": 2.93436322440155
-     },
-     {
-      "date": "2022",
-      "value": 2.52421385073222
-     },
-     {
-      "date": "2021",
-      "value": 6.15202247867526
-     }
-    ]
-   ]
-  },
-  "CHN": {
-   "cpi": [
-    {
-     "page": 1,
-     "pages": 1,
-     "per_page": 8,
-     "total": 5,
-     "sourceid": "2",
-     "lastupdated": "2026-11-11"
-    },
-    [
-     {
-      "date": "2025",
-      "value": 0.0595646916565402
-     },
-     {
-      "date": "2024",
-      "value": 0.218128938439177
-     },
-     {
-      "date": "2023",
-      "value": 0.23483682889305
-     },
-     {
-      "date": "2022",
-      "value": 1.9735755573905
-     },
-     {
-      "date": "2021",
-      "value": 0.981015135544881
-     }
-    ]
-   ],
-   "gdp": [
-    {
-     "page": 1,
-     "pages": 1,
-     "per_page": 8,
-     "total": 5,
-     "sourceid": "2",
-     "lastupdated": "2026-11-11"
-    },
-    [
-     {
-      "date": "2025",
-      "value": 4.95994886240992
-     },
-     {
-      "date": "2024",
-      "value": 4.95830378788091
-     },
-     {
-      "date": "2023",
-      "value": 5.41600334492955
-     },
-     {
-      "date": "2022",
-      "value": 3.13385438394069
-     },
-     {
-      "date": "2021",
-      "value": 8.57038414981781
-     }
-    ]
-   ]
-  },
-  "EUU": {
-   "cpi": [
-    {
-     "page": 1,
-     "pages": 1,
-     "per_page": 8,
-     "total": 5,
-     "sourceid": "2",
-     "lastupdated": "2026-11-11"
-    },
-    [
-     {
-      "date": "2025",
-      "value": 2.46605755272817
-     },
-     {
-      "date": "2024",
-      "value": 2.43531202435314
-     },
-     {
-      "date": "2023",
-      "value": 6.29942487419124
-     },
-     {
-      "date": "2022",
-      "value": 8.83346218008716
-     },
-     {
-      "date": "2021",
-      "value": 2.5545069964204
-     }
-    ]
-   ],
-   "gdp": [
-    {
-     "page": 1,
-     "pages": 1,
-     "per_page": 8,
-     "total": 5,
-     "sourceid": "2",
-     "lastupdated": "2026-11-11"
-    },
-    [
-     {
-      "date": "2025",
-      "value": 1.53795434836212
-     },
-     {
-      "date": "2024",
-      "value": 1.08657885620458
-     },
-     {
-      "date": "2023",
-      "value": 0.4380089249495
-     },
-     {
-      "date": "2022",
-      "value": 3.56455510630462
-     },
-     {
-      "date": "2021",
-      "value": 6.37773717070797
-     }
-    ]
-   ]
-  },
-  "JPN": {
-   "gdp": [
-    {
-     "page": 1,
-     "pages": 1,
-     "per_page": 8,
-     "total": 5,
-     "sourceid": "2",
-     "lastupdated": "2026-11-11"
-    },
-    [
-     {
-      "date": "2025",
-      "value": 1.19311288444599
-     },
-     {
-      "date": "2024",
-      "value": -0.240084236041696
-     },
-     {
-      "date": "2023",
-      "value": 0.720785304749811
-     },
-     {
-      "date": "2022",
-      "value": 1.33164750653741
-     },
-     {
-      "date": "2021",
-      "value": 3.56419531474475
-     }
-    ]
-   ],
-   "cpi": [
-    {
-     "page": 1,
-     "pages": 1,
-     "per_page": 8,
-     "total": 5,
-     "sourceid": "2",
-     "lastupdated": "2026-11-11"
-    },
-    [
-     {
-      "date": "2025",
-      "value": 3.17253034260247
-     },
-     {
-      "date": "2024",
-      "value": 2.7385368163524
-     },
-     {
-      "date": "2023",
-      "value": 3.26813365933163
-     },
-     {
-      "date": "2022",
-      "value": 2.49770278172254
-     },
-     {
-      "date": "2021",
-      "value": -0.233352779398263
-     }
-    ]
-   ]
-  }
- },
  "bea_gdp": {
   "series": {
    "docs": [
@@ -1564,15 +1298,281 @@
    ]
   }
  },
+ "worldbank": {
+  "USA": {
+   "gdp": [
+    {
+     "page": 1,
+     "pages": 1,
+     "per_page": 8,
+     "total": 5,
+     "sourceid": "2",
+     "lastupdated": "2026-11-11"
+    },
+    [
+     {
+      "date": "2025",
+      "value": 2.16138195623856
+     },
+     {
+      "date": "2024",
+      "value": 2.79318715363841
+     },
+     {
+      "date": "2023",
+      "value": 2.93436322440155
+     },
+     {
+      "date": "2022",
+      "value": 2.52421385073222
+     },
+     {
+      "date": "2021",
+      "value": 6.15202247867526
+     }
+    ]
+   ],
+   "cpi": [
+    {
+     "page": 1,
+     "pages": 1,
+     "per_page": 8,
+     "total": 5,
+     "sourceid": "2",
+     "lastupdated": "2026-11-11"
+    },
+    [
+     {
+      "date": "2025",
+      "value": null
+     },
+     {
+      "date": "2024",
+      "value": 2.94952520485207
+     },
+     {
+      "date": "2023",
+      "value": 4.11633838374487
+     },
+     {
+      "date": "2022",
+      "value": 8.00279982052121
+     },
+     {
+      "date": "2021",
+      "value": 4.69785886363742
+     }
+    ]
+   ]
+  },
+  "EUU": {
+   "gdp": [
+    {
+     "page": 1,
+     "pages": 1,
+     "per_page": 8,
+     "total": 5,
+     "sourceid": "2",
+     "lastupdated": "2026-11-11"
+    },
+    [
+     {
+      "date": "2025",
+      "value": 1.53795434836212
+     },
+     {
+      "date": "2024",
+      "value": 1.08657885620458
+     },
+     {
+      "date": "2023",
+      "value": 0.4380089249495
+     },
+     {
+      "date": "2022",
+      "value": 3.56455510630462
+     },
+     {
+      "date": "2021",
+      "value": 6.37773717070797
+     }
+    ]
+   ],
+   "cpi": [
+    {
+     "page": 1,
+     "pages": 1,
+     "per_page": 8,
+     "total": 5,
+     "sourceid": "2",
+     "lastupdated": "2026-11-11"
+    },
+    [
+     {
+      "date": "2025",
+      "value": 2.46605755272817
+     },
+     {
+      "date": "2024",
+      "value": 2.43531202435314
+     },
+     {
+      "date": "2023",
+      "value": 6.29942487419124
+     },
+     {
+      "date": "2022",
+      "value": 8.83346218008716
+     },
+     {
+      "date": "2021",
+      "value": 2.5545069964204
+     }
+    ]
+   ]
+  },
+  "CHN": {
+   "gdp": [
+    {
+     "page": 1,
+     "pages": 1,
+     "per_page": 8,
+     "total": 5,
+     "sourceid": "2",
+     "lastupdated": "2026-11-11"
+    },
+    [
+     {
+      "date": "2025",
+      "value": 4.95994886240992
+     },
+     {
+      "date": "2024",
+      "value": 4.95830378788091
+     },
+     {
+      "date": "2023",
+      "value": 5.41600334492955
+     },
+     {
+      "date": "2022",
+      "value": 3.13385438394069
+     },
+     {
+      "date": "2021",
+      "value": 8.57038414981781
+     }
+    ]
+   ],
+   "cpi": [
+    {
+     "page": 1,
+     "pages": 1,
+     "per_page": 8,
+     "total": 5,
+     "sourceid": "2",
+     "lastupdated": "2026-11-11"
+    },
+    [
+     {
+      "date": "2025",
+      "value": 0.0595646916565402
+     },
+     {
+      "date": "2024",
+      "value": 0.218128938439177
+     },
+     {
+      "date": "2023",
+      "value": 0.23483682889305
+     },
+     {
+      "date": "2022",
+      "value": 1.9735755573905
+     },
+     {
+      "date": "2021",
+      "value": 0.981015135544881
+     }
+    ]
+   ]
+  },
+  "JPN": {
+   "cpi": [
+    {
+     "page": 1,
+     "pages": 1,
+     "per_page": 8,
+     "total": 5,
+     "sourceid": "2",
+     "lastupdated": "2026-11-11"
+    },
+    [
+     {
+      "date": "2025",
+      "value": 3.17253034260247
+     },
+     {
+      "date": "2024",
+      "value": 2.7385368163524
+     },
+     {
+      "date": "2023",
+      "value": 3.26813365933163
+     },
+     {
+      "date": "2022",
+      "value": 2.49770278172254
+     },
+     {
+      "date": "2021",
+      "value": -0.233352779398263
+     }
+    ]
+   ],
+   "gdp": [
+    {
+     "page": 1,
+     "pages": 1,
+     "per_page": 8,
+     "total": 5,
+     "sourceid": "2",
+     "lastupdated": "2026-11-11"
+    },
+    [
+     {
+      "date": "2025",
+      "value": 1.19311288444599
+     },
+     {
+      "date": "2024",
+      "value": -0.240084236041696
+     },
+     {
+      "date": "2023",
+      "value": 0.720785304749811
+     },
+     {
+      "date": "2022",
+      "value": 1.33164750653741
+     },
+     {
+      "date": "2021",
+      "value": 3.56419531474475
+     }
+    ]
+   ]
+  }
+ },
  "fx": {
   "amount": 1,
   "base": "USD",
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "rates": {
-   "CNY": 6.6806,
-   "EUR": 0.92421,
-   "GBP": 0.77177,
-   "JPY": 161.2
+   "CNY": 6.692,
+   "EUR": 0.92989,
+   "GBP": 0.77681,
+   "JPY": 161.87
   }
  },
  "treasury": {
@@ -1621,98 +1621,98 @@
  "quotes": {
   "NVDA": {
    "data": {
-    "p": 127.53,
-    "cp": 1.56
-   }
-  },
-  "MSFT": {
-   "data": {
-    "p": 439.91,
-    "cp": -0.38
+    "p": 123.62,
+    "cp": -3.07
    }
   },
   "AAPL": {
    "data": {
-    "p": 338.65,
-    "cp": -0.81
+    "p": 332.67,
+    "cp": -1.77
    }
   },
   "GOOGL": {
    "data": {
-    "p": 268.85,
-    "cp": -1.15
+    "p": 266.59,
+    "cp": -0.84
    }
   },
-  "AVGO": {
+  "MSFT": {
    "data": {
-    "p": 350.8,
-    "cp": 8.72
-   }
-  },
-  "VRT": {
-   "data": {
-    "p": 172.29,
-    "cp": 1.07
+    "p": 428.19,
+    "cp": -2.66
    }
   },
   "META": {
    "data": {
-    "p": 687.34,
-    "cp": 5.85
+    "p": 659.14,
+    "cp": -4.03
    }
   },
   "MU": {
    "data": {
-    "p": 756.75,
-    "cp": 6.62
+    "p": 739.65,
+    "cp": -2.26
    }
   },
-  "LLY": {
+  "AVGO": {
    "data": {
-    "p": 1374.86,
-    "cp": 0.36
+    "p": 348.12,
+    "cp": -0.76
    }
   },
-  "NVO": {
+  "VRT": {
    "data": {
-    "p": 40.67,
-    "cp": 0.25
-   }
-  },
-  "ISRG": {
-   "data": {
-    "p": 402.67,
-    "cp": 1.78
+    "p": 170.58,
+    "cp": -0.99
    }
   },
   "TSLA": {
    "data": {
-    "p": 349.17,
-    "cp": 0.37
+    "p": 362.57,
+    "cp": 3.84
    }
   },
-  "RKLB": {
+  "LLY": {
    "data": {
-    "p": 55.84,
-    "cp": -1.46
+    "p": 1363.35,
+    "cp": -0.84
    }
   },
-  "CEG": {
+  "ISRG": {
    "data": {
-    "p": 225.93,
-    "cp": -3.1
+    "p": 410.35,
+    "cp": 1.91
+   }
+  },
+  "NVO": {
+   "data": {
+    "p": 39.51,
+    "cp": -2.85
    }
   },
   "GEV": {
    "data": {
-    "p": 684.93,
-    "cp": -0.99
+    "p": 703.58,
+    "cp": 2.72
+   }
+  },
+  "RKLB": {
+   "data": {
+    "p": 56.92,
+    "cp": 1.93
+   }
+  },
+  "CEG": {
+   "data": {
+    "p": 235.7,
+    "cp": 4.32
    }
   },
   "IONQ": {
    "data": {
-    "p": 29,
-    "cp": -3.4
+    "p": 28.4,
+    "cp": -2.07
    }
   }
  },
@@ -6714,64 +6714,70 @@
    "m3": 4.37,
    "y2": 4.74,
    "y10": 4.88
+  },
+  {
+   "d": "2026-12-14",
+   "m3": 4.39,
+   "y2": 4.72,
+   "y10": 4.86
   }
  ],
  "coingecko": {
   "bitcoin": {
-   "usd": 47927,
-   "usd_24h_change": -0.03786778142940128
+   "usd": 45579,
+   "usd_24h_change": -3.990169884387943
   },
   "ethereum": {
-   "usd": 1477.06,
-   "usd_24h_change": 0.7646896079412958
+   "usd": 1389.84,
+   "usd_24h_change": -5.329763910286473
   },
   "solana": {
-   "usd": 57.81,
-   "usd_24h_change": 0.4072064215352087
+   "usd": 55.51,
+   "usd_24h_change": -3.2598879902421505
   }
  },
  "polymarket": [
   {
-   "question": "Dota 2: Team Yandex vs Team Liquid - Game 2 Winner",
-   "slug": "dota2-ty-liquid-2026-12-13-game2",
-   "volume24hr": 2016978.894335001,
-   "outcomePrices": "[\"0.9995\", \"0.0005\"]",
-   "outcomes": "[\"Team Yandex\", \"Team Liquid\"]"
+   "question": "Steelers vs. Jaguars: O/U 36.5",
+   "slug": "nfl-pit-jax-2026-12-15-total-36pt5",
+   "volume24hr": 1253995.315051,
+   "outcomePrices": "[\"0.545\", \"0.455\"]",
+   "outcomes": "[\"Over\", \"Under\"]"
   },
   {
-   "question": "Broncos vs. Jets",
-   "slug": "nfl-den-nyj-2026-12-13",
-   "volume24hr": 1909873.2660100001,
-   "outcomePrices": "[\"0.9995\", \"0.0005\"]",
-   "outcomes": "[\"Broncos\", \"Jets\"]"
+   "question": "Nets vs. Pistons",
+   "slug": "nba-bkn-det-2026-12-14",
+   "volume24hr": 927712.353106,
+   "outcomePrices": "[\"0.375\", \"0.625\"]",
+   "outcomes": "[\"Nets\", \"Pistons\"]"
   },
   {
-   "question": "Dota 2: Team Yandex vs Team Liquid (BO5) - DreamLeague Playoffs",
-   "slug": "dota2-ty-liquid-2026-12-13",
-   "volume24hr": 1623785.4786309998,
-   "outcomePrices": "[\"0.565\", \"0.435\"]",
-   "outcomes": "[\"Team Yandex\", \"Team Liquid\"]"
+   "question": "Warriors vs. Grizzlies",
+   "slug": "nba-gsw-mem-2026-12-14",
+   "volume24hr": 809174.620159,
+   "outcomePrices": "[\"0.315\", \"0.685\"]",
+   "outcomes": "[\"Warriors\", \"Grizzlies\"]"
   },
   {
-   "question": "Dota 2: Team Yandex vs Team Liquid - Game 3 Winner",
-   "slug": "dota2-ty-liquid-2026-12-13-game3",
-   "volume24hr": 1596983.6094170024,
-   "outcomePrices": "[\"0.0005\", \"0.9995\"]",
-   "outcomes": "[\"Team Yandex\", \"Team Liquid\"]"
+   "question": "Steelers vs. Jaguars",
+   "slug": "nfl-pit-jax-2026-12-15",
+   "volume24hr": 744559.193622,
+   "outcomePrices": "[\"0.335\", \"0.665\"]",
+   "outcomes": "[\"Steelers\", \"Jaguars\"]"
   },
   {
-   "question": "Dota 2: Team Yandex vs Team Liquid - Game 4 Winner",
-   "slug": "dota2-ty-liquid-2026-12-13-game4",
-   "volume24hr": 1387544.7847049986,
-   "outcomePrices": "[\"0.0005\", \"0.9995\"]",
-   "outcomes": "[\"Team Yandex\", \"Team Liquid\"]"
+   "question": "76ers vs. Magic",
+   "slug": "nba-phi-orl-2026-12-14",
+   "volume24hr": 694354.40302,
+   "outcomePrices": "[\"0.025\", \"0.975\"]",
+   "outcomes": "[\"76ers\", \"Magic\"]"
   },
   {
-   "question": "Pistons vs. Pacers",
-   "slug": "nba-det-ind-2026-12-13",
-   "volume24hr": 859640.5350020002,
-   "outcomePrices": "[\"0.515\", \"0.485\"]",
-   "outcomes": "[\"Pistons\", \"Pacers\"]"
+   "question": "Steelers vs. Jaguars: O/U 40.5",
+   "slug": "nfl-pit-jax-2026-12-15-total-40pt5",
+   "volume24hr": 649165.347311,
+   "outcomePrices": "[\"0.325\", \"0.675\"]",
+   "outcomes": "[\"Over\", \"Under\"]"
   }
  ]
 }
