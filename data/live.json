@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T02:20:35.359Z",
+ "generated": "2026-12-16T17:15:09.779Z",
  "bls": {
   "CUUR0000SA0": [
    {
@@ -1432,38 +1432,6 @@
    ]
   },
   "EUU": {
-   "gdp": [
-    {
-     "page": 1,
-     "pages": 1,
-     "per_page": 8,
-     "total": 5,
-     "sourceid": "2",
-     "lastupdated": "2026-11-11"
-    },
-    [
-     {
-      "date": "2025",
-      "value": 1.53795434836212
-     },
-     {
-      "date": "2024",
-      "value": 1.08657885620458
-     },
-     {
-      "date": "2023",
-      "value": 0.4380089249495
-     },
-     {
-      "date": "2022",
-      "value": 3.56455510630462
-     },
-     {
-      "date": "2021",
-      "value": 6.37773717070797
-     }
-    ]
-   ],
    "cpi": [
     {
      "page": 1,
@@ -1493,6 +1461,38 @@
      {
       "date": "2021",
       "value": 2.5545069964204
+     }
+    ]
+   ],
+   "gdp": [
+    {
+     "page": 1,
+     "pages": 1,
+     "per_page": 8,
+     "total": 5,
+     "sourceid": "2",
+     "lastupdated": "2026-11-11"
+    },
+    [
+     {
+      "date": "2025",
+      "value": 1.53795434836212
+     },
+     {
+      "date": "2024",
+      "value": 1.08657885620458
+     },
+     {
+      "date": "2023",
+      "value": 0.4380089249495
+     },
+     {
+      "date": "2022",
+      "value": 3.56455510630462
+     },
+     {
+      "date": "2021",
+      "value": 6.37773717070797
      }
     ]
    ]
@@ -1537,7 +1537,7 @@
      "per_page": 8,
      "total": 5,
      "sourceid": "2",
-     "lastupdated": "2026-11-11"
+     "lastupdated": "2026-12-16"
     },
     [
      {
@@ -1562,6 +1562,17 @@
      }
     ]
    ]
+  }
+ },
+ "fx": {
+  "amount": 1,
+  "base": "USD",
+  "date": "2026-12-16",
+  "rates": {
+   "CNY": 6.7118,
+   "EUR": 0.93423,
+   "GBP": 0.78368,
+   "JPY": 162.01
   }
  },
  "treasury": {
@@ -1607,112 +1618,101 @@
    }
   ]
  },
- "fx": {
-  "amount": 1,
-  "base": "USD",
-  "date": "2026-12-15",
-  "rates": {
-   "CNY": 6.6986,
-   "EUR": 0.93171,
-   "GBP": 0.7797,
-   "JPY": 162.04
-  }
- },
  "quotes": {
-  "MSFT": {
-   "data": {
-    "p": 422.28,
-    "cp": -1.38
-   }
-  },
   "NVDA": {
    "data": {
-    "p": 119.22,
-    "cp": -3.56
+    "p": 119.93,
+    "cp": 0.6
    }
   },
   "GOOGL": {
    "data": {
-    "p": 262.57,
-    "cp": -1.51
+    "p": 263.02,
+    "cp": 0.17
    }
   },
   "AAPL": {
    "data": {
-    "p": 327.68,
-    "cp": -1.5
+    "p": 325.08,
+    "cp": -0.79
    }
   },
-  "AVGO": {
+  "MSFT": {
    "data": {
-    "p": 349.95,
-    "cp": 0.53
-   }
-  },
-  "META": {
-   "data": {
-    "p": 657.72,
-    "cp": -0.22
+    "p": 423.94,
+    "cp": 0.39
    }
   },
   "VRT": {
    "data": {
-    "p": 168.22,
-    "cp": -1.38
+    "p": 178.33,
+    "cp": 6.01
    }
   },
   "MU": {
    "data": {
-    "p": 743.26,
-    "cp": 0.49
+    "p": 782.85,
+    "cp": 5.33
    }
   },
-  "TSLA": {
+  "AVGO": {
    "data": {
-    "p": 366.18,
-    "cp": 1
+    "p": 357,
+    "cp": 2.01
    }
   },
-  "ISRG": {
+  "META": {
    "data": {
-    "p": 401.79,
-    "cp": -2.09
-   }
-  },
-  "NVO": {
-   "data": {
-    "p": 39.89,
-    "cp": 0.96
+    "p": 665.91,
+    "cp": 1.25
    }
   },
   "LLY": {
    "data": {
-    "p": 1347.48,
-    "cp": -1.16
+    "p": 1333.62,
+    "cp": -1.03
    }
   },
-  "CEG": {
+  "TSLA": {
    "data": {
-    "p": 242.28,
-    "cp": 2.79
+    "p": 362.07,
+    "cp": -1.12
+   }
+  },
+  "NVO": {
+   "data": {
+    "p": 39.625,
+    "cp": -0.66
+   }
+  },
+  "ISRG": {
+   "data": {
+    "p": 408.14,
+    "cp": 1.58
    }
   },
   "GEV": {
    "data": {
-    "p": 706.16,
-    "cp": 0.37
+    "p": 757.87,
+    "cp": 7.32
+   }
+  },
+  "CEG": {
+   "data": {
+    "p": 248.58,
+    "cp": 2.6
    }
   },
   "RKLB": {
    "data": {
-    "p": 57.02,
-    "cp": 0.18
+    "p": 51.63,
+    "cp": -9.45
    }
   },
   "IONQ": {
    "data": {
-    "p": 29.76,
-    "cp": 4.79
+    "p": 29.135,
+    "cp": -2.1
    }
   }
  },
@@ -6730,59 +6730,59 @@
  ],
  "coingecko": {
   "bitcoin": {
-   "usd": 44644,
-   "usd_24h_change": -1.926487887780918
+   "usd": 42922,
+   "usd_24h_change": -4.358498378537192
   },
   "ethereum": {
-   "usd": 1388.08,
-   "usd_24h_change": -0.09274657735395342
+   "usd": 1314.86,
+   "usd_24h_change": -5.05275796881624
   },
   "solana": {
-   "usd": 55.2,
-   "usd_24h_change": -0.5293883022565302
+   "usd": 53.63,
+   "usd_24h_change": -3.1884237713412706
   }
  },
  "polymarket": [
   {
-   "question": "Spurs vs. Cavaliers",
-   "slug": "nba-sas-cle-2026-12-15",
-   "volume24hr": 2937767.878283,
-   "outcomePrices": "[\"0.725\", \"0.275\"]",
-   "outcomes": "[\"Spurs\", \"Cavaliers\"]"
-  },
-  {
-   "question": "Kennesaw State vs. Tulsa",
-   "slug": "cfb-kenest-tulsa-2026-12-15",
-   "volume24hr": 1592122.675585,
+   "question": "Guanzate: Loann Massard vs Giorgio Tabacco",
+   "slug": "atp-massard-tabacco-2026-12-16",
+   "volume24hr": 708191.471149,
    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
-   "outcomes": "[\"Kennesaw State\", \"Tulsa\"]"
+   "outcomes": "[\"Loann Massard\", \"Giorgio Tabacco\"]"
   },
   {
-   "question": "AI bubble burst in 2026?",
-   "slug": "ai-industry-downturn-by-december-31-2026-857",
-   "volume24hr": 627029.018423,
-   "outcomePrices": "[\"0.998\", \"0.002\"]",
-   "outcomes": "[\"Yes\", \"No\"]"
-  },
-  {
-   "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-   "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
-   "volume24hr": 555046.810206,
-   "outcomePrices": "[\"0.195\", \"0.805\"]",
+   "question": "Will the US confirm that aliens exist before 2027?",
+   "slug": "will-the-us-confirm-that-aliens-exist-before-2027-789-924-249",
+   "volume24hr": 537157.519334,
+   "outcomePrices": "[\"0.0025\", \"0.9975\"]",
    "outcomes": "[\"Yes\", \"No\"]"
   },
   {
    "question": "Will Avengers: Doomsday be the top grossing movie of 2026?",
    "slug": "will-avengers-doomsday-be-the-top-grossing-movie-of-2026",
-   "volume24hr": 542461.776066,
-   "outcomePrices": "[\"0.0385\", \"0.9615\"]",
+   "volume24hr": 491428.980769,
+   "outcomePrices": "[\"0.029\", \"0.971\"]",
    "outcomes": "[\"Yes\", \"No\"]"
   },
   {
-   "question": "Will Chicago Bulls win the 2027 NBA Finals?",
-   "slug": "will-chicago-bulls-win-the-2027-nba-finals",
-   "volume24hr": 480010.58,
-   "outcomePrices": "[\"0.0015\", \"0.9985\"]",
+   "question": "Blumenau: Thiago Cigarran vs Tsz Fu Wong",
+   "slug": "atp-cigarra-won-2026-12-15",
+   "volume24hr": 458976.793715,
+   "outcomePrices": "[\"0.9995\", \"0.0005\"]",
+   "outcomes": "[\"Thiago Cigarran\", \"Tsz Fu Wong\"]"
+  },
+  {
+   "question": "La Paz 2: Andrey Chepelev vs Bruno Fernandez",
+   "slug": "atp-chepele-fernand-2026-12-16",
+   "volume24hr": 420240.880004,
+   "outcomePrices": "[\"0.195\", \"0.805\"]",
+   "outcomes": "[\"Andrey Chepelev\", \"Bruno Fernandez\"]"
+  },
+  {
+   "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+   "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
+   "volume24hr": 415688.741076,
+   "outcomePrices": "[\"0.205\", \"0.795\"]",
    "outcomes": "[\"Yes\", \"No\"]"
   }
  ]
