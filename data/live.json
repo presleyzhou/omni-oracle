@@ -1,271 +1,5 @@
 {
- "generated": "2026-12-20T12:18:38.562Z",
- "worldbank": {
-  "USA": {
-   "gdp": [
-    {
-     "page": 1,
-     "pages": 1,
-     "per_page": 8,
-     "total": 5,
-     "sourceid": "2",
-     "lastupdated": "2026-12-16"
-    },
-    [
-     {
-      "date": "2025",
-      "value": 2.16138195623856
-     },
-     {
-      "date": "2024",
-      "value": 2.79318715363841
-     },
-     {
-      "date": "2023",
-      "value": 2.93436322440155
-     },
-     {
-      "date": "2022",
-      "value": 2.52421385073222
-     },
-     {
-      "date": "2021",
-      "value": 6.15202247867526
-     }
-    ]
-   ],
-   "cpi": [
-    {
-     "page": 1,
-     "pages": 1,
-     "per_page": 8,
-     "total": 5,
-     "sourceid": "2",
-     "lastupdated": "2026-12-16"
-    },
-    [
-     {
-      "date": "2025",
-      "value": null
-     },
-     {
-      "date": "2024",
-      "value": 2.94952520485207
-     },
-     {
-      "date": "2023",
-      "value": 4.11633838374487
-     },
-     {
-      "date": "2022",
-      "value": 8.00279982052121
-     },
-     {
-      "date": "2021",
-      "value": 4.69785886363742
-     }
-    ]
-   ]
-  },
-  "EUU": {
-   "cpi": [
-    {
-     "page": 1,
-     "pages": 1,
-     "per_page": 8,
-     "total": 5,
-     "sourceid": "2",
-     "lastupdated": "2026-12-16"
-    },
-    [
-     {
-      "date": "2025",
-      "value": 2.46605755272817
-     },
-     {
-      "date": "2024",
-      "value": 2.43531202435314
-     },
-     {
-      "date": "2023",
-      "value": 6.29942487419124
-     },
-     {
-      "date": "2022",
-      "value": 8.83346218008716
-     },
-     {
-      "date": "2021",
-      "value": 2.5545069964204
-     }
-    ]
-   ],
-   "gdp": [
-    {
-     "page": 1,
-     "pages": 1,
-     "per_page": 8,
-     "total": 5,
-     "sourceid": "2",
-     "lastupdated": "2026-12-16"
-    },
-    [
-     {
-      "date": "2025",
-      "value": 1.39916919064207
-     },
-     {
-      "date": "2024",
-      "value": 1.43424425933647
-     },
-     {
-      "date": "2023",
-      "value": 0.440346691192772
-     },
-     {
-      "date": "2022",
-      "value": 3.61724988627181
-     },
-     {
-      "date": "2021",
-      "value": 6.42901085215051
-     }
-    ]
-   ]
-  },
-  "CHN": {
-   "gdp": [
-    {
-     "page": 1,
-     "pages": 1,
-     "per_page": 8,
-     "total": 5,
-     "sourceid": "2",
-     "lastupdated": "2026-12-16"
-    },
-    [
-     {
-      "date": "2025",
-      "value": 4.95994886238805
-     },
-     {
-      "date": "2024",
-      "value": 4.95830378787745
-     },
-     {
-      "date": "2023",
-      "value": 5.41600334493752
-     },
-     {
-      "date": "2022",
-      "value": 3.13385438389491
-     },
-     {
-      "date": "2021",
-      "value": 8.57038414986226
-     }
-    ]
-   ],
-   "cpi": [
-    {
-     "page": 1,
-     "pages": 1,
-     "per_page": 8,
-     "total": 5,
-     "sourceid": "2",
-     "lastupdated": "2026-12-16"
-    },
-    [
-     {
-      "date": "2025",
-      "value": 0.0595646916565402
-     },
-     {
-      "date": "2024",
-      "value": 0.218128938439177
-     },
-     {
-      "date": "2023",
-      "value": 0.23483682889305
-     },
-     {
-      "date": "2022",
-      "value": 1.9735755573905
-     },
-     {
-      "date": "2021",
-      "value": 0.981015135544881
-     }
-    ]
-   ]
-  },
-  "JPN": {
-   "cpi": [
-    {
-     "page": 1,
-     "pages": 1,
-     "per_page": 8,
-     "total": 5,
-     "sourceid": "2",
-     "lastupdated": "2026-12-16"
-    },
-    [
-     {
-      "date": "2025",
-      "value": 3.17253034260247
-     },
-     {
-      "date": "2024",
-      "value": 2.7385368163524
-     },
-     {
-      "date": "2023",
-      "value": 3.26813365933163
-     },
-     {
-      "date": "2022",
-      "value": 2.49770278172254
-     },
-     {
-      "date": "2021",
-      "value": -0.233352779398263
-     }
-    ]
-   ],
-   "gdp": [
-    {
-     "page": 1,
-     "pages": 1,
-     "per_page": 8,
-     "total": 5,
-     "sourceid": "2",
-     "lastupdated": "2026-12-16"
-    },
-    [
-     {
-      "date": "2025",
-      "value": 1.19311288444599
-     },
-     {
-      "date": "2024",
-      "value": -0.240084236041696
-     },
-     {
-      "date": "2023",
-      "value": 0.720785304749811
-     },
-     {
-      "date": "2022",
-      "value": 1.33164750653741
-     },
-     {
-      "date": "2021",
-      "value": 3.56419531474475
-     }
-    ]
-   ]
-  }
- },
+ "generated": "2026-12-21T15:25:15.094Z",
  "bls": {
   "CUUR0000SA0": [
    {
@@ -1564,15 +1298,270 @@
    ]
   }
  },
- "fx": {
-  "amount": 1,
-  "base": "USD",
-  "date": "2026-12-18",
-  "rates": {
-   "CNY": 6.7038,
-   "EUR": 0.93423,
-   "GBP": 0.78146,
-   "JPY": 161.5
+ "worldbank": {
+  "USA": {
+   "gdp": [
+    {
+     "page": 1,
+     "pages": 1,
+     "per_page": 8,
+     "total": 5,
+     "sourceid": "2",
+     "lastupdated": "2026-12-16"
+    },
+    [
+     {
+      "date": "2025",
+      "value": 2.16138195623856
+     },
+     {
+      "date": "2024",
+      "value": 2.79318715363841
+     },
+     {
+      "date": "2023",
+      "value": 2.93436322440155
+     },
+     {
+      "date": "2022",
+      "value": 2.52421385073222
+     },
+     {
+      "date": "2021",
+      "value": 6.15202247867526
+     }
+    ]
+   ],
+   "cpi": [
+    {
+     "page": 1,
+     "pages": 1,
+     "per_page": 8,
+     "total": 5,
+     "sourceid": "2",
+     "lastupdated": "2026-12-16"
+    },
+    [
+     {
+      "date": "2025",
+      "value": null
+     },
+     {
+      "date": "2024",
+      "value": 2.94952520485207
+     },
+     {
+      "date": "2023",
+      "value": 4.11633838374487
+     },
+     {
+      "date": "2022",
+      "value": 8.00279982052121
+     },
+     {
+      "date": "2021",
+      "value": 4.69785886363742
+     }
+    ]
+   ]
+  },
+  "EUU": {
+   "gdp": [
+    {
+     "page": 1,
+     "pages": 1,
+     "per_page": 8,
+     "total": 5,
+     "sourceid": "2",
+     "lastupdated": "2026-12-16"
+    },
+    [
+     {
+      "date": "2025",
+      "value": 1.39916919064207
+     },
+     {
+      "date": "2024",
+      "value": 1.43424425933647
+     },
+     {
+      "date": "2023",
+      "value": 0.440346691192772
+     },
+     {
+      "date": "2022",
+      "value": 3.61724988627181
+     },
+     {
+      "date": "2021",
+      "value": 6.42901085215051
+     }
+    ]
+   ],
+   "cpi": [
+    {
+     "page": 1,
+     "pages": 1,
+     "per_page": 8,
+     "total": 5,
+     "sourceid": "2",
+     "lastupdated": "2026-12-16"
+    },
+    [
+     {
+      "date": "2025",
+      "value": 2.46605755272817
+     },
+     {
+      "date": "2024",
+      "value": 2.43531202435314
+     },
+     {
+      "date": "2023",
+      "value": 6.29942487419124
+     },
+     {
+      "date": "2022",
+      "value": 8.83346218008716
+     },
+     {
+      "date": "2021",
+      "value": 2.5545069964204
+     }
+    ]
+   ]
+  },
+  "CHN": {
+   "cpi": [
+    {
+     "page": 1,
+     "pages": 1,
+     "per_page": 8,
+     "total": 5,
+     "sourceid": "2",
+     "lastupdated": "2026-12-16"
+    },
+    [
+     {
+      "date": "2025",
+      "value": 0.0595646916565402
+     },
+     {
+      "date": "2024",
+      "value": 0.218128938439177
+     },
+     {
+      "date": "2023",
+      "value": 0.23483682889305
+     },
+     {
+      "date": "2022",
+      "value": 1.9735755573905
+     },
+     {
+      "date": "2021",
+      "value": 0.981015135544881
+     }
+    ]
+   ],
+   "gdp": [
+    {
+     "page": 1,
+     "pages": 1,
+     "per_page": 8,
+     "total": 5,
+     "sourceid": "2",
+     "lastupdated": "2026-12-16"
+    },
+    [
+     {
+      "date": "2025",
+      "value": 4.95994886238805
+     },
+     {
+      "date": "2024",
+      "value": 4.95830378787745
+     },
+     {
+      "date": "2023",
+      "value": 5.41600334493752
+     },
+     {
+      "date": "2022",
+      "value": 3.13385438389491
+     },
+     {
+      "date": "2021",
+      "value": 8.57038414986226
+     }
+    ]
+   ]
+  },
+  "JPN": {
+   "cpi": [
+    {
+     "page": 1,
+     "pages": 1,
+     "per_page": 8,
+     "total": 5,
+     "sourceid": "2",
+     "lastupdated": "2026-12-16"
+    },
+    [
+     {
+      "date": "2025",
+      "value": 3.17253034260247
+     },
+     {
+      "date": "2024",
+      "value": 2.7385368163524
+     },
+     {
+      "date": "2023",
+      "value": 3.26813365933163
+     },
+     {
+      "date": "2022",
+      "value": 2.49770278172254
+     },
+     {
+      "date": "2021",
+      "value": -0.233352779398263
+     }
+    ]
+   ],
+   "gdp": [
+    {
+     "page": 1,
+     "pages": 1,
+     "per_page": 8,
+     "total": 5,
+     "sourceid": "2",
+     "lastupdated": "2026-12-16"
+    },
+    [
+     {
+      "date": "2025",
+      "value": 1.19311288444599
+     },
+     {
+      "date": "2024",
+      "value": -0.240084236041696
+     },
+     {
+      "date": "2023",
+      "value": 0.720785304749811
+     },
+     {
+      "date": "2022",
+      "value": 1.33164750653741
+     },
+     {
+      "date": "2021",
+      "value": 3.56419531474475
+     }
+    ]
+   ]
   }
  },
  "treasury": {
@@ -1618,101 +1607,112 @@
    }
   ]
  },
+ "fx": {
+  "amount": 1,
+  "base": "USD",
+  "date": "2026-12-18",
+  "rates": {
+   "CNY": 6.7038,
+   "EUR": 0.93423,
+   "GBP": 0.78146,
+   "JPY": 161.5
+  }
+ },
  "quotes": {
-  "AAPL": {
-   "data": {
-    "p": 337.76,
-    "cp": 2.75
-   }
-  },
-  "NVDA": {
-   "data": {
-    "p": 141.22,
-    "cp": 2.5
-   }
-  },
   "MSFT": {
    "data": {
-    "p": 452.15,
-    "cp": 2.95
+    "p": 464.9,
+    "cp": 2.82
    }
   },
   "GOOGL": {
    "data": {
-    "p": 282.49,
-    "cp": 0.92
+    "p": 295.5,
+    "cp": 4.61
    }
   },
-  "AVGO": {
+  "AAPL": {
    "data": {
-    "p": 391.05,
-    "cp": 0.51
+    "p": 341.08,
+    "cp": 0.98
    }
   },
-  "META": {
+  "NVDA": {
    "data": {
-    "p": 712.46,
-    "cp": 1.23
+    "p": 142.89,
+    "cp": 1.18
    }
   },
   "MU": {
    "data": {
-    "p": 806.37,
-    "cp": -6.22
+    "p": 787,
+    "cp": -2.4
+   }
+  },
+  "AVGO": {
+   "data": {
+    "p": 391.45,
+    "cp": 0.29
+   }
+  },
+  "META": {
+   "data": {
+    "p": 733.7,
+    "cp": 2.98
    }
   },
   "VRT": {
    "data": {
-    "p": 191.81,
-    "cp": 0.78
+    "p": 196.58,
+    "cp": 2.49
    }
   },
   "TSLA": {
    "data": {
-    "p": 393.33,
-    "cp": 4.6
+    "p": 398.7,
+    "cp": 1.37
    }
   },
   "NVO": {
    "data": {
-    "p": 38.49,
-    "cp": -4.28
+    "p": 38.48,
+    "cp": -0.03
    }
   },
   "ISRG": {
    "data": {
-    "p": 417.49,
-    "cp": 1.77
+    "p": 423.2,
+    "cp": 1.37
    }
   },
   "LLY": {
    "data": {
-    "p": 1315,
-    "cp": -0.75
+    "p": 1303.3,
+    "cp": -0.89
    }
   },
   "RKLB": {
    "data": {
-    "p": 59.93,
-    "cp": 5.6
-   }
-  },
-  "CEG": {
-   "data": {
-    "p": 273.67,
-    "cp": 2.1
-   }
-  },
-  "GEV": {
-   "data": {
-    "p": 817.66,
-    "cp": 1.55
+    "p": 61.75,
+    "cp": 3.04
    }
   },
   "IONQ": {
    "data": {
-    "p": 36.72,
-    "cp": 11.1
+    "p": 36.15,
+    "cp": -1.55
+   }
+  },
+  "CEG": {
+   "data": {
+    "p": 280.2,
+    "cp": 2.39
+   }
+  },
+  "GEV": {
+   "data": {
+    "p": 822,
+    "cp": 0.53
    }
   }
  },
@@ -6746,62 +6746,62 @@
    "y10": 4.98
   }
  ],
- "polymarket": [
-  {
-   "question": "Counter-Strike: TYLOO vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs",
-   "slug": "cs2-tyloo-bcg-2026-12-20",
-   "volume24hr": 1522500.718093,
-   "outcomePrices": "[\"0.0005\", \"0.9995\"]",
-   "outcomes": "[\"TYLOO\", \"BC.Game Esports\"]"
-  },
-  {
-   "question": "Will Newcastle United win the 2026-27 English Premier League (EPL) Championship?",
-   "slug": "will-newcastle-united-win-the-2026-27-english-premier-league-epl-championship-20260701200428763",
-   "volume24hr": 614671.63,
-   "outcomePrices": "[\"0.0025\", \"0.9975\"]",
-   "outcomes": "[\"Yes\", \"No\"]"
-  },
-  {
-   "question": "Will the U.S. invade Iran before 2027?",
-   "slug": "will-the-us-invade-iran-before-2027",
-   "volume24hr": 504931.762675,
-   "outcomePrices": "[\"0.0095\", \"0.9905\"]",
-   "outcomes": "[\"Yes\", \"No\"]"
-  },
-  {
-   "question": "ACF Fiorentina vs. Bologna FC 1909: O/U 2.5",
-   "slug": "sea-fio-bol-2026-12-20-total-2pt5",
-   "volume24hr": 437286.298924,
-   "outcomePrices": "[\"0.475\", \"0.525\"]",
-   "outcomes": "[\"Over\", \"Under\"]"
-  },
-  {
-   "question": "Will Pete Hegseth leave the Trump administration before 2027?",
-   "slug": "will-pete-hegseth-leave-the-trump-administration-before-2027",
-   "volume24hr": 422241.396072,
-   "outcomePrices": "[\"0.048\", \"0.952\"]",
-   "outcomes": "[\"Yes\", \"No\"]"
-  },
-  {
-   "question": "Dota 2: Inner Circle vs Yellow Submarine - Game 2 Winner",
-   "slug": "dota2-ic-yes-2026-12-20-game2",
-   "volume24hr": 336021.449808,
-   "outcomePrices": "[\"0.405\", \"0.595\"]",
-   "outcomes": "[\"Inner Circle\", \"Yellow Submarine\"]"
-  }
- ],
  "coingecko": {
   "bitcoin": {
-   "usd": 46434,
-   "usd_24h_change": -1.5908594052855451
+   "usd": 45072,
+   "usd_24h_change": -2.687702136214594
   },
   "ethereum": {
-   "usd": 1550.63,
-   "usd_24h_change": -0.8266234314294465
+   "usd": 1478.47,
+   "usd_24h_change": -3.3649868484291834
   },
   "solana": {
-   "usd": 59.81,
-   "usd_24h_change": -1.0499130470176579
+   "usd": 57.64,
+   "usd_24h_change": -3.9486317814518763
   }
- }
+ },
+ "polymarket": [
+  {
+   "question": "Counter-Strike: GLITCH vs NAVI Junior (BO3) - European Pro League Playoffs",
+   "slug": "cs2-glt-navij1-2026-12-21",
+   "volume24hr": 927504.46826,
+   "outcomePrices": "[\"0.0005\", \"0.9995\"]",
+   "outcomes": "[\"GLITCH\", \"NAVI Junior\"]"
+  },
+  {
+   "question": "Spread: Chiefs (-10.5)",
+   "slug": "nfl-ne-kc-2026-12-22-spread-home-10pt5",
+   "volume24hr": 612957.369674,
+   "outcomePrices": "[\"0.495\", \"0.505\"]",
+   "outcomes": "[\"Chiefs\", \"Patriots\"]"
+  },
+  {
+   "question": "Will Satoshi move any Bitcoin in 2026?",
+   "slug": "will-satoshi-move-any-bitcoin-in-2026",
+   "volume24hr": 486781.211117,
+   "outcomePrices": "[\"0.0225\", \"0.9775\"]",
+   "outcomes": "[\"Yes\", \"No\"]"
+  },
+  {
+   "question": "Will Russia announce a new forced mobilization by December 31, 2026?",
+   "slug": "will-russia-announce-a-new-forced-mobilization-by-december-31-2026",
+   "volume24hr": 452452.712603,
+   "outcomePrices": "[\"0.03\", \"0.97\"]",
+   "outcomes": "[\"Yes\", \"No\"]"
+  },
+  {
+   "question": "Valorant: FUT Esports vs BBL Esports (BO3) - TESFED Turkish Cup Playoffs",
+   "slug": "val-fut1-bbl1-2026-12-21",
+   "volume24hr": 412244.221341,
+   "outcomePrices": "[\"0.875\", \"0.125\"]",
+   "outcomes": "[\"FUT Esports\", \"BBL Esports\"]"
+  },
+  {
+   "question": "Will Chelsea FC win on 2026-12-21?",
+   "slug": "epl-che-ast-2026-12-21-che",
+   "volume24hr": 377918.814043,
+   "outcomePrices": "[\"0.475\", \"0.525\"]",
+   "outcomes": "[\"Yes\", \"No\"]"
+  }
+ ]
 }
