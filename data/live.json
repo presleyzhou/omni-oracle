@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T13:50:35.497Z",
+ "generated": "2026-12-24T13:54:31.310Z",
  "bls": {
   "CUUR0000SA0": [
    {
@@ -1365,72 +1365,6 @@
     ]
    ]
   },
-  "CHN": {
-   "gdp": [
-    {
-     "page": 1,
-     "pages": 1,
-     "per_page": 8,
-     "total": 5,
-     "sourceid": "2",
-     "lastupdated": "2026-12-16"
-    },
-    [
-     {
-      "date": "2025",
-      "value": 4.95994886238805
-     },
-     {
-      "date": "2024",
-      "value": 4.95830378787745
-     },
-     {
-      "date": "2023",
-      "value": 5.41600334493752
-     },
-     {
-      "date": "2022",
-      "value": 3.13385438389491
-     },
-     {
-      "date": "2021",
-      "value": 8.57038414986226
-     }
-    ]
-   ],
-   "cpi": [
-    {
-     "page": 1,
-     "pages": 1,
-     "per_page": 8,
-     "total": 5,
-     "sourceid": "2",
-     "lastupdated": "2026-12-16"
-    },
-    [
-     {
-      "date": "2025",
-      "value": 0.0595646916565402
-     },
-     {
-      "date": "2024",
-      "value": 0.218128938439177
-     },
-     {
-      "date": "2023",
-      "value": 0.23483682889305
-     },
-     {
-      "date": "2022",
-      "value": 1.9735755573905
-     },
-     {
-      "date": "2021",
-      "value": 0.981015135544881
-     }
-    ]
-   ]
-  },
   "EUU": {
    "gdp": [
     {
@@ -1493,6 +1427,72 @@
      {
       "date": "2021",
       "value": 2.5545069964204
+     }
+    ]
+   ]
+  },
+  "CHN": {
+   "gdp": [
+    {
+     "page": 1,
+     "pages": 1,
+     "per_page": 8,
+     "total": 5,
+     "sourceid": "2",
+     "lastupdated": "2026-12-16"
+    },
+    [
+     {
+      "date": "2025",
+      "value": 4.95994886238805
+     },
+     {
+      "date": "2024",
+      "value": 4.95830378787745
+     },
+     {
+      "date": "2023",
+      "value": 5.41600334493752
+     },
+     {
+      "date": "2022",
+      "value": 3.13385438389491
+     },
+     {
+      "date": "2021",
+      "value": 8.57038414986226
+     }
+    ]
+   ],
+   "cpi": [
+    {
+     "page": 1,
+     "pages": 1,
+     "per_page": 8,
+     "total": 5,
+     "sourceid": "2",
+     "lastupdated": "2026-12-16"
+    },
+    [
+     {
+      "date": "2025",
+      "value": 0.0595646916565402
+     },
+     {
+      "date": "2024",
+      "value": 0.218128938439177
+     },
+     {
+      "date": "2023",
+      "value": 0.23483682889305
+     },
+     {
+      "date": "2022",
+      "value": 1.9735755573905
+     },
+     {
+      "date": "2021",
+      "value": 0.981015135544881
      }
     ]
    ]
@@ -1567,12 +1567,12 @@
  "fx": {
   "amount": 1,
   "base": "USD",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "rates": {
-   "CNY": 6.7065,
-   "EUR": 0.93545,
-   "GBP": 0.78212,
-   "JPY": 161.68
+   "CNY": 6.703,
+   "EUR": 0.9365,
+   "GBP": 0.78357,
+   "JPY": 161.76
   }
  },
  "treasury": {
@@ -1619,108 +1619,104 @@
   ]
  },
  "quotes": {
-  "MSFT": {
+  "GOOGL": {
    "data": {
-    "p": 458.91,
-    "cp": 0.03
+    "p": 289.42,
+    "cp": -0.17
    }
   },
   "NVDA": {
    "data": {
-    "p": 134.93,
-    "cp": -4.6
+    "p": 140.81,
+    "cp": 4.36
    }
   },
-  "GOOGL": {
+  "MSFT": {
    "data": {
-    "p": 289.92,
-    "cp": -0.08
+    "p": 460.21,
+    "cp": 0.28
    }
   },
   "AAPL": {
    "data": {
-    "p": 341.54,
-    "cp": -0.14
+    "p": 342.43,
+    "cp": 0.26
    }
   },
   "META": {
    "data": {
-    "p": 732.04,
-    "cp": 1.32
-   }
-  },
-  "VRT": {
-   "data": {
-    "p": 181.71,
-    "cp": -6.85
-   }
-  },
-  "MU": {
-   "data": {
-    "p": 773.915,
-    "cp": -3.26
+    "p": 730.22,
+    "cp": -0.25
    }
   },
   "AVGO": {
    "data": {
-    "p": 388.94,
-    "cp": -2.71
+    "p": 399.65,
+    "cp": 2.75
    }
   },
-  "TSLA": {
+  "VRT": {
    "data": {
-    "p": 392.16,
-    "cp": 0.16
+    "p": 186.97,
+    "cp": 2.89
    }
   },
-  "NVO": {
+  "MU": {
    "data": {
-    "p": 38.77,
-    "cp": 1.65
-   }
-  },
-  "LLY": {
-   "data": {
-    "p": 1321.72,
-    "cp": 0.55
+    "p": 771.03,
+    "cp": -0.37
    }
   },
   "ISRG": {
    "data": {
-    "p": 431.72,
-    "cp": 0.42
+    "p": 436,
+    "cp": 0.99
    }
   },
-  "RKLB": {
+  "NVO": {
    "data": {
-    "p": 56.24,
-    "cp": -7.98
+    "p": 39.28,
+    "cp": 1.32
    }
   },
-  "IONQ": {
+  "LLY": {
    "data": {
-    "p": 32.7,
-    "cp": -9.74
+    "p": 1329.23,
+    "cp": 0.57
+   }
+  },
+  "TSLA": {
+   "data": {
+    "p": 394.02,
+    "cp": 0.47
    }
   },
   "GEV": {
    "data": {
-    "p": 799.2,
-    "cp": -2.79
+    "p": 814.77,
+    "cp": 1.95
+   }
+  },
+  "IONQ": {
+   "data": {
+    "p": 31.21,
+    "cp": -4.56
+   }
+  },
+  "RKLB": {
+   "data": {
+    "p": 57.395,
+    "cp": 2.05
    }
   },
   "CEG": {
    "data": {
-    "p": 279.81,
-    "cp": -0.33
+    "p": 281.66,
+    "cp": 0.66
    }
   }
  },
  "vix": [
-  {
-   "d": "2024-12-17",
-   "c": 15.87
-  },
   {
    "d": "2024-12-18",
    "c": 27.62
@@ -3796,6 +3792,10 @@
   {
    "d": "2026-12-22",
    "c": 17.35
+  },
+  {
+   "d": "2026-12-23",
+   "c": 15.68
   }
  ],
  "treasury_curve": [
@@ -6756,63 +6756,69 @@
    "m3": 4.45,
    "y2": 4.85,
    "y10": 5.02
+  },
+  {
+   "d": "2026-12-23",
+   "m3": 4.46,
+   "y2": 4.86,
+   "y10": 5.03
   }
  ],
  "coingecko": {
   "bitcoin": {
-   "usd": 46855,
-   "usd_24h_change": 3.8623138856317922
+   "usd": 48618,
+   "usd_24h_change": 3.840736410894199
   },
   "ethereum": {
-   "usd": 1506.6,
-   "usd_24h_change": 2.85277037999866
+   "usd": 1566.59,
+   "usd_24h_change": 4.049872715156162
   },
   "solana": {
-   "usd": 58.45,
-   "usd_24h_change": 2.3198332199332654
+   "usd": 60.43,
+   "usd_24h_change": 3.407491770169551
   }
  },
  "polymarket": [
   {
-   "question": "Cloudflare warning revealed as an elliptic-curve weakness by March 31?",
-   "slug": "cloudflare-warning-revealed-as-an-elliptic-curve-weakness-by-march-31",
-   "volume24hr": 782259.920572,
-   "outcomePrices": "[\"0.9995\", \"0.0005\"]",
-   "outcomes": "[\"Yes\", \"No\"]"
-  },
-  {
-   "question": "Trump out as President before 2027?",
-   "slug": "trump-out-as-president-before-2027",
-   "volume24hr": 545098.798925,
-   "outcomePrices": "[\"0.0035\", \"0.9965\"]",
-   "outcomes": "[\"Yes\", \"No\"]"
-  },
-  {
    "question": "Boxing: Jake Paul vs. Cédric Doumbé",
    "slug": "boxing-jake-paul-vs-cedric-doumbe",
-   "volume24hr": 462532.652047,
-   "outcomePrices": "[\"0.695\", \"0.305\"]",
+   "volume24hr": 999119.971535,
+   "outcomePrices": "[\"0.715\", \"0.285\"]",
    "outcomes": "[\"Paul\", \"Doumbé\"]"
   },
   {
-   "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-   "slug": "will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
-   "volume24hr": 336715.028082,
-   "outcomePrices": "[\"0.1615\", \"0.8385\"]",
+   "question": "Will Variational launch a token by December 31, 2026?",
+   "slug": "will-variational-launch-a-token-by-december-31-2026-577-621",
+   "volume24hr": 388163.651163,
+   "outcomePrices": "[\"0.372\", \"0.628\"]",
+   "outcomes": "[\"Yes\", \"No\"]"
+  },
+  {
+   "question": "Beijing Royal Fighters vs. Qingdao Eagles",
+   "slug": "bkcba-bei2-qin-2026-12-24",
+   "volume24hr": 339413.242145,
+   "outcomePrices": "[\"0.0005\", \"0.9995\"]",
+   "outcomes": "[\"Beijing Royal Fighters\", \"Qingdao Eagles\"]"
+  },
+  {
+   "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
+   "slug": "will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507",
+   "volume24hr": 333175.81682,
+   "outcomePrices": "[\"0.01\", \"0.99\"]",
    "outcomes": "[\"Yes\", \"No\"]"
   },
   {
    "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
    "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
-   "volume24hr": 299361.591286,
+   "volume24hr": 312125.719432,
    "outcomePrices": "[\"0.875\", \"0.125\"]",
    "outcomes": "[\"Yes\", \"No\"]"
   },
   {
-   "question": "Will Bitcoin dip to $25,000 by December 31, 2026?",
-   "slug": "will-bitcoin-dip-to-25000-by-december-31-2026-948-243-253-666-115-787-981-282-573-719-186-417-762-754-486-851-278-145-417-178-244",
-   "volume24hr": 290363.968148,
-   "outcomePrices": "[\"0.0035\", \"0.9965\"]",
+   "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+   "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
+   "volume24hr": 286969.911713,
+   "outcomePrices": "[\"0.115\", \"0.885\"]",
    "outcomes": "[\"Yes\", \"No\"]"
   }
  ]
