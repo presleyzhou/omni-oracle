@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:41:33.867Z",
+ "updated": "2026-12-29T15:02:25.735Z",
  "questions": [
   {
    "slug": "us-x-iran-ceasefire-continues-through-october-31-20260917",
@@ -609,7 +609,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-10-07T13:26:35.094Z",
    "priceAtCapture": 0.0465,
-   "price": 0.0015,
+   "price": 0.0005,
    "closed": false,
    "resolved": null,
    "topic": "other"
@@ -1061,7 +1061,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-10-09T17:17:53.945Z",
    "priceAtCapture": 0.68,
-   "price": 0.27,
+   "price": 0.245,
    "closed": false,
    "resolved": null
   },
@@ -1437,7 +1437,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-10-12T15:28:23.121Z",
    "priceAtCapture": 0.031,
-   "price": 0.0095,
+   "price": 0.0125,
    "closed": false,
    "resolved": null
   },
@@ -1912,7 +1912,7 @@
    "endDate": "2026-12-31T23:59:00Z",
    "capturedAt": "2026-10-14T11:54:50.659Z",
    "priceAtCapture": 0.295,
-   "price": 0.031,
+   "price": 0.0225,
    "closed": false,
    "resolved": null
   },
@@ -1937,7 +1937,7 @@
    "endDate": "2026-12-31T23:59:00Z",
    "capturedAt": "2026-10-14T11:54:50.659Z",
    "priceAtCapture": 0.405,
-   "price": 0.019,
+   "price": 0.015,
    "closed": false,
    "resolved": null
   },
@@ -1962,7 +1962,7 @@
    "endDate": "2026-12-31T23:59:00Z",
    "capturedAt": "2026-10-14T11:54:50.659Z",
    "priceAtCapture": 0.415,
-   "price": 0.014,
+   "price": 0.0135,
    "closed": false,
    "resolved": null
   },
@@ -2038,7 +2038,7 @@
    "endDate": "2026-12-31T23:59:00Z",
    "capturedAt": "2026-10-14T11:54:50.659Z",
    "priceAtCapture": 0.4,
-   "price": 0.0225,
+   "price": 0.0115,
    "closed": false,
    "resolved": null
   },
@@ -2083,7 +2083,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-10-15T11:32:19.686Z",
    "priceAtCapture": 0.3,
-   "price": 0.004,
+   "price": 0.0045,
    "closed": false,
    "resolved": null
   },
@@ -2183,7 +2183,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-10-16T11:27:31.959Z",
    "priceAtCapture": 0.295,
-   "price": 0.013,
+   "price": 0.0135,
    "closed": false,
    "resolved": null
   },
@@ -2538,7 +2538,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-10-19T13:18:37.159Z",
    "priceAtCapture": 0.225,
-   "price": 0.0055,
+   "price": 0.0065,
    "closed": false,
    "resolved": null
   },
@@ -2635,7 +2635,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-10-21T11:51:26.911Z",
    "priceAtCapture": 0.68,
-   "price": 0.0095,
+   "price": 0.011,
    "closed": false,
    "resolved": null
   },
@@ -2853,7 +2853,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-10-21T11:51:26.911Z",
    "priceAtCapture": 0.315,
-   "price": 0.012,
+   "price": 0.0125,
    "closed": false,
    "resolved": null
   },
@@ -3688,7 +3688,7 @@
    "endDate": "2027-02-01T04:59:00Z",
    "capturedAt": "2026-11-05T14:42:01.819Z",
    "priceAtCapture": 0.17,
-   "price": 0.0255,
+   "price": 0.0145,
    "closed": false,
    "resolved": null
   },
@@ -3759,7 +3759,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-06T14:18:10.131Z",
    "priceAtCapture": 0.145,
-   "price": 0.0035,
+   "price": 0.0025,
    "closed": false,
    "resolved": null
   },
@@ -3879,7 +3879,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-07T13:03:38.443Z",
    "priceAtCapture": 0.735,
-   "price": 0.0175,
+   "price": 0.0155,
    "closed": false,
    "resolved": null
   },
@@ -3926,7 +3926,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-08T13:26:32.856Z",
    "priceAtCapture": 0.315,
-   "price": 0.0185,
+   "price": 0.0175,
    "closed": false,
    "resolved": null
   },
@@ -3951,7 +3951,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-11-09T16:26:43.824Z",
    "priceAtCapture": 0.52,
-   "price": 0.115,
+   "price": 0.11,
    "closed": false,
    "resolved": null
   },
@@ -3976,7 +3976,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-09T16:26:43.824Z",
    "priceAtCapture": 0.09,
-   "price": 0.0085,
+   "price": 0.007,
    "closed": false,
    "resolved": null
   },
@@ -4224,7 +4224,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-12T15:20:42.364Z",
    "priceAtCapture": 0.48,
-   "price": 0.9775,
+   "price": 0.979,
    "closed": false,
    "resolved": null
   },
@@ -4348,7 +4348,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-13T14:37:22.623Z",
    "priceAtCapture": 0.065,
-   "price": 0.0235,
+   "price": 0.0215,
    "closed": false,
    "resolved": null
   },
@@ -4372,7 +4372,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-13T14:37:22.623Z",
    "priceAtCapture": 0.06,
-   "price": 0.0265,
+   "price": 0.0315,
    "closed": false,
    "resolved": null
   },
@@ -4396,7 +4396,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-13T14:37:22.623Z",
    "priceAtCapture": 0.075,
-   "price": 0.1605,
+   "price": 0.143,
    "closed": false,
    "resolved": null
   },
@@ -4516,7 +4516,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-13T14:37:22.623Z",
    "priceAtCapture": 0.076,
-   "price": 0.0015,
+   "price": 0.0005,
    "closed": false,
    "resolved": null
   },
@@ -4539,7 +4539,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-13T14:37:22.623Z",
    "priceAtCapture": 0.0455,
-   "price": 0.0035,
+   "price": 0.0025,
    "closed": false,
    "resolved": null
   },
@@ -4639,7 +4639,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-17T16:06:10.627Z",
    "priceAtCapture": 0.0305,
-   "price": 0.0025,
+   "price": 0.003,
    "closed": false,
    "resolved": null
   },
@@ -5548,7 +5548,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-24T17:48:16.254Z",
    "priceAtCapture": 0.245,
-   "price": 0.0275,
+   "price": 0.024,
    "closed": false,
    "resolved": null
   },
@@ -5662,7 +5662,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-11-26T16:55:52.378Z",
    "priceAtCapture": 0.115,
-   "price": 0.05,
+   "price": 0.045,
    "closed": false,
    "resolved": null
   },
@@ -5834,7 +5834,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-11-30T19:17:15.362Z",
    "priceAtCapture": 0.07,
-   "price": 0.0335,
+   "price": 0.0385,
    "closed": false,
    "resolved": null
   },
@@ -5883,7 +5883,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-11-30T19:17:15.362Z",
    "priceAtCapture": 0.575,
-   "price": 0.315,
+   "price": 0.305,
    "closed": false,
    "resolved": null
   },
@@ -5931,7 +5931,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-30T19:17:15.362Z",
    "priceAtCapture": 0.215,
-   "price": 0.0095,
+   "price": 0.0115,
    "closed": false,
    "resolved": null
   },
@@ -5998,7 +5998,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-12-02T02:35:02.646Z",
    "priceAtCapture": 0.037,
-   "price": 0.005,
+   "price": 0.0035,
    "closed": false,
    "resolved": null
   },
@@ -6074,7 +6074,7 @@
    "endDate": "2027-01-31T20:29:00Z",
    "capturedAt": "2026-12-02T02:35:02.646Z",
    "priceAtCapture": 0.165,
-   "price": 0.435,
+   "price": 0.395,
    "closed": false,
    "resolved": null
   },
@@ -6166,7 +6166,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-12-02T02:35:02.646Z",
    "priceAtCapture": 0.515,
-   "price": 0.545,
+   "price": 0.555,
    "closed": false,
    "resolved": null
   },
@@ -6281,7 +6281,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-12-04T14:52:31.140Z",
    "priceAtCapture": 0.055,
-   "price": 0.0225,
+   "price": 0.023,
    "closed": false,
    "resolved": null
   },
@@ -6375,7 +6375,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-12-08T18:29:05.891Z",
    "priceAtCapture": 0.355,
-   "price": 0.0015,
+   "price": 0.001,
    "closed": false,
    "resolved": null
   },
@@ -6510,7 +6510,7 @@
    "endDate": "2027-03-21T03:59:00Z",
    "capturedAt": "2026-12-10T22:47:11.546Z",
    "priceAtCapture": 0.405,
-   "price": 0.38,
+   "price": 0.51,
    "closed": false,
    "resolved": null
   },
@@ -6630,7 +6630,7 @@
    "endDate": "2027-02-01T04:59:00Z",
    "capturedAt": "2026-12-11T23:33:19.107Z",
    "priceAtCapture": 0.125,
-   "price": 0.065,
+   "price": 0.055,
    "closed": false,
    "resolved": null
   },
@@ -6653,7 +6653,7 @@
    "endDate": "2027-03-01T04:59:00Z",
    "capturedAt": "2026-12-11T23:33:19.107Z",
    "priceAtCapture": 0.235,
-   "price": 0.125,
+   "price": 0.12,
    "closed": false,
    "resolved": null
   },
@@ -6793,7 +6793,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-12-13T21:39:09.041Z",
    "priceAtCapture": 0.038,
-   "price": 0.01,
+   "price": 0.002,
    "closed": false,
    "resolved": null
   },
@@ -6817,7 +6817,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-12-13T21:39:09.041Z",
    "priceAtCapture": 0.06,
-   "price": 0.0115,
+   "price": 0.0155,
    "closed": false,
    "resolved": null
   },
@@ -6841,7 +6841,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-12-13T21:39:09.041Z",
    "priceAtCapture": 0.175,
-   "price": 0.026,
+   "price": 0.0235,
    "closed": false,
    "resolved": null
   },
@@ -6902,7 +6902,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-12-15T01:46:32.905Z",
    "priceAtCapture": 0.16,
-   "price": 0.0305,
+   "price": 0.023,
    "closed": false,
    "resolved": null
   },
@@ -6927,7 +6927,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-12-15T01:46:32.905Z",
    "priceAtCapture": 0.045,
-   "price": 0.038,
+   "price": 0.04,
    "closed": false,
    "resolved": null
   },
@@ -7138,7 +7138,7 @@
    "endDate": "2026-12-31T17:00:00Z",
    "capturedAt": "2026-12-18T12:49:01.390Z",
    "priceAtCapture": 0.1455,
-   "price": 0.0095,
+   "price": 0.004,
    "closed": false,
    "resolved": null
   },
@@ -7185,7 +7185,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-12-18T12:49:01.390Z",
    "priceAtCapture": 0.575,
-   "price": 0.345,
+   "price": 0.355,
    "closed": false,
    "resolved": null
   },
@@ -7207,7 +7207,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-12-18T12:49:01.390Z",
    "priceAtCapture": 0.13,
-   "price": 0.0305,
+   "price": 0.0095,
    "closed": false,
    "resolved": null
   },
@@ -7229,7 +7229,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-12-18T12:49:01.390Z",
    "priceAtCapture": 0.0625,
-   "price": 0.0405,
+   "price": 0.0365,
    "closed": false,
    "resolved": null
   },
@@ -7252,7 +7252,7 @@
    "endDate": "2027-03-01T04:59:00Z",
    "capturedAt": "2026-12-20T12:18:45.491Z",
    "priceAtCapture": 0.705,
-   "price": 0.715,
+   "price": 0.705,
    "closed": false,
    "resolved": null
   },
@@ -7275,7 +7275,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-12-20T12:18:45.491Z",
    "priceAtCapture": 0.63,
-   "price": 0.63,
+   "price": 0.625,
    "closed": false,
    "resolved": null
   },
@@ -7298,7 +7298,7 @@
    "endDate": "2027-02-01T04:59:00Z",
    "capturedAt": "2026-12-20T12:18:45.491Z",
    "priceAtCapture": 0.805,
-   "price": 0.785,
+   "price": 0.805,
    "closed": false,
    "resolved": null
   },
@@ -7319,9 +7319,10 @@
    "endDate": "2026-12-27T12:00:00Z",
    "capturedAt": "2026-12-24T13:54:42.747Z",
    "priceAtCapture": 0.95,
-   "price": 0.0025,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2026-12-29 00:14:47.122464+00"
   },
   {
    "slug": "avengers-doomsday-2nd-weekend-box-office-threshold-52",
@@ -7340,9 +7341,10 @@
    "endDate": "2026-12-27T12:00:00Z",
    "capturedAt": "2026-12-24T13:54:42.747Z",
    "priceAtCapture": 0.815,
-   "price": 0.003,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2026-12-29 00:14:56.157066+00"
   },
   {
    "slug": "will-trump-veto-the-chip-export-bill",
@@ -7365,7 +7367,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-12-25T13:48:51.202Z",
    "priceAtCapture": 0.075,
-   "price": 0.075,
+   "price": 0.042,
    "closed": false,
    "resolved": null
   },
@@ -7389,7 +7391,7 @@
    "endDate": "2027-02-01T04:59:00Z",
    "capturedAt": "2026-12-26T13:05:35.120Z",
    "priceAtCapture": 0.755,
-   "price": 0.685,
+   "price": 0.615,
    "closed": false,
    "resolved": null
   },
@@ -7413,7 +7415,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-12-26T13:05:35.120Z",
    "priceAtCapture": 0.805,
-   "price": 0.779,
+   "price": 0.8305,
    "closed": false,
    "resolved": null
   },
@@ -7435,7 +7437,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-12-27T13:19:50.171Z",
    "priceAtCapture": 0.2,
-   "price": 0.032,
+   "price": 0.011,
    "closed": false,
    "resolved": null
   },
@@ -7457,7 +7459,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-12-27T13:19:50.171Z",
    "priceAtCapture": 0.34,
-   "price": 0.16,
+   "price": 0.145,
    "closed": false,
    "resolved": null
   },
@@ -7481,7 +7483,7 @@
    "endDate": "2027-01-09T04:59:00Z",
    "capturedAt": "2026-12-28T16:41:33.867Z",
    "priceAtCapture": 0.931,
-   "price": 0.931,
+   "price": 0.9615,
    "closed": false,
    "resolved": null
   },
@@ -7505,7 +7507,7 @@
    "endDate": "2027-01-09T04:59:00Z",
    "capturedAt": "2026-12-28T16:41:33.867Z",
    "priceAtCapture": 0.0375,
-   "price": 0.0375,
+   "price": 0.027,
    "closed": false,
    "resolved": null
   },
@@ -7527,7 +7529,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-12-28T16:41:33.867Z",
    "priceAtCapture": 0.085,
-   "price": 0.085,
+   "price": 0.787,
    "closed": false,
    "resolved": null
   },
@@ -7549,7 +7551,7 @@
    "endDate": "2026-12-31T04:59:00Z",
    "capturedAt": "2026-12-28T16:41:33.867Z",
    "priceAtCapture": 0.0435,
-   "price": 0.0435,
+   "price": 0.088,
    "closed": false,
    "resolved": null
   },
@@ -7571,7 +7573,7 @@
    "endDate": "2026-12-30T04:59:00Z",
    "capturedAt": "2026-12-28T16:41:33.867Z",
    "priceAtCapture": 0.7955,
-   "price": 0.7955,
+   "price": 0.0265,
    "closed": false,
    "resolved": null
   },
@@ -7595,7 +7597,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-12-28T16:41:33.867Z",
    "priceAtCapture": 0.515,
-   "price": 0.515,
+   "price": 0.495,
    "closed": false,
    "resolved": null
   },
@@ -7619,7 +7621,79 @@
    "endDate": "2026-12-31T04:59:00Z",
    "capturedAt": "2026-12-28T16:41:33.867Z",
    "priceAtCapture": 0.79,
-   "price": 0.79,
+   "price": 0.655,
+   "closed": false,
+   "resolved": null
+  },
+  {
+   "slug": "us-x-cuba-effective-ceasefire-continues-through-january-31-2027",
+   "id": "8102656",
+   "question": "US x Cuba effective ceasefire continues through January 31, 2027?",
+   "topic": "geo",
+   "tags": [
+    "Cuba",
+    "Trump",
+    "Military",
+    "Politics",
+    "Geopolitics",
+    "Military Actions",
+    "Military Strikes"
+   ],
+   "event": "us-cuba-effective-ceasefire-continues-through",
+   "horizon": "long",
+   "createdAt": "2026-12-28T23:02:34.494491Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "capturedAt": "2026-12-29T15:02:25.735Z",
+   "priceAtCapture": 0.535,
+   "price": 0.535,
+   "closed": false,
+   "resolved": null
+  },
+  {
+   "slug": "us-x-cuba-effective-ceasefire-continues-through-january-15-2027",
+   "id": "8102655",
+   "question": "US x Cuba effective ceasefire continues through January 15, 2027?",
+   "topic": "geo",
+   "tags": [
+    "Cuba",
+    "Trump",
+    "Military",
+    "Politics",
+    "Geopolitics",
+    "Military Actions",
+    "Military Strikes"
+   ],
+   "event": "us-cuba-effective-ceasefire-continues-through",
+   "horizon": "short",
+   "createdAt": "2026-12-28T23:02:33.8295Z",
+   "endDate": "2027-01-16T04:59:00Z",
+   "capturedAt": "2026-12-29T15:02:25.735Z",
+   "priceAtCapture": 0.635,
+   "price": 0.635,
+   "closed": false,
+   "resolved": null
+  },
+  {
+   "slug": "us-x-cuba-effective-ceasefire-continues-through-december-31-2026",
+   "id": "8102654",
+   "question": "US x Cuba effective ceasefire continues through December 31, 2026?",
+   "topic": "geo",
+   "tags": [
+    "Cuba",
+    "Trump",
+    "Military",
+    "Politics",
+    "Geopolitics",
+    "Military Actions",
+    "Military Strikes"
+   ],
+   "event": "us-cuba-effective-ceasefire-continues-through",
+   "horizon": "short",
+   "createdAt": "2026-12-28T23:02:33.196593Z",
+   "endDate": "2027-01-01T04:59:00Z",
+   "capturedAt": "2026-12-29T15:02:25.735Z",
+   "priceAtCapture": 0.885,
+   "price": 0.885,
    "closed": false,
    "resolved": null
   }
