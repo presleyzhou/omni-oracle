@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T15:02:29.691Z",
+ "generated": "2026-12-30T14:21:47.734Z",
  "method": "tf-idf cosine over question text",
  "related": {
   "demo:0": [
@@ -9,7 +9,7 @@
    },
    {
     "id": "demo:2",
-    "s": 0.161
+    "s": 0.162
    },
    {
     "id": "demo:20",
@@ -33,7 +33,7 @@
    },
    {
     "id": "demo:0",
-    "s": 0.161
+    "s": 0.162
    },
    {
     "id": "pm:will-person-80-receive-the-second-mandate-to-form-a-government-after-the-2026-israeli-election-20261105190000000",
@@ -58,29 +58,29 @@
   "demo:9": [
    {
     "id": "pm:saudi-houthi-ceasefire-agreement-announced-by-december-31",
-    "s": 0.315
+    "s": 0.3
    },
    {
     "id": "pm:us-iran-hormuz-agreement-by-december-31",
-    "s": 0.204
+    "s": 0.206
    },
    {
     "id": "pm:iran-oman-hormuz-agreement-by-december-31",
-    "s": 0.196
+    "s": 0.198
    },
    {
     "id": "demo:18",
-    "s": 0.183
+    "s": 0.185
    }
   ],
   "demo:10": [
    {
     "id": "pm:us-announces-end-of-iranian-blockade-by-march-31-2027",
-    "s": 0.224
+    "s": 0.222
    },
    {
     "id": "demo:15",
-    "s": 0.136
+    "s": 0.137
    }
   ],
   "demo:11": [
@@ -99,13 +99,13 @@
    },
    {
     "id": "demo:10",
-    "s": 0.136
+    "s": 0.137
    }
   ],
   "demo:16": [
    {
     "id": "pm:us-announces-end-of-iranian-blockade-by-march-31-2027",
-    "s": 0.154
+    "s": 0.155
    },
    {
     "id": "pm:jensen-huang-resigned-or-removed-and-nvidia-4t-end-of-2026-resigned-under",
@@ -120,7 +120,7 @@
   "demo:18": [
    {
     "id": "demo:9",
-    "s": 0.183
+    "s": 0.185
    }
   ],
   "demo:19": [
@@ -130,15 +130,15 @@
    },
    {
     "id": "pm:will-person-80-receive-the-second-mandate-to-form-a-government-after-the-2026-israeli-election-20261105190000000",
-    "s": 0.136
+    "s": 0.137
    },
    {
     "id": "pm:will-person-79-receive-the-second-mandate-to-form-a-government-after-the-2026-israeli-election-20261105190000000",
-    "s": 0.136
+    "s": 0.137
    },
    {
     "id": "pm:will-another-person-receive-the-second-mandate-to-form-a-government-after-the-2026-israeli-election-20261105190000000",
-    "s": 0.129
+    "s": 0.13
    }
   ],
   "demo:20": [
@@ -166,11 +166,11 @@
    },
    {
     "id": "pm:will-the-iranian-regime-fall-by-march-31-2027",
-    "s": 0.196
+    "s": 0.197
    },
    {
     "id": "pm:us-announces-end-of-iranian-blockade-by-march-31-2027",
-    "s": 0.187
+    "s": 0.188
    }
   ],
   "pm:any-of-the-cornell-7-charged-with-a-felony-sex-crime": [
@@ -180,134 +180,134 @@
    },
    {
     "id": "pm:alice-huang-federally-charged-by-march-31-2027",
-    "s": 0.189
+    "s": 0.19
    }
   ],
   "pm:plague-pandemic-in-2026": [],
   "pm:us-announces-end-of-iranian-blockade-by-march-31-2027": [
    {
     "id": "pm:will-the-iranian-regime-fall-by-march-31-2027",
-    "s": 0.307
+    "s": 0.304
    },
    {
     "id": "demo:10",
-    "s": 0.224
+    "s": 0.222
    },
    {
     "id": "pm:kharg-island-no-longer-under-iranian-control-by-december-31-20260730004337418",
-    "s": 0.187
+    "s": 0.188
    },
    {
     "id": "demo:16",
-    "s": 0.154
+    "s": 0.155
    }
   ],
   "pm:will-texas-enact-a-data-center-moratorium-by-december-31-2026": [
    {
     "id": "pm:will-ohio-enact-a-data-center-moratorium-by-december-31-2026",
-    "s": 0.769
+    "s": 0.77
    }
   ],
   "pm:will-ohio-enact-a-data-center-moratorium-by-december-31-2026": [
    {
     "id": "pm:will-texas-enact-a-data-center-moratorium-by-december-31-2026",
-    "s": 0.769
+    "s": 0.77
    }
   ],
   "pm:will-mohammed-bin-abdulrahman-al-thani-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2": [
    {
     "id": "pm:will-mohammed-bin-salman-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026",
-    "s": 0.705
+    "s": 0.703
    },
    {
     "id": "pm:will-jared-kushner-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
-    "s": 0.411
+    "s": 0.407
    },
    {
     "id": "pm:will-abbas-araghchi-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
-    "s": 0.411
+    "s": 0.407
    },
    {
     "id": "pm:will-steve-witkoff-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
-    "s": 0.411
+    "s": 0.407
    }
   ],
   "pm:will-jared-kushner-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2": [
    {
     "id": "pm:will-abbas-araghchi-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
-    "s": 0.488
+    "s": 0.484
    },
    {
     "id": "pm:will-steve-witkoff-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
-    "s": 0.488
+    "s": 0.484
    },
    {
     "id": "pm:will-mohammed-bin-salman-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026",
-    "s": 0.454
+    "s": 0.45
    },
    {
     "id": "pm:will-mohammed-bin-abdulrahman-al-thani-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
-    "s": 0.411
+    "s": 0.407
    }
   ],
   "pm:will-abbas-araghchi-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2": [
    {
     "id": "pm:will-jared-kushner-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
-    "s": 0.488
+    "s": 0.484
    },
    {
     "id": "pm:will-steve-witkoff-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
-    "s": 0.488
+    "s": 0.484
    },
    {
     "id": "pm:will-mohammed-bin-salman-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026",
-    "s": 0.454
+    "s": 0.45
    },
    {
     "id": "pm:will-mohammed-bin-abdulrahman-al-thani-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
-    "s": 0.411
+    "s": 0.407
    }
   ],
   "pm:will-mohammed-bin-salman-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026": [
    {
     "id": "pm:will-mohammed-bin-abdulrahman-al-thani-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
-    "s": 0.705
+    "s": 0.703
    },
    {
     "id": "pm:will-jared-kushner-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
-    "s": 0.454
+    "s": 0.45
    },
    {
     "id": "pm:will-abbas-araghchi-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
-    "s": 0.454
+    "s": 0.45
    },
    {
     "id": "pm:will-steve-witkoff-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
-    "s": 0.454
+    "s": 0.45
    }
   ],
   "pm:will-steve-witkoff-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2": [
    {
     "id": "pm:will-jared-kushner-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
-    "s": 0.488
+    "s": 0.484
    },
    {
     "id": "pm:will-abbas-araghchi-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
-    "s": 0.488
+    "s": 0.484
    },
    {
     "id": "pm:will-mohammed-bin-salman-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026",
-    "s": 0.454
+    "s": 0.45
    },
    {
     "id": "pm:will-mohammed-bin-abdulrahman-al-thani-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
-    "s": 0.411
+    "s": 0.407
    }
   ],
   "pm:us-iran-hormuz-agreement-by-december-31": [
    {
     "id": "pm:iran-oman-hormuz-agreement-by-december-31",
-    "s": 0.616
+    "s": 0.617
    },
    {
     "id": "pm:us-x-iran-diplomatic-meeting-by-december-31-2026-20260922",
@@ -315,11 +315,11 @@
    },
    {
     "id": "pm:saudi-houthi-ceasefire-agreement-announced-by-december-31",
-    "s": 0.28
+    "s": 0.285
    },
    {
     "id": "demo:9",
-    "s": 0.204
+    "s": 0.206
    }
   ],
   "pm:perim-island-no-longer-under-houthi-control-by-december-31-20260916": [
@@ -331,15 +331,15 @@
   "pm:france-declares-state-of-siege-by-december-31-2026": [
    {
     "id": "pm:france-declares-state-of-emergency-by-december-31-2026",
-    "s": 0.538
+    "s": 0.539
    },
    {
     "id": "pm:marco-rubio-out-as-secretary-of-state-by-december-31-2026",
-    "s": 0.169
+    "s": 0.171
    },
    {
     "id": "pm:marco-rubio-out-as-secretary-of-state-by-march-31-2027",
-    "s": 0.136
+    "s": 0.137
    },
    {
     "id": "pm:marco-rubio-out-as-secretary-of-state-by-january-31-2027",
@@ -349,61 +349,61 @@
   "pm:saudi-houthi-ceasefire-agreement-announced-by-december-31": [
    {
     "id": "demo:9",
-    "s": 0.315
+    "s": 0.3
    },
    {
     "id": "pm:us-iran-hormuz-agreement-by-december-31",
-    "s": 0.28
+    "s": 0.285
    },
    {
     "id": "pm:iran-oman-hormuz-agreement-by-december-31",
-    "s": 0.269
+    "s": 0.273
    },
    {
     "id": "pm:us-x-cuba-effective-ceasefire-continues-through-december-31-2026",
-    "s": 0.173
+    "s": 0.162
    }
   ],
   "pm:france-declares-state-of-emergency-by-december-31-2026": [
    {
     "id": "pm:france-declares-state-of-siege-by-december-31-2026",
-    "s": 0.538
+    "s": 0.539
    },
    {
     "id": "pm:marco-rubio-out-as-secretary-of-state-by-december-31-2026",
-    "s": 0.216
+    "s": 0.217
    },
    {
     "id": "pm:marco-rubio-out-as-secretary-of-state-by-march-31-2027",
-    "s": 0.173
+    "s": 0.174
    },
    {
     "id": "pm:marco-rubio-out-as-secretary-of-state-by-january-31-2027",
-    "s": 0.169
+    "s": 0.17
    }
   ],
   "pm:us-imports-russian-diesel-by-december-31": [
    {
     "id": "pm:us-imports-russian-diesel-by-march-31",
-    "s": 0.953
+    "s": 0.954
    },
    {
     "id": "pm:us-imports-russian-diesel-by-january-31",
-    "s": 0.931
+    "s": 0.93
    }
   ],
   "pm:iran-oman-hormuz-agreement-by-december-31": [
    {
     "id": "pm:us-iran-hormuz-agreement-by-december-31",
-    "s": 0.616
+    "s": 0.617
    },
    {
     "id": "pm:saudi-houthi-ceasefire-agreement-announced-by-december-31",
-    "s": 0.269
+    "s": 0.273
    },
    {
     "id": "demo:9",
-    "s": 0.196
+    "s": 0.198
    }
   ],
   "pm:us-x-iran-diplomatic-meeting-by-december-31-2026-20260922": [
@@ -413,57 +413,57 @@
    },
    {
     "id": "pm:will-jared-kushner-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
-    "s": 0.285
+    "s": 0.288
    },
    {
     "id": "pm:will-abbas-araghchi-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
-    "s": 0.285
+    "s": 0.288
    },
    {
     "id": "pm:will-steve-witkoff-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
-    "s": 0.285
+    "s": 0.288
    }
   ],
   "pm:us-imports-russian-diesel-by-january-31": [
    {
     "id": "pm:us-imports-russian-diesel-by-december-31",
-    "s": 0.931
+    "s": 0.93
    },
    {
     "id": "pm:us-imports-russian-diesel-by-march-31",
-    "s": 0.905
+    "s": 0.906
    },
    {
     "id": "pm:us-x-iran-effective-ceasefire-continues-through-january-15-2027-20261130",
-    "s": 0.126
+    "s": 0.139
    },
    {
     "id": "pm:us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
-    "s": 0.126
+    "s": 0.139
    }
   ],
   "pm:us-imports-russian-diesel-by-march-31": [
    {
     "id": "pm:us-imports-russian-diesel-by-december-31",
-    "s": 0.953
+    "s": 0.954
    },
    {
     "id": "pm:us-imports-russian-diesel-by-january-31",
-    "s": 0.905
+    "s": 0.906
+   },
+   {
+    "id": "pm:us-x-iran-effective-ceasefire-continues-through-march-31-2027-20261130",
+    "s": 0.087
    },
    {
     "id": "pm:government-shutdown-by-march-20-2027",
-    "s": 0.087
-   },
-   {
-    "id": "pm:jensen-huang-divorce-by-march-31-2027",
-    "s": 0.087
+    "s": 0.085
    }
   ],
   "pm:marco-rubio-out-as-secretary-of-state-by-march-31-2027": [
    {
     "id": "pm:marco-rubio-out-as-secretary-of-state-by-december-31-2026",
-    "s": 0.922
+    "s": 0.925
    },
    {
     "id": "pm:marco-rubio-out-as-secretary-of-state-by-january-31-2027",
@@ -471,17 +471,17 @@
    },
    {
     "id": "pm:marco-rubio-out-as-secretary-of-state-by-february-28-2027",
-    "s": 0.825
+    "s": 0.856
    },
    {
     "id": "pm:france-declares-state-of-emergency-by-december-31-2026",
-    "s": 0.173
+    "s": 0.174
    }
   ],
   "pm:marco-rubio-out-as-secretary-of-state-by-december-31-2026": [
    {
     "id": "pm:marco-rubio-out-as-secretary-of-state-by-march-31-2027",
-    "s": 0.922
+    "s": 0.925
    },
    {
     "id": "pm:marco-rubio-out-as-secretary-of-state-by-january-31-2027",
@@ -489,21 +489,21 @@
    },
    {
     "id": "pm:marco-rubio-out-as-secretary-of-state-by-february-28-2027",
-    "s": 0.817
+    "s": 0.849
    },
    {
     "id": "pm:france-declares-state-of-emergency-by-december-31-2026",
-    "s": 0.216
+    "s": 0.217
    }
   ],
   "pm:will-the-houthis-enter-saudi-arabia-by-december-31": [
    {
     "id": "pm:houthis-capture-taiz-city-by-march-31-2027",
-    "s": 0.193
+    "s": 0.194
    },
    {
     "id": "pm:houthis-capture-taiz-city-by-january-31-2027",
-    "s": 0.19
+    "s": 0.191
    }
   ],
   "pm:israeli-airspace-closed-by-december-31-2026": [
@@ -517,43 +517,43 @@
    },
    {
     "id": "pm:will-another-person-receive-the-second-mandate-to-form-a-government-after-the-2026-israeli-election-20261105190000000",
-    "s": 0.166
+    "s": 0.167
    }
   ],
   "pm:jensen-huang-divorce-by-march-31-2027": [
    {
     "id": "pm:jensen-huang-divorce-in-2026",
-    "s": 0.884
+    "s": 0.888
    },
    {
     "id": "pm:jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
-    "s": 0.386
+    "s": 0.383
    },
    {
     "id": "pm:will-jensen-huang-be-arrested-by-december-31-2026",
-    "s": 0.332
+    "s": 0.336
    },
    {
     "id": "pm:will-trump-meet-with-jensen-huang-by-december-31-2026",
-    "s": 0.306
+    "s": 0.309
    }
   ],
   "pm:jensen-huang-divorce-in-2026": [
    {
     "id": "pm:jensen-huang-divorce-by-march-31-2027",
-    "s": 0.884
+    "s": 0.888
    },
    {
     "id": "pm:will-jensen-huang-be-arrested-by-december-31-2026",
-    "s": 0.413
+    "s": 0.417
    },
    {
     "id": "pm:will-trump-meet-with-jensen-huang-by-december-31-2026",
-    "s": 0.381
+    "s": 0.384
    },
    {
     "id": "pm:will-6-jensen-huang-affairs-be-reported-by-december-31",
-    "s": 0.345
+    "s": 0.348
    }
   ],
   "pm:jensen-huang-resigned-or-removed-and-nvidia-4t-end-of-2026-resigned-under": [
@@ -563,15 +563,15 @@
    },
    {
     "id": "pm:jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
-    "s": 0.457
+    "s": 0.459
    },
    {
     "id": "pm:jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
-    "s": 0.428
+    "s": 0.431
    },
    {
     "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-december-31-2026",
-    "s": 0.376
+    "s": 0.378
    }
   ],
   "pm:jensen-huang-resigned-or-removed-and-nvidia-4t-end-of-2026-resigned-over": [
@@ -581,33 +581,33 @@
    },
    {
     "id": "pm:jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
-    "s": 0.457
+    "s": 0.459
    },
    {
     "id": "pm:jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
-    "s": 0.428
+    "s": 0.431
    },
    {
     "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-december-31-2026",
-    "s": 0.376
+    "s": 0.378
    }
   ],
   "pm:will-7-or-more-jensen-huang-affairs-be-reported-by-december-31": [
    {
     "id": "pm:will-6-jensen-huang-affairs-be-reported-by-december-31",
-    "s": 0.813
+    "s": 0.814
    },
    {
     "id": "pm:will-5-jensen-huang-affairs-be-reported-by-december-31",
-    "s": 0.813
+    "s": 0.814
    },
    {
     "id": "pm:jensen-huang-divorce-in-2026",
-    "s": 0.281
+    "s": 0.283
    },
    {
     "id": "pm:will-jensen-huang-be-arrested-by-december-31-2026",
-    "s": 0.264
+    "s": 0.266
    }
   ],
   "pm:will-6-jensen-huang-affairs-be-reported-by-december-31": [
@@ -617,15 +617,15 @@
    },
    {
     "id": "pm:will-7-or-more-jensen-huang-affairs-be-reported-by-december-31",
-    "s": 0.813
+    "s": 0.814
    },
    {
     "id": "pm:jensen-huang-divorce-in-2026",
-    "s": 0.345
+    "s": 0.348
    },
    {
     "id": "pm:will-jensen-huang-be-arrested-by-december-31-2026",
-    "s": 0.324
+    "s": 0.327
    }
   ],
   "pm:will-5-jensen-huang-affairs-be-reported-by-december-31": [
@@ -635,65 +635,65 @@
    },
    {
     "id": "pm:will-7-or-more-jensen-huang-affairs-be-reported-by-december-31",
-    "s": 0.813
+    "s": 0.814
    },
    {
     "id": "pm:jensen-huang-divorce-in-2026",
-    "s": 0.345
+    "s": 0.348
    },
    {
     "id": "pm:will-jensen-huang-be-arrested-by-december-31-2026",
-    "s": 0.324
+    "s": 0.327
    }
   ],
   "pm:will-jensen-huang-join-spacex-by-december-31-2026": [
    {
     "id": "pm:jensen-huang-divorce-in-2026",
-    "s": 0.325
+    "s": 0.329
    },
    {
     "id": "pm:will-jensen-huang-be-arrested-by-december-31-2026",
-    "s": 0.305
+    "s": 0.309
    },
    {
     "id": "pm:will-trump-meet-with-jensen-huang-by-december-31-2026",
-    "s": 0.282
+    "s": 0.285
    },
    {
     "id": "pm:jensen-huang-divorce-by-march-31-2027",
-    "s": 0.261
+    "s": 0.265
    }
   ],
   "pm:will-jensen-huang-be-arrested-by-december-31-2026": [
    {
     "id": "pm:jensen-huang-divorce-in-2026",
-    "s": 0.413
+    "s": 0.417
    },
    {
     "id": "pm:will-trump-meet-with-jensen-huang-by-december-31-2026",
-    "s": 0.358
+    "s": 0.361
    },
    {
     "id": "pm:jensen-huang-divorce-by-march-31-2027",
-    "s": 0.332
+    "s": 0.336
    },
    {
     "id": "pm:will-6-jensen-huang-affairs-be-reported-by-december-31",
-    "s": 0.324
+    "s": 0.327
    }
   ],
   "pm:democratic-trifecta-odds-dip-to-45-by-december-31": [
    {
     "id": "pm:democratic-trifecta-odds-dip-to-50-by-december-31",
-    "s": 0.719
+    "s": 0.72
    },
    {
     "id": "pm:rubios-republican-nomination-odds-dip-to-12-by-december-31",
-    "s": 0.288
+    "s": 0.289
    },
    {
     "id": "pm:rubios-republican-nomination-odds-dip-to-15-by-december-31",
-    "s": 0.288
+    "s": 0.289
    },
    {
     "id": "demo:20",
@@ -703,15 +703,15 @@
   "pm:democratic-trifecta-odds-dip-to-50-by-december-31": [
    {
     "id": "pm:democratic-trifecta-odds-dip-to-45-by-december-31",
-    "s": 0.719
+    "s": 0.72
    },
    {
     "id": "pm:rubios-republican-nomination-odds-dip-to-12-by-december-31",
-    "s": 0.288
+    "s": 0.289
    },
    {
     "id": "pm:rubios-republican-nomination-odds-dip-to-15-by-december-31",
-    "s": 0.288
+    "s": 0.289
    },
    {
     "id": "demo:20",
@@ -721,73 +721,73 @@
   "pm:jensen-huang-announced-resignation-or-removal-again-by-march-31-2027": [
    {
     "id": "pm:jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
-    "s": 0.931
+    "s": 0.934
    },
    {
     "id": "pm:gadi-eisenkot-announced-resignation-or-removal-by-march-31-2027",
-    "s": 0.443
+    "s": 0.441
    },
    {
     "id": "pm:jensen-huang-resigned-or-removed-and-nvidia-4t-end-of-2026-resigned-under",
-    "s": 0.428
+    "s": 0.431
    },
    {
     "id": "pm:jensen-huang-resigned-or-removed-and-nvidia-4t-end-of-2026-resigned-over",
-    "s": 0.428
+    "s": 0.431
    }
   ],
   "pm:jensen-huang-announced-resignation-or-removal-again-by-december-31-2026": [
    {
     "id": "pm:jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
-    "s": 0.931
+    "s": 0.934
    },
    {
     "id": "pm:jensen-huang-resigned-or-removed-and-nvidia-4t-end-of-2026-resigned-under",
-    "s": 0.457
+    "s": 0.459
    },
    {
     "id": "pm:jensen-huang-resigned-or-removed-and-nvidia-4t-end-of-2026-resigned-over",
-    "s": 0.457
+    "s": 0.459
    },
    {
     "id": "pm:kimberly-powell-announced-resignation-or-removal-by-december-31-2026",
-    "s": 0.41
+    "s": 0.413
    }
   ],
   "pm:kimberly-powell-announced-resignation-or-removal-by-december-31-2026": [
    {
     "id": "pm:jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
-    "s": 0.41
+    "s": 0.413
    },
    {
     "id": "pm:jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
-    "s": 0.364
+    "s": 0.367
    },
    {
     "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-december-31-2026",
-    "s": 0.34
+    "s": 0.342
    },
    {
     "id": "pm:gadi-eisenkot-announced-resignation-or-removal-by-march-31-2027",
-    "s": 0.327
+    "s": 0.329
    }
   ],
   "pm:open-source-model-ranked-1-on-arena-by-march-31-2027": [
    {
     "id": "pm:will-the-next-grok-model-4pt8-be-released-on-december-30-2026",
-    "s": 0.163
+    "s": 0.164
    },
    {
     "id": "pm:will-the-next-grok-model-4pt8-be-released-on-december-29-2026",
-    "s": 0.163
+    "s": 0.164
    },
    {
     "id": "pm:will-there-be-no-next-grok-model-4pt8-release-by-december-31-2026",
     "s": 0.141
    },
    {
-    "id": "pm:government-shutdown-by-march-20-2027",
-    "s": 0.106
+    "id": "pm:us-x-iran-effective-ceasefire-continues-through-march-31-2027-20261130",
+    "s": 0.102
    }
   ],
   "pm:will-rsa-2048-be-factored-by-march-31-2027": [
@@ -796,40 +796,40 @@
     "s": 0.627
    },
    {
+    "id": "pm:us-x-iran-effective-ceasefire-continues-through-march-31-2027-20261130",
+    "s": 0.146
+   },
+   {
     "id": "pm:government-shutdown-by-march-20-2027",
-    "s": 0.151
+    "s": 0.143
    },
    {
     "id": "pm:jensen-huang-divorce-by-march-31-2027",
-    "s": 0.151
-   },
-   {
-    "id": "pm:israel-x-iran-ceasefire-continues-through-march-31-2027",
-    "s": 0.141
+    "s": 0.142
    }
   ],
   "pm:another-nvidia-board-member-announced-resignation-or-removal-by-march-31-2027": [
    {
     "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-december-31-2026",
-    "s": 0.952
+    "s": 0.954
    },
    {
     "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-january-31-2027",
-    "s": 0.944
+    "s": 0.945
    },
    {
     "id": "pm:jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
-    "s": 0.413
+    "s": 0.411
    },
    {
     "id": "pm:gadi-eisenkot-announced-resignation-or-removal-by-march-31-2027",
-    "s": 0.37
+    "s": 0.369
    }
   ],
   "pm:another-nvidia-board-member-announced-resignation-or-removal-by-january-31-2027": [
    {
     "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-march-31-2027",
-    "s": 0.944
+    "s": 0.945
    },
    {
     "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-december-31-2026",
@@ -837,17 +837,17 @@
    },
    {
     "id": "pm:jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
-    "s": 0.357
+    "s": 0.356
    },
    {
     "id": "pm:jensen-huang-resigned-or-removed-and-nvidia-4t-end-of-2026-resigned-under",
-    "s": 0.351
+    "s": 0.352
    }
   ],
   "pm:another-nvidia-board-member-announced-resignation-or-removal-by-december-31-2026": [
    {
     "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-march-31-2027",
-    "s": 0.952
+    "s": 0.954
    },
    {
     "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-january-31-2027",
@@ -855,35 +855,35 @@
    },
    {
     "id": "pm:jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
-    "s": 0.381
+    "s": 0.383
    },
    {
     "id": "pm:jensen-huang-resigned-or-removed-and-nvidia-4t-end-of-2026-resigned-under",
-    "s": 0.376
+    "s": 0.378
    }
   ],
   "pm:kim-jong-un-visits-china-by-january-31-2027": [
    {
     "id": "pm:kim-jong-un-visits-china-by-december-31-2026",
-    "s": 0.934
+    "s": 0.935
    },
    {
     "id": "pm:us-x-iran-effective-ceasefire-continues-through-january-15-2027-20261130",
-    "s": 0.138
+    "s": 0.148
    },
    {
     "id": "pm:us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
-    "s": 0.138
+    "s": 0.148
    },
    {
     "id": "pm:israel-x-iran-ceasefire-continues-through-january-31-2027",
-    "s": 0.138
+    "s": 0.142
    }
   ],
   "pm:kim-jong-un-visits-china-by-december-31-2026": [
    {
     "id": "pm:kim-jong-un-visits-china-by-january-31-2027",
-    "s": 0.934
+    "s": 0.935
    }
   ],
   "pm:us-x-iran-effective-ceasefire-continues-through-january-15-2027-20261130": [
@@ -892,16 +892,16 @@
     "s": 1
    },
    {
+    "id": "pm:us-x-iran-effective-ceasefire-continues-through-march-31-2027-20261130",
+    "s": 0.864
+   },
+   {
+    "id": "pm:us-x-iran-effective-ceasefire-continues-through-february-28-2027-20261130",
+    "s": 0.76
+   },
+   {
     "id": "pm:us-x-cuba-effective-ceasefire-continues-through-january-31-2027",
-    "s": 0.764
-   },
-   {
-    "id": "pm:us-x-cuba-effective-ceasefire-continues-through-january-15-2027",
-    "s": 0.764
-   },
-   {
-    "id": "pm:israel-x-iran-ceasefire-continues-through-january-31-2027",
-    "s": 0.729
+    "s": 0.753
    }
   ],
   "pm:us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130": [
@@ -910,28 +910,19 @@
     "s": 1
    },
    {
+    "id": "pm:us-x-iran-effective-ceasefire-continues-through-march-31-2027-20261130",
+    "s": 0.864
+   },
+   {
+    "id": "pm:us-x-iran-effective-ceasefire-continues-through-february-28-2027-20261130",
+    "s": 0.76
+   },
+   {
     "id": "pm:us-x-cuba-effective-ceasefire-continues-through-january-31-2027",
-    "s": 0.764
-   },
-   {
-    "id": "pm:us-x-cuba-effective-ceasefire-continues-through-january-15-2027",
-    "s": 0.764
-   },
-   {
-    "id": "pm:israel-x-iran-ceasefire-continues-through-january-31-2027",
-    "s": 0.729
+    "s": 0.753
    }
   ],
-  "pm:gpu-compute-futures-traded-in-the-us-by-march-31-2027": [
-   {
-    "id": "pm:government-shutdown-by-march-20-2027",
-    "s": 0.083
-   },
-   {
-    "id": "pm:jensen-huang-divorce-by-march-31-2027",
-    "s": 0.083
-   }
-  ],
+  "pm:gpu-compute-futures-traded-in-the-us-by-march-31-2027": [],
   "pm:cloudflare-warning-revealed-as-an-implementation-flaw-by-march-31": [
    {
     "id": "pm:cloudflare-warning-revealed-as-an-rsa-weakness-by-march-31",
@@ -981,15 +972,15 @@
    },
    {
     "id": "pm:us-x-iran-effective-ceasefire-continues-through-january-15-2027-20261130",
-    "s": 0.131
+    "s": 0.141
    },
    {
     "id": "pm:us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
-    "s": 0.131
+    "s": 0.141
    },
    {
     "id": "pm:israel-x-iran-ceasefire-continues-through-january-31-2027",
-    "s": 0.131
+    "s": 0.135
    }
   ],
   "pm:cloudflare-warning-revealed-as-an-rsa-weakness-by-march-31": [
@@ -1009,7 +1000,7 @@
   "pm:government-shutdown-by-december-31": [
    {
     "id": "pm:government-shutdown-by-march-20-2027",
-    "s": 0.901
+    "s": 0.905
    },
    {
     "id": "pm:will-person-80-receive-the-second-mandate-to-form-a-government-after-the-2026-israeli-election-20261105190000000",
@@ -1027,37 +1018,37 @@
   "pm:government-shutdown-by-march-20-2027": [
    {
     "id": "pm:government-shutdown-by-december-31",
-    "s": 0.901
+    "s": 0.905
    },
    {
     "id": "pm:will-person-80-receive-the-second-mandate-to-form-a-government-after-the-2026-israeli-election-20261105190000000",
-    "s": 0.185
+    "s": 0.186
    },
    {
     "id": "pm:will-person-79-receive-the-second-mandate-to-form-a-government-after-the-2026-israeli-election-20261105190000000",
-    "s": 0.185
+    "s": 0.186
    },
    {
     "id": "pm:will-another-person-receive-the-second-mandate-to-form-a-government-after-the-2026-israeli-election-20261105190000000",
-    "s": 0.175
+    "s": 0.176
    }
   ],
   "pm:gadi-eisenkot-announced-resignation-or-removal-by-march-31-2027": [
    {
     "id": "pm:jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
-    "s": 0.443
-   },
-   {
-    "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-march-31-2027",
-    "s": 0.37
+    "s": 0.441
    },
    {
     "id": "pm:jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
-    "s": 0.367
+    "s": 0.369
+   },
+   {
+    "id": "pm:another-nvidia-board-member-announced-resignation-or-removal-by-march-31-2027",
+    "s": 0.369
    },
    {
     "id": "pm:kimberly-powell-announced-resignation-or-removal-by-december-31-2026",
-    "s": 0.327
+    "s": 0.329
    }
   ],
   "pm:will-person-80-receive-the-second-mandate-to-form-a-government-after-the-2026-israeli-election-20261105190000000": [
@@ -1075,7 +1066,7 @@
    },
    {
     "id": "pm:government-shutdown-by-march-20-2027",
-    "s": 0.185
+    "s": 0.186
    }
   ],
   "pm:will-person-79-receive-the-second-mandate-to-form-a-government-after-the-2026-israeli-election-20261105190000000": [
@@ -1093,7 +1084,7 @@
    },
    {
     "id": "pm:government-shutdown-by-march-20-2027",
-    "s": 0.185
+    "s": 0.186
    }
   ],
   "pm:will-another-person-receive-the-second-mandate-to-form-a-government-after-the-2026-israeli-election-20261105190000000": [
@@ -1111,7 +1102,7 @@
    },
    {
     "id": "pm:government-shutdown-by-march-20-2027",
-    "s": 0.175
+    "s": 0.176
    }
   ],
   "pm:marco-rubio-out-as-secretary-of-state-by-january-31-2027": [
@@ -1125,79 +1116,79 @@
    },
    {
     "id": "pm:marco-rubio-out-as-secretary-of-state-by-february-28-2027",
-    "s": 0.807
+    "s": 0.836
    },
    {
-    "id": "pm:france-declares-state-of-emergency-by-december-31-2026",
-    "s": 0.169
+    "id": "pm:us-x-iran-effective-ceasefire-continues-through-january-15-2027-20261130",
+    "s": 0.179
    }
   ],
   "pm:marco-rubio-out-as-secretary-of-state-by-february-28-2027": [
    {
     "id": "pm:marco-rubio-out-as-secretary-of-state-by-march-31-2027",
-    "s": 0.825
+    "s": 0.856
    },
    {
     "id": "pm:marco-rubio-out-as-secretary-of-state-by-december-31-2026",
-    "s": 0.817
+    "s": 0.849
    },
    {
     "id": "pm:marco-rubio-out-as-secretary-of-state-by-january-31-2027",
-    "s": 0.807
+    "s": 0.836
    },
    {
-    "id": "pm:israel-x-iran-ceasefire-continues-through-february-28-2027",
-    "s": 0.331
+    "id": "pm:us-x-iran-effective-ceasefire-continues-through-february-28-2027-20261130",
+    "s": 0.293
    }
   ],
   "pm:rubios-republican-nomination-odds-dip-to-12-by-december-31": [
    {
     "id": "pm:rubios-republican-nomination-odds-dip-to-15-by-december-31",
-    "s": 0.742
+    "s": 0.743
    },
    {
     "id": "pm:rubios-republican-nomination-odds-hit-30-by-december-31",
-    "s": 0.559
+    "s": 0.56
    },
    {
     "id": "pm:democratic-trifecta-odds-dip-to-45-by-december-31",
-    "s": 0.288
+    "s": 0.289
    },
    {
     "id": "pm:democratic-trifecta-odds-dip-to-50-by-december-31",
-    "s": 0.288
+    "s": 0.289
    }
   ],
   "pm:rubios-republican-nomination-odds-dip-to-15-by-december-31": [
    {
     "id": "pm:rubios-republican-nomination-odds-dip-to-12-by-december-31",
-    "s": 0.742
+    "s": 0.743
    },
    {
     "id": "pm:rubios-republican-nomination-odds-hit-30-by-december-31",
-    "s": 0.559
+    "s": 0.56
    },
    {
     "id": "pm:democratic-trifecta-odds-dip-to-45-by-december-31",
-    "s": 0.288
+    "s": 0.289
    },
    {
     "id": "pm:democratic-trifecta-odds-dip-to-50-by-december-31",
-    "s": 0.288
+    "s": 0.289
    }
   ],
   "pm:rubios-republican-nomination-odds-hit-30-by-december-31": [
    {
     "id": "pm:rubios-republican-nomination-odds-dip-to-12-by-december-31",
-    "s": 0.559
+    "s": 0.56
    },
    {
     "id": "pm:rubios-republican-nomination-odds-dip-to-15-by-december-31",
-    "s": 0.559
+    "s": 0.56
    },
    {
     "id": "pm:marco-rubio-out-as-secretary-of-state-by-december-31-2026",
-    "s": 0.154
+    "s": 0.155
    },
    {
     "id": "pm:marco-rubio-out-as-secretary-of-state-by-march-31-2027",
@@ -1207,29 +1198,29 @@
   "pm:will-trump-meet-with-jensen-huang-by-december-31-2026": [
    {
     "id": "pm:will-trump-meet-with-ali-al-zaidi-by-december-31-2026",
-    "s": 0.542
+    "s": 0.543
    },
    {
     "id": "pm:jensen-huang-divorce-in-2026",
-    "s": 0.381
+    "s": 0.384
    },
    {
     "id": "pm:will-jensen-huang-be-arrested-by-december-31-2026",
-    "s": 0.358
+    "s": 0.361
    },
    {
     "id": "pm:jensen-huang-divorce-by-march-31-2027",
-    "s": 0.306
+    "s": 0.309
    }
   ],
   "pm:will-trump-meet-with-ali-al-zaidi-by-december-31-2026": [
    {
     "id": "pm:will-trump-meet-with-jensen-huang-by-december-31-2026",
-    "s": 0.542
+    "s": 0.543
    },
    {
     "id": "pm:trump-impeached-and-removed-by-march-31-2027",
-    "s": 0.156
+    "s": 0.157
    },
    {
     "id": "pm:will-trump-veto-the-chip-export-bill",
@@ -1243,19 +1234,19 @@
   "pm:will-the-iranian-regime-fall-by-march-31-2027": [
    {
     "id": "pm:us-announces-end-of-iranian-blockade-by-march-31-2027",
-    "s": 0.307
+    "s": 0.304
    },
    {
     "id": "pm:kharg-island-no-longer-under-iranian-control-by-december-31-20260730004337418",
-    "s": 0.196
+    "s": 0.197
+   },
+   {
+    "id": "pm:us-x-iran-effective-ceasefire-continues-through-march-31-2027-20261130",
+    "s": 0.117
    },
    {
     "id": "pm:government-shutdown-by-march-20-2027",
-    "s": 0.121
-   },
-   {
-    "id": "pm:jensen-huang-divorce-by-march-31-2027",
-    "s": 0.12
+    "s": 0.114
    }
   ],
   "pm:david-lisnard-french-presidential-odds-leader-on-december-31": [
@@ -1265,15 +1256,15 @@
    },
    {
     "id": "pm:democratic-trifecta-odds-dip-to-45-by-december-31",
-    "s": 0.113
+    "s": 0.114
    },
    {
     "id": "pm:democratic-trifecta-odds-dip-to-50-by-december-31",
-    "s": 0.113
+    "s": 0.114
    },
    {
     "id": "pm:rubios-republican-nomination-odds-dip-to-12-by-december-31",
-    "s": 0.108
+    "s": 0.109
    }
   ],
   "pm:marine-le-pen-french-presidential-odds-leader-on-december-31": [
@@ -1283,39 +1274,39 @@
    },
    {
     "id": "pm:democratic-trifecta-odds-dip-to-45-by-december-31",
-    "s": 0.113
+    "s": 0.114
    },
    {
     "id": "pm:democratic-trifecta-odds-dip-to-50-by-december-31",
-    "s": 0.113
+    "s": 0.114
    },
    {
     "id": "pm:rubios-republican-nomination-odds-dip-to-12-by-december-31",
-    "s": 0.108
+    "s": 0.109
    }
   ],
   "pm:alice-huang-federally-charged-by-march-31-2027": [
    {
     "id": "pm:alice-huang-federally-charged-by-december-31-2026",
-    "s": 0.935
+    "s": 0.937
    },
    {
     "id": "pm:jensen-huang-divorce-by-march-31-2027",
-    "s": 0.241
+    "s": 0.236
    },
    {
     "id": "pm:any-of-the-cornell-7-charged-with-a-felony-sex-crime",
-    "s": 0.189
+    "s": 0.19
    },
    {
     "id": "pm:jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
-    "s": 0.187
+    "s": 0.183
    }
   ],
   "pm:alice-huang-federally-charged-by-december-31-2026": [
    {
     "id": "pm:alice-huang-federally-charged-by-march-31-2027",
-    "s": 0.935
+    "s": 0.937
    },
    {
     "id": "pm:any-of-the-cornell-7-charged-with-a-felony-sex-crime",
@@ -1323,93 +1314,93 @@
    },
    {
     "id": "pm:jensen-huang-divorce-in-2026",
-    "s": 0.177
+    "s": 0.18
    },
    {
     "id": "pm:will-jensen-huang-be-arrested-by-december-31-2026",
-    "s": 0.166
+    "s": 0.169
    }
   ],
   "pm:trump-impeached-and-removed-by-march-31-2027": [
    {
     "id": "pm:will-trump-meet-with-jensen-huang-by-december-31-2026",
-    "s": 0.207
+    "s": 0.208
    },
    {
     "id": "pm:will-trump-meet-with-ali-al-zaidi-by-december-31-2026",
-    "s": 0.156
+    "s": 0.157
    },
    {
     "id": "pm:will-trump-veto-the-chip-export-bill",
-    "s": 0.153
+    "s": 0.154
    },
    {
     "id": "pm:will-trump-not-sign-the-chip-export-bill-by-january-8",
-    "s": 0.151
+    "s": 0.152
    }
   ],
   "pm:israel-x-iran-ceasefire-continues-through-february-28-2027": [
    {
     "id": "pm:israel-x-iran-ceasefire-continues-through-march-31-2027",
-    "s": 0.785
+    "s": 0.803
    },
    {
     "id": "pm:israel-x-iran-ceasefire-continues-through-january-31-2027",
-    "s": 0.764
+    "s": 0.777
    },
    {
-    "id": "pm:us-x-iran-effective-ceasefire-continues-through-january-15-2027-20261130",
-    "s": 0.524
+    "id": "pm:us-x-iran-effective-ceasefire-continues-through-february-28-2027-20261130",
+    "s": 0.771
    },
    {
-    "id": "pm:us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
-    "s": 0.524
+    "id": "pm:us-x-cuba-effective-ceasefire-continues-through-february-28-2027",
+    "s": 0.583
    }
   ],
   "pm:israel-x-iran-ceasefire-continues-through-march-31-2027": [
    {
     "id": "pm:israel-x-iran-ceasefire-continues-through-january-31-2027",
-    "s": 0.887
+    "s": 0.875
    },
    {
     "id": "pm:israel-x-iran-ceasefire-continues-through-february-28-2027",
-    "s": 0.785
+    "s": 0.803
+   },
+   {
+    "id": "pm:us-x-iran-effective-ceasefire-continues-through-march-31-2027-20261130",
+    "s": 0.708
    },
    {
     "id": "pm:us-x-iran-effective-ceasefire-continues-through-january-15-2027-20261130",
-    "s": 0.608
-   },
-   {
-    "id": "pm:us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
-    "s": 0.608
+    "s": 0.586
    }
   ],
   "pm:israel-x-iran-ceasefire-continues-through-january-31-2027": [
    {
     "id": "pm:israel-x-iran-ceasefire-continues-through-march-31-2027",
-    "s": 0.887
+    "s": 0.875
    },
    {
     "id": "pm:israel-x-iran-ceasefire-continues-through-february-28-2027",
-    "s": 0.764
+    "s": 0.777
    },
    {
     "id": "pm:us-x-iran-effective-ceasefire-continues-through-january-15-2027-20261130",
-    "s": 0.729
+    "s": 0.727
    },
    {
     "id": "pm:us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
-    "s": 0.729
+    "s": 0.727
    }
   ],
   "pm:will-trump-veto-the-chip-export-bill": [
    {
     "id": "pm:will-trump-not-sign-the-chip-export-bill-by-january-8",
-    "s": 0.709
+    "s": 0.71
    },
    {
     "id": "pm:will-trump-sign-the-chip-export-bill-january-1-8",
-    "s": 0.709
+    "s": 0.71
    },
    {
     "id": "pm:will-trump-meet-with-jensen-huang-by-december-31-2026",
@@ -1417,7 +1408,7 @@
    },
    {
     "id": "pm:trump-impeached-and-removed-by-march-31-2027",
-    "s": 0.153
+    "s": 0.154
    }
   ],
   "pm:houthis-capture-taiz-city-by-january-31-2027": [
@@ -1427,15 +1418,15 @@
    },
    {
     "id": "pm:will-the-houthis-enter-saudi-arabia-by-december-31",
-    "s": 0.19
+    "s": 0.191
    },
    {
     "id": "pm:us-x-iran-effective-ceasefire-continues-through-january-15-2027-20261130",
-    "s": 0.14
+    "s": 0.151
    },
    {
     "id": "pm:us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
-    "s": 0.14
+    "s": 0.151
    }
   ],
   "pm:houthis-capture-taiz-city-by-march-31-2027": [
@@ -1445,39 +1436,39 @@
    },
    {
     "id": "pm:will-the-houthis-enter-saudi-arabia-by-december-31",
-    "s": 0.193
+    "s": 0.194
+   },
+   {
+    "id": "pm:us-x-iran-effective-ceasefire-continues-through-march-31-2027-20261130",
+    "s": 0.109
    },
    {
     "id": "pm:government-shutdown-by-march-20-2027",
-    "s": 0.113
-   },
-   {
-    "id": "pm:jensen-huang-divorce-by-march-31-2027",
-    "s": 0.113
+    "s": 0.106
    }
   ],
   "pm:will-sheikh-hasina-return-to-bangladesh-by-december-31": [
    {
     "id": "pm:will-sheikh-hasina-return-to-bangladesh-by-march-31",
-    "s": 0.956
+    "s": 0.958
    }
   ],
   "pm:will-sheikh-hasina-return-to-bangladesh-by-march-31": [
    {
     "id": "pm:will-sheikh-hasina-return-to-bangladesh-by-december-31",
-    "s": 0.956
+    "s": 0.958
+   },
+   {
+    "id": "pm:us-x-iran-effective-ceasefire-continues-through-march-31-2027-20261130",
+    "s": 0.107
    },
    {
     "id": "pm:government-shutdown-by-march-20-2027",
-    "s": 0.111
+    "s": 0.104
    },
    {
     "id": "pm:jensen-huang-divorce-by-march-31-2027",
-    "s": 0.111
-   },
-   {
-    "id": "pm:israel-x-iran-ceasefire-continues-through-march-31-2027",
-    "s": 0.103
+    "s": 0.104
    }
   ],
   "pm:will-trump-not-sign-the-chip-export-bill-by-january-8": [
@@ -1487,7 +1478,7 @@
    },
    {
     "id": "pm:will-trump-veto-the-chip-export-bill",
-    "s": 0.709
+    "s": 0.71
    },
    {
     "id": "pm:will-trump-meet-with-jensen-huang-by-december-31-2026",
@@ -1495,7 +1486,7 @@
    },
    {
     "id": "pm:trump-impeached-and-removed-by-march-31-2027",
-    "s": 0.151
+    "s": 0.152
    }
   ],
   "pm:will-trump-sign-the-chip-export-bill-january-1-8": [
@@ -1505,7 +1496,7 @@
    },
    {
     "id": "pm:will-trump-veto-the-chip-export-bill",
-    "s": 0.709
+    "s": 0.71
    },
    {
     "id": "pm:will-trump-meet-with-jensen-huang-by-december-31-2026",
@@ -1513,21 +1504,21 @@
    },
    {
     "id": "pm:trump-impeached-and-removed-by-march-31-2027",
-    "s": 0.151
+    "s": 0.152
    }
   ],
   "pm:will-there-be-no-next-grok-model-4pt8-release-by-december-31-2026": [
    {
     "id": "pm:will-the-next-grok-model-4pt8-be-released-on-december-30-2026",
-    "s": 0.662
+    "s": 0.663
    },
    {
     "id": "pm:will-the-next-grok-model-4pt8-be-released-on-december-29-2026",
-    "s": 0.662
+    "s": 0.663
    },
    {
     "id": "pm:us-x-iran-diplomatic-meeting-by-december-31-2026-20260922",
-    "s": 0.173
+    "s": 0.174
    },
    {
     "id": "pm:open-source-model-ranked-1-on-arena-by-march-31-2027",
@@ -1541,15 +1532,15 @@
    },
    {
     "id": "pm:will-there-be-no-next-grok-model-4pt8-release-by-december-31-2026",
-    "s": 0.662
+    "s": 0.663
    },
    {
     "id": "pm:us-x-iran-diplomatic-meeting-by-december-31-2026-20260922",
-    "s": 0.2
+    "s": 0.201
    },
    {
     "id": "pm:open-source-model-ranked-1-on-arena-by-march-31-2027",
-    "s": 0.163
+    "s": 0.164
    }
   ],
   "pm:will-the-next-grok-model-4pt8-be-released-on-december-29-2026": [
@@ -1559,15 +1550,15 @@
    },
    {
     "id": "pm:will-there-be-no-next-grok-model-4pt8-release-by-december-31-2026",
-    "s": 0.662
+    "s": 0.663
    },
    {
     "id": "pm:us-x-iran-diplomatic-meeting-by-december-31-2026-20260922",
-    "s": 0.2
+    "s": 0.201
    },
    {
     "id": "pm:open-source-model-ranked-1-on-arena-by-march-31-2027",
-    "s": 0.163
+    "s": 0.164
    }
   ],
   "pm:israel-military-action-against-lebanon-on-december-31": [
@@ -1577,15 +1568,15 @@
    },
    {
     "id": "pm:israel-x-iran-ceasefire-continues-through-march-31-2027",
-    "s": 0.199
+    "s": 0.212
    },
    {
     "id": "pm:israel-x-iran-ceasefire-continues-through-january-31-2027",
-    "s": 0.194
+    "s": 0.205
    },
    {
     "id": "pm:israel-x-iran-ceasefire-continues-through-february-28-2027",
-    "s": 0.172
+    "s": 0.188
    }
   ],
   "pm:israel-military-action-against-lebanon-on-december-30": [
@@ -1595,15 +1586,15 @@
    },
    {
     "id": "pm:israel-x-iran-ceasefire-continues-through-march-31-2027",
-    "s": 0.199
+    "s": 0.212
    },
    {
     "id": "pm:israel-x-iran-ceasefire-continues-through-january-31-2027",
-    "s": 0.194
+    "s": 0.205
    },
    {
     "id": "pm:israel-x-iran-ceasefire-continues-through-february-28-2027",
-    "s": 0.172
+    "s": 0.188
    }
   ],
   "pm:us-x-cuba-effective-ceasefire-continues-through-january-31-2027": [
@@ -1613,15 +1604,15 @@
    },
    {
     "id": "pm:us-x-cuba-effective-ceasefire-continues-through-december-31-2026",
-    "s": 0.896
+    "s": 0.876
+   },
+   {
+    "id": "pm:us-x-cuba-effective-ceasefire-continues-through-february-28-2027",
+    "s": 0.795
    },
    {
     "id": "pm:us-x-iran-effective-ceasefire-continues-through-january-15-2027-20261130",
-    "s": 0.764
-   },
-   {
-    "id": "pm:us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
-    "s": 0.764
+    "s": 0.753
    }
   ],
   "pm:us-x-cuba-effective-ceasefire-continues-through-january-15-2027": [
@@ -1631,33 +1622,87 @@
    },
    {
     "id": "pm:us-x-cuba-effective-ceasefire-continues-through-december-31-2026",
-    "s": 0.896
+    "s": 0.876
+   },
+   {
+    "id": "pm:us-x-cuba-effective-ceasefire-continues-through-february-28-2027",
+    "s": 0.795
    },
    {
     "id": "pm:us-x-iran-effective-ceasefire-continues-through-january-15-2027-20261130",
-    "s": 0.764
-   },
-   {
-    "id": "pm:us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
-    "s": 0.764
+    "s": 0.753
    }
   ],
   "pm:us-x-cuba-effective-ceasefire-continues-through-december-31-2026": [
    {
     "id": "pm:us-x-cuba-effective-ceasefire-continues-through-january-31-2027",
-    "s": 0.896
+    "s": 0.876
    },
    {
     "id": "pm:us-x-cuba-effective-ceasefire-continues-through-january-15-2027",
-    "s": 0.896
+    "s": 0.876
+   },
+   {
+    "id": "pm:us-x-cuba-effective-ceasefire-continues-through-february-28-2027",
+    "s": 0.81
+   },
+   {
+    "id": "pm:us-x-iran-effective-ceasefire-continues-through-march-31-2027-20261130",
+    "s": 0.614
+   }
+  ],
+  "pm:us-x-cuba-effective-ceasefire-continues-through-february-28-2027": [
+   {
+    "id": "pm:us-x-cuba-effective-ceasefire-continues-through-december-31-2026",
+    "s": 0.81
+   },
+   {
+    "id": "pm:us-x-cuba-effective-ceasefire-continues-through-january-31-2027",
+    "s": 0.795
+   },
+   {
+    "id": "pm:us-x-cuba-effective-ceasefire-continues-through-january-15-2027",
+    "s": 0.795
+   },
+   {
+    "id": "pm:us-x-iran-effective-ceasefire-continues-through-february-28-2027-20261130",
+    "s": 0.791
+   }
+  ],
+  "pm:us-x-iran-effective-ceasefire-continues-through-february-28-2027-20261130": [
+   {
+    "id": "pm:us-x-cuba-effective-ceasefire-continues-through-february-28-2027",
+    "s": 0.791
+   },
+   {
+    "id": "pm:us-x-iran-effective-ceasefire-continues-through-march-31-2027-20261130",
+    "s": 0.788
+   },
+   {
+    "id": "pm:israel-x-iran-ceasefire-continues-through-february-28-2027",
+    "s": 0.771
    },
    {
     "id": "pm:us-x-iran-effective-ceasefire-continues-through-january-15-2027-20261130",
-    "s": 0.629
+    "s": 0.76
+   }
+  ],
+  "pm:us-x-iran-effective-ceasefire-continues-through-march-31-2027-20261130": [
+   {
+    "id": "pm:us-x-iran-effective-ceasefire-continues-through-january-15-2027-20261130",
+    "s": 0.864
    },
    {
     "id": "pm:us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
-    "s": 0.629
+    "s": 0.864
+   },
+   {
+    "id": "pm:us-x-iran-effective-ceasefire-continues-through-february-28-2027-20261130",
+    "s": 0.788
+   },
+   {
+    "id": "pm:israel-x-iran-ceasefire-continues-through-march-31-2027",
+    "s": 0.708
    }
   ]
  }
