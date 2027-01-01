@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:33:31.616Z",
+ "updated": "2027-01-01T14:59:24.483Z",
  "questions": [
   {
    "slug": "us-x-iran-ceasefire-continues-through-october-31-20260917",
@@ -51,10 +51,11 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-09-26T15:49:29.375Z",
    "priceAtCapture": 0.065,
-   "price": 0.0015,
-   "closed": false,
-   "resolved": null,
-   "topic": "other"
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "topic": "other",
+   "resolvedAt": "2027-01-01 07:12:11.931704+00"
   },
   {
    "slug": "will-bitcoin-dip-to-82pt5k-in-september-2026",
@@ -609,10 +610,11 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-10-07T13:26:35.094Z",
    "priceAtCapture": 0.0465,
-   "price": 0.0015,
-   "closed": false,
-   "resolved": null,
-   "topic": "other"
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "topic": "other",
+   "resolvedAt": "2027-01-01 07:51:11.11904+00"
   },
   {
    "slug": "will-ethereum-dip-to-2500-october-5-11-2026",
@@ -1061,7 +1063,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-10-09T17:17:53.945Z",
    "priceAtCapture": 0.68,
-   "price": 0.26,
+   "price": 0.255,
    "closed": false,
    "resolved": null
   },
@@ -1412,9 +1414,10 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-10-12T15:28:23.121Z",
    "priceAtCapture": 0.0305,
-   "price": 0.0015,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 12:48:12.034256+00"
   },
   {
    "slug": "will-ohio-enact-a-data-center-moratorium-by-december-31-2026",
@@ -1437,9 +1440,10 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-10-12T15:28:23.121Z",
    "priceAtCapture": 0.031,
-   "price": 0.012,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 11:05:03.803316+00"
   },
   {
    "slug": "us-x-yemen-ceasefire-continues-through-october-15",
@@ -1912,9 +1916,10 @@
    "endDate": "2026-12-31T23:59:00Z",
    "capturedAt": "2026-10-14T11:54:50.659Z",
    "priceAtCapture": 0.295,
-   "price": 0.027,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 07:03:10.976799+00"
   },
   {
    "slug": "will-jared-kushner-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
@@ -1937,9 +1942,10 @@
    "endDate": "2026-12-31T23:59:00Z",
    "capturedAt": "2026-10-14T11:54:50.659Z",
    "priceAtCapture": 0.405,
-   "price": 0.0055,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 07:02:30.71423+00"
   },
   {
    "slug": "will-abbas-araghchi-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
@@ -1962,9 +1968,10 @@
    "endDate": "2026-12-31T23:59:00Z",
    "capturedAt": "2026-10-14T11:54:50.659Z",
    "priceAtCapture": 0.415,
-   "price": 0.012,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 07:03:10.740929+00"
   },
   {
    "slug": "us-x-yemen-ceasefire-continues-through-november-30",
@@ -2013,9 +2020,10 @@
    "endDate": "2026-12-31T23:59:00Z",
    "capturedAt": "2026-10-14T11:54:50.659Z",
    "priceAtCapture": 0.0455,
-   "price": 0.001,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 07:03:42.212143+00"
   },
   {
    "slug": "will-steve-witkoff-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-2",
@@ -2038,9 +2046,10 @@
    "endDate": "2026-12-31T23:59:00Z",
    "capturedAt": "2026-10-14T11:54:50.659Z",
    "priceAtCapture": 0.4,
-   "price": 0.006,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 07:02:31.578137+00"
   },
   {
    "slug": "us-iran-hormuz-agreement-by-november-2",
@@ -2083,9 +2092,10 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-10-15T11:32:19.686Z",
    "priceAtCapture": 0.3,
-   "price": 0.004,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 12:24:56.990288+00"
   },
   {
    "slug": "us-iran-hormuz-agreement-by-november-30",
@@ -2183,9 +2193,10 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-10-16T11:27:31.959Z",
    "priceAtCapture": 0.295,
-   "price": 0.002,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 10:09:57.040513+00"
   },
   {
    "slug": "perim-island-no-longer-under-houthi-control-by-october-31-20260916",
@@ -2393,9 +2404,10 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-10-19T13:18:37.159Z",
    "priceAtCapture": 0.038,
-   "price": 0.0015,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 07:14:12.960915+00"
   },
   {
    "slug": "curfew-in-major-french-city-by-december-31-2026",
@@ -2538,9 +2550,10 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-10-19T13:18:37.159Z",
    "priceAtCapture": 0.225,
-   "price": 0.017,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 10:32:55.937312+00"
   },
   {
    "slug": "saudi-houthi-ceasefire-agreement-announced-by-october-31",
@@ -2586,9 +2599,10 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-10-20T11:39:23.807Z",
    "priceAtCapture": 0.165,
-   "price": 0.0015,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 07:14:12.775565+00"
   },
   {
    "slug": "france-declares-state-of-emergency-by-october-31-2026",
@@ -2635,9 +2649,10 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-10-21T11:51:26.911Z",
    "priceAtCapture": 0.68,
-   "price": 0.009,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 13:24:10.783804+00"
   },
   {
    "slug": "us-imports-russian-diesel-by-november-30",
@@ -2853,9 +2868,10 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-10-21T11:51:26.911Z",
    "priceAtCapture": 0.315,
-   "price": 0.0015,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 13:02:11.159864+00"
   },
   {
    "slug": "iran-oman-hormuz-agreement-by-november-30",
@@ -3563,9 +3579,10 @@
    "endDate": "2026-12-31T23:59:00Z",
    "capturedAt": "2026-11-02T15:55:57.372Z",
    "priceAtCapture": 0.415,
-   "price": 0.0045,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 11:31:42.307135+00"
   },
   {
    "slug": "us-x-iran-effective-ceasefire-continues-through-december-31-20261103",
@@ -3688,7 +3705,7 @@
    "endDate": "2027-02-01T04:59:00Z",
    "capturedAt": "2026-11-05T14:42:01.819Z",
    "priceAtCapture": 0.17,
-   "price": 0.015,
+   "price": 0.014,
    "closed": false,
    "resolved": null
   },
@@ -3713,7 +3730,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-11-05T14:42:01.819Z",
    "priceAtCapture": 0.22,
-   "price": 0.095,
+   "price": 0.08,
    "closed": false,
    "resolved": null
   },
@@ -3759,9 +3776,10 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-06T14:18:10.131Z",
    "priceAtCapture": 0.145,
-   "price": 0.002,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 07:01:29.566006+00"
   },
   {
    "slug": "marco-rubio-out-as-secretary-of-state-by-november-30-2026",
@@ -3879,7 +3897,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-07T13:03:38.443Z",
    "priceAtCapture": 0.735,
-   "price": 0.008,
+   "price": 0.0005,
    "closed": false,
    "resolved": null
   },
@@ -3926,9 +3944,10 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-08T13:26:32.856Z",
    "priceAtCapture": 0.315,
-   "price": 0.037,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 07:06:16.359247+00"
   },
   {
    "slug": "jensen-huang-divorce-by-march-31-2027",
@@ -3951,7 +3970,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-11-09T16:26:43.824Z",
    "priceAtCapture": 0.52,
-   "price": 0.105,
+   "price": 0.085,
    "closed": false,
    "resolved": null
   },
@@ -3976,9 +3995,10 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-09T16:26:43.824Z",
    "priceAtCapture": 0.09,
-   "price": 0.003,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 07:01:28.287426+00"
   },
   {
    "slug": "jensen-huang-announced-resignation-or-removal-by-march-31-2027",
@@ -4224,9 +4244,10 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-12T15:20:42.364Z",
    "priceAtCapture": 0.48,
-   "price": 0.9985,
-   "closed": false,
-   "resolved": null
+   "price": 1,
+   "closed": true,
+   "resolved": 1,
+   "resolvedAt": "2026-12-31 23:01:42+00"
   },
   {
    "slug": "jensen-huang-resigned-or-removed-and-nvidia-4t-end-of-2026-resigned-over",
@@ -4249,9 +4270,10 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-12T15:20:42.364Z",
    "priceAtCapture": 0.53,
-   "price": 0.0015,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2026-12-31 23:01:42+00"
   },
   {
    "slug": "will-someone-else-win-the-2026-ljubljana-mayoral-election",
@@ -4348,9 +4370,10 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-13T14:37:22.623Z",
    "priceAtCapture": 0.065,
-   "price": 0.0115,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 07:08:27.061348+00"
   },
   {
    "slug": "will-6-jensen-huang-affairs-be-reported-by-december-31",
@@ -4372,9 +4395,10 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-13T14:37:22.623Z",
    "priceAtCapture": 0.06,
-   "price": 0.01,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 07:07:20.330365+00"
   },
   {
    "slug": "will-5-jensen-huang-affairs-be-reported-by-december-31",
@@ -4396,9 +4420,10 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-13T14:37:22.623Z",
    "priceAtCapture": 0.075,
-   "price": 0.31,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 07:06:19.642391+00"
   },
   {
    "slug": "will-jensen-huang-rejoin-nvidia-by-december-31-2026",
@@ -4516,9 +4541,10 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-13T14:37:22.623Z",
    "priceAtCapture": 0.076,
-   "price": 0.0005,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 07:06:16.584231+00"
   },
   {
    "slug": "will-jensen-huang-be-arrested-by-december-31-2026",
@@ -4539,9 +4565,10 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-13T14:37:22.623Z",
    "priceAtCapture": 0.0455,
-   "price": 0.002,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 07:01:28.361862+00"
   },
   {
    "slug": "faa-outage-attributed-to-hack",
@@ -4639,9 +4666,10 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-17T16:06:10.627Z",
    "priceAtCapture": 0.0305,
-   "price": 0.0025,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 07:04:47.568854+00"
   },
   {
    "slug": "democratic-trifecta-odds-dip-to-50-by-december-31",
@@ -4662,9 +4690,10 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-17T16:06:10.627Z",
    "priceAtCapture": 0.135,
-   "price": 0.002,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 07:06:31.51514+00"
   },
   {
    "slug": "democratic-trifecta-odds-hit-60-by-december-31",
@@ -5499,7 +5528,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-11-23T18:12:01.092Z",
    "priceAtCapture": 0.105,
-   "price": 0.135,
+   "price": 0.105,
    "closed": false,
    "resolved": null
   },
@@ -5524,9 +5553,10 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-23T18:12:01.092Z",
    "priceAtCapture": 0.05,
-   "price": 0.0025,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 07:17:11.768587+00"
   },
   {
    "slug": "kimberly-powell-announced-resignation-or-removal-by-december-31-2026",
@@ -5548,9 +5578,10 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-24T17:48:16.254Z",
    "priceAtCapture": 0.245,
-   "price": 0.0105,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 07:46:12.789002+00"
   },
   {
    "slug": "kimberly-powell-announced-resignation-or-removal-by-november-30-2026",
@@ -5834,7 +5865,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-11-30T19:17:15.362Z",
    "priceAtCapture": 0.07,
-   "price": 0.035,
+   "price": 0.0345,
    "closed": false,
    "resolved": null
   },
@@ -5883,7 +5914,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-11-30T19:17:15.362Z",
    "priceAtCapture": 0.575,
-   "price": 0.345,
+   "price": 0.29,
    "closed": false,
    "resolved": null
   },
@@ -5907,7 +5938,7 @@
    "endDate": "2027-02-01T04:59:00Z",
    "capturedAt": "2026-11-30T19:17:15.362Z",
    "priceAtCapture": 0.44,
-   "price": 0.235,
+   "price": 0.185,
    "closed": false,
    "resolved": null
   },
@@ -5931,9 +5962,10 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-11-30T19:17:15.362Z",
    "priceAtCapture": 0.215,
-   "price": 0.01,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 08:12:42.766659+00"
   },
   {
    "slug": "kim-jong-un-visits-china-by-december-15-2026",
@@ -5976,7 +6008,7 @@
    "endDate": "2027-02-01T04:59:00Z",
    "capturedAt": "2026-12-02T02:35:02.646Z",
    "priceAtCapture": 0.1195,
-   "price": 0.0105,
+   "price": 0.011,
    "closed": false,
    "resolved": null
   },
@@ -5998,9 +6030,10 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-12-02T02:35:02.646Z",
    "priceAtCapture": 0.037,
-   "price": 0.0035,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 10:38:39.838867+00"
   },
   {
    "slug": "us-x-iran-effective-ceasefire-continues-through-december-22-20261130",
@@ -6049,9 +6082,10 @@
    "endDate": "2027-01-16T04:59:00Z",
    "capturedAt": "2026-12-02T02:35:02.646Z",
    "priceAtCapture": 0.22,
-   "price": 0.085,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2026-12-31 22:02:12.108697+00"
   },
   {
    "slug": "us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
@@ -6074,9 +6108,10 @@
    "endDate": "2027-01-31T20:29:00Z",
    "capturedAt": "2026-12-02T02:35:02.646Z",
    "priceAtCapture": 0.165,
-   "price": 0.053,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2026-12-31 23:01:50.297052+00"
   },
   {
    "slug": "will-times-2026-person-of-the-year-fall-under-other-world-leaders",
@@ -6166,7 +6201,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-12-02T02:35:02.646Z",
    "priceAtCapture": 0.515,
-   "price": 0.57,
+   "price": 0.575,
    "closed": false,
    "resolved": null
   },
@@ -6235,7 +6270,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-12-04T14:52:31.140Z",
    "priceAtCapture": 0.095,
-   "price": 0.044,
+   "price": 0.043,
    "closed": false,
    "resolved": null
   },
@@ -6281,7 +6316,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-12-04T14:52:31.140Z",
    "priceAtCapture": 0.055,
-   "price": 0.0165,
+   "price": 0.0175,
    "closed": false,
    "resolved": null
   },
@@ -6304,7 +6339,7 @@
    "endDate": "2027-02-01T04:59:00Z",
    "capturedAt": "2026-12-04T14:52:31.140Z",
    "priceAtCapture": 0.0365,
-   "price": 0.0125,
+   "price": 0.0085,
    "closed": false,
    "resolved": null
   },
@@ -6351,7 +6386,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-12-04T14:52:31.140Z",
    "priceAtCapture": 0.135,
-   "price": 0.077,
+   "price": 0.075,
    "closed": false,
    "resolved": null
   },
@@ -6375,9 +6410,10 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-12-08T18:29:05.891Z",
    "priceAtCapture": 0.355,
-   "price": 0.0005,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 09:09:10.915505+00"
   },
   {
    "slug": "government-shutdown-by-december-12",
@@ -6510,7 +6546,7 @@
    "endDate": "2027-03-21T03:59:00Z",
    "capturedAt": "2026-12-10T22:47:11.546Z",
    "priceAtCapture": 0.405,
-   "price": 0.56,
+   "price": 0.495,
    "closed": false,
    "resolved": null
   },
@@ -6630,7 +6666,7 @@
    "endDate": "2027-02-01T04:59:00Z",
    "capturedAt": "2026-12-11T23:33:19.107Z",
    "priceAtCapture": 0.125,
-   "price": 0.05,
+   "price": 0.032,
    "closed": false,
    "resolved": null
   },
@@ -6653,7 +6689,7 @@
    "endDate": "2027-03-01T04:59:00Z",
    "capturedAt": "2026-12-11T23:33:19.107Z",
    "priceAtCapture": 0.235,
-   "price": 0.12,
+   "price": 0.095,
    "closed": false,
    "resolved": null
   },
@@ -6793,9 +6829,10 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-12-13T21:39:09.041Z",
    "priceAtCapture": 0.038,
-   "price": 0.002,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 07:05:29.399738+00"
   },
   {
    "slug": "rubios-republican-nomination-odds-dip-to-15-by-december-31",
@@ -6817,9 +6854,10 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-12-13T21:39:09.041Z",
    "priceAtCapture": 0.06,
-   "price": 0.009,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 07:05:30.857585+00"
   },
   {
    "slug": "rubios-republican-nomination-odds-hit-30-by-december-31",
@@ -6841,9 +6879,10 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-12-13T21:39:09.041Z",
    "priceAtCapture": 0.175,
-   "price": 0.019,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 07:05:14.85677+00"
   },
   {
    "slug": "will-trump-meet-with-gadi-eisenkot-by-december-31-2026",
@@ -6882,9 +6921,10 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-12-15T01:46:32.905Z",
    "priceAtCapture": 0.1,
-   "price": 0.0135,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 07:07:29.888721+00"
   },
   {
    "slug": "will-trump-meet-with-ali-al-zaidi-by-december-31-2026",
@@ -6902,9 +6942,10 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-12-15T01:46:32.905Z",
    "priceAtCapture": 0.16,
-   "price": 0.02,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 07:07:57.738657+00"
   },
   {
    "slug": "will-the-iranian-regime-fall-by-march-31-2027",
@@ -6927,7 +6968,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-12-15T01:46:32.905Z",
    "priceAtCapture": 0.045,
-   "price": 0.0605,
+   "price": 0.048,
    "closed": false,
    "resolved": null
   },
@@ -7138,9 +7179,10 @@
    "endDate": "2026-12-31T17:00:00Z",
    "capturedAt": "2026-12-18T12:49:01.390Z",
    "priceAtCapture": 0.1455,
-   "price": 0.0035,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2026-12-31 19:05:18+00"
   },
   {
    "slug": "marine-le-pen-french-presidential-odds-leader-on-december-31",
@@ -7163,9 +7205,10 @@
    "endDate": "2026-12-31T17:00:00Z",
    "capturedAt": "2026-12-18T12:49:01.390Z",
    "priceAtCapture": 0.8555,
-   "price": 0.996,
-   "closed": false,
-   "resolved": null
+   "price": 1,
+   "closed": true,
+   "resolved": 1,
+   "resolvedAt": "2026-12-31 19:05:13+00"
   },
   {
    "slug": "alice-huang-federally-charged-by-march-31-2027",
@@ -7207,9 +7250,10 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-12-18T12:49:01.390Z",
    "priceAtCapture": 0.13,
-   "price": 0.0055,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 07:02:15.372842+00"
   },
   {
    "slug": "trump-impeached-and-removed-by-march-31-2027",
@@ -7229,7 +7273,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-12-18T12:49:01.390Z",
    "priceAtCapture": 0.0625,
-   "price": 0.0465,
+   "price": 0.047,
    "closed": false,
    "resolved": null
   },
@@ -7252,7 +7296,7 @@
    "endDate": "2027-03-01T04:59:00Z",
    "capturedAt": "2026-12-20T12:18:45.491Z",
    "priceAtCapture": 0.705,
-   "price": 0.49,
+   "price": 0.405,
    "closed": false,
    "resolved": null
   },
@@ -7275,7 +7319,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-12-20T12:18:45.491Z",
    "priceAtCapture": 0.63,
-   "price": 0.42,
+   "price": 0.32,
    "closed": false,
    "resolved": null
   },
@@ -7298,7 +7342,7 @@
    "endDate": "2027-02-01T04:59:00Z",
    "capturedAt": "2026-12-20T12:18:45.491Z",
    "priceAtCapture": 0.805,
-   "price": 0.555,
+   "price": 0.48,
    "closed": false,
    "resolved": null
   },
@@ -7367,7 +7411,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-12-25T13:48:51.202Z",
    "priceAtCapture": 0.075,
-   "price": 0.054,
+   "price": 0.04,
    "closed": false,
    "resolved": null
   },
@@ -7391,7 +7435,7 @@
    "endDate": "2027-02-01T04:59:00Z",
    "capturedAt": "2026-12-26T13:05:35.120Z",
    "priceAtCapture": 0.755,
-   "price": 0.555,
+   "price": 0.535,
    "closed": false,
    "resolved": null
   },
@@ -7415,7 +7459,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-12-26T13:05:35.120Z",
    "priceAtCapture": 0.805,
-   "price": 0.69,
+   "price": 0.6995,
    "closed": false,
    "resolved": null
   },
@@ -7437,9 +7481,10 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-12-27T13:19:50.171Z",
    "priceAtCapture": 0.2,
-   "price": 0.0035,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2026-12-31 20:01:29.035033+00"
   },
   {
    "slug": "will-sheikh-hasina-return-to-bangladesh-by-march-31",
@@ -7459,7 +7504,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-12-27T13:19:50.171Z",
    "priceAtCapture": 0.34,
-   "price": 0.105,
+   "price": 0.095,
    "closed": false,
    "resolved": null
   },
@@ -7483,7 +7528,7 @@
    "endDate": "2027-01-09T04:59:00Z",
    "capturedAt": "2026-12-28T16:41:33.867Z",
    "priceAtCapture": 0.931,
-   "price": 0.965,
+   "price": 0.9905,
    "closed": false,
    "resolved": null
   },
@@ -7507,7 +7552,7 @@
    "endDate": "2027-01-09T04:59:00Z",
    "capturedAt": "2026-12-28T16:41:33.867Z",
    "priceAtCapture": 0.0375,
-   "price": 0.0155,
+   "price": 0.0095,
    "closed": false,
    "resolved": null
   },
@@ -7529,9 +7574,10 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-12-28T16:41:33.867Z",
    "priceAtCapture": 0.085,
-   "price": 0.971,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 03:16:40.432395+00"
   },
   {
    "slug": "will-the-next-grok-model-4pt8-be-released-on-december-30-2026",
@@ -7551,9 +7597,10 @@
    "endDate": "2026-12-31T04:59:00Z",
    "capturedAt": "2026-12-28T16:41:33.867Z",
    "priceAtCapture": 0.0435,
-   "price": 0.0075,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 03:16:41.320091+00"
   },
   {
    "slug": "will-the-next-grok-model-4pt8-be-released-on-december-29-2026",
@@ -7573,9 +7620,10 @@
    "endDate": "2026-12-30T04:59:00Z",
    "capturedAt": "2026-12-28T16:41:33.867Z",
    "priceAtCapture": 0.7955,
-   "price": 0.002,
-   "closed": false,
-   "resolved": null
+   "price": 0,
+   "closed": true,
+   "resolved": 0,
+   "resolvedAt": "2027-01-01 03:16:41.320091+00"
   },
   {
    "slug": "israel-military-action-against-lebanon-on-december-31",
@@ -7647,7 +7695,7 @@
    "endDate": "2027-02-01T04:59:00Z",
    "capturedAt": "2026-12-29T15:02:25.735Z",
    "priceAtCapture": 0.535,
-   "price": 0.565,
+   "price": 0.625,
    "closed": false,
    "resolved": null
   },
@@ -7671,7 +7719,7 @@
    "endDate": "2027-01-16T04:59:00Z",
    "capturedAt": "2026-12-29T15:02:25.735Z",
    "priceAtCapture": 0.635,
-   "price": 0.655,
+   "price": 0.77,
    "closed": false,
    "resolved": null
   },
@@ -7695,7 +7743,7 @@
    "endDate": "2027-01-01T04:59:00Z",
    "capturedAt": "2026-12-29T15:02:25.735Z",
    "priceAtCapture": 0.885,
-   "price": 0.971,
+   "price": 0.9975,
    "closed": false,
    "resolved": null
   },
@@ -7719,7 +7767,7 @@
    "endDate": "2027-03-01T04:59:00Z",
    "capturedAt": "2026-12-30T14:21:45.496Z",
    "priceAtCapture": 0.485,
-   "price": 0.445,
+   "price": 0.515,
    "closed": false,
    "resolved": null
   },
@@ -7744,7 +7792,7 @@
    "endDate": "2027-03-01T04:59:00Z",
    "capturedAt": "2026-12-30T14:21:45.496Z",
    "priceAtCapture": 0.135,
-   "price": 0.19,
+   "price": 0.15,
    "closed": false,
    "resolved": null
   },
@@ -7769,7 +7817,7 @@
    "endDate": "2027-04-01T03:59:00Z",
    "capturedAt": "2026-12-30T14:21:45.496Z",
    "priceAtCapture": 0.075,
-   "price": 0.16,
+   "price": 0.11,
    "closed": false,
    "resolved": null
   },
@@ -7792,7 +7840,7 @@
    "endDate": "2027-02-01T04:59:00Z",
    "capturedAt": "2026-12-31T14:33:31.616Z",
    "priceAtCapture": 0.66,
-   "price": 0.66,
+   "price": 0.365,
    "closed": false,
    "resolved": null
   },
@@ -7816,7 +7864,7 @@
    "endDate": "2027-02-01T04:59:00Z",
    "capturedAt": "2026-12-31T14:33:31.616Z",
    "priceAtCapture": 0.65,
-   "price": 0.65,
+   "price": 0.78,
    "closed": false,
    "resolved": null
   },
@@ -7840,7 +7888,149 @@
    "endDate": "2027-01-16T04:59:00Z",
    "capturedAt": "2026-12-31T14:33:31.616Z",
    "priceAtCapture": 0.24,
-   "price": 0.24,
+   "price": 0.315,
+   "closed": false,
+   "resolved": null
+  },
+  {
+   "slug": "us-x-iran-effective-ceasefire-continues-through-march-31-2027-20261231",
+   "id": "8165531",
+   "question": "US x Iran effective ceasefire continues through March 31, 2027?",
+   "topic": "geo",
+   "tags": [
+    "Iran",
+    "Trump",
+    "Israel",
+    "Military",
+    "Politics",
+    "Geopolitics",
+    "Middle East",
+    "U.S. x Iran"
+   ],
+   "event": "us-iran-effective-ceasefire-continues-throughptptpt-20261231",
+   "horizon": "long",
+   "createdAt": "2026-12-31T22:42:58.055727Z",
+   "endDate": "2027-04-01T03:59:00Z",
+   "capturedAt": "2027-01-01T14:59:24.483Z",
+   "priceAtCapture": 0.17,
+   "price": 0.17,
+   "closed": false,
+   "resolved": null
+  },
+  {
+   "slug": "us-x-iran-effective-ceasefire-continues-through-february-28-2027-20261231",
+   "id": "8165530",
+   "question": "US x Iran effective ceasefire continues through February 28, 2027?",
+   "topic": "geo",
+   "tags": [
+    "Iran",
+    "Trump",
+    "Israel",
+    "Military",
+    "Politics",
+    "Geopolitics",
+    "Middle East",
+    "U.S. x Iran"
+   ],
+   "event": "us-iran-effective-ceasefire-continues-throughptptpt-20261231",
+   "horizon": "long",
+   "createdAt": "2026-12-31T22:42:57.358935Z",
+   "endDate": "2027-03-01T04:59:00Z",
+   "capturedAt": "2027-01-01T14:59:24.483Z",
+   "priceAtCapture": 0.25,
+   "price": 0.25,
+   "closed": false,
+   "resolved": null
+  },
+  {
+   "slug": "iran-full-airspace-closure-by-january-15-2027",
+   "id": "8158126",
+   "question": "Iran full airspace closure by January 15, 2027?",
+   "topic": "geo",
+   "tags": [
+    "Iran",
+    "close",
+    "Geopolitics",
+    "U.S. x Iran",
+    "Israel x Iran",
+    "Iran Ceasefire"
+   ],
+   "event": "iran-full-airspace-closure-byptptpt-20261127",
+   "horizon": "short",
+   "createdAt": "2026-12-31T13:11:46.725243Z",
+   "endDate": "2027-01-16T04:59:00Z",
+   "capturedAt": "2027-01-01T14:59:24.483Z",
+   "priceAtCapture": 0.21,
+   "price": 0.21,
+   "closed": false,
+   "resolved": null
+  },
+  {
+   "slug": "iran-full-airspace-closure-by-march-31-2027",
+   "id": "7404249",
+   "question": "Iran full airspace closure by March 31, 2027?",
+   "topic": "geo",
+   "tags": [
+    "Iran",
+    "close",
+    "Geopolitics",
+    "U.S. x Iran",
+    "Israel x Iran",
+    "Iran Ceasefire"
+   ],
+   "event": "iran-full-airspace-closure-byptptpt-20261127",
+   "horizon": "long",
+   "createdAt": "2026-11-27T22:02:41.961642Z",
+   "endDate": "2027-04-01T03:59:00Z",
+   "capturedAt": "2027-01-01T14:59:24.483Z",
+   "priceAtCapture": 0.35,
+   "price": 0.35,
+   "closed": false,
+   "resolved": null
+  },
+  {
+   "slug": "iran-full-airspace-closure-by-february-28-2027",
+   "id": "7404247",
+   "question": "Iran full airspace closure by February 28, 2027?",
+   "topic": "geo",
+   "tags": [
+    "Iran",
+    "close",
+    "Geopolitics",
+    "U.S. x Iran",
+    "Israel x Iran",
+    "Iran Ceasefire"
+   ],
+   "event": "iran-full-airspace-closure-byptptpt-20261127",
+   "horizon": "long",
+   "createdAt": "2026-11-27T22:02:41.3261Z",
+   "endDate": "2027-03-01T04:59:00Z",
+   "capturedAt": "2027-01-01T14:59:24.483Z",
+   "priceAtCapture": 0.305,
+   "price": 0.305,
+   "closed": false,
+   "resolved": null
+  },
+  {
+   "slug": "iran-full-airspace-closure-by-january-31-2027",
+   "id": "7404245",
+   "question": "Iran full airspace closure by January 31, 2027?",
+   "topic": "geo",
+   "tags": [
+    "Iran",
+    "close",
+    "Geopolitics",
+    "U.S. x Iran",
+    "Israel x Iran",
+    "Iran Ceasefire"
+   ],
+   "event": "iran-full-airspace-closure-byptptpt-20261127",
+   "horizon": "long",
+   "createdAt": "2026-11-27T22:02:40.698519Z",
+   "endDate": "2027-02-01T04:59:00Z",
+   "capturedAt": "2027-01-01T14:59:24.483Z",
+   "priceAtCapture": 0.235,
+   "price": 0.235,
    "closed": false,
    "resolved": null
   }
